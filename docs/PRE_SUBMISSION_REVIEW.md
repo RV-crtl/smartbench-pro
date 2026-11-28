@@ -1,0 +1,9 @@
+# Rev K historical pre-submission review
+
+**Update:** subsequent keepout repair passed native ERC and DRC with zero reported violations ([run 46200468140](https://github.com/RV-crtl/smartbench-pro/actions/runs/46200468140)). The author subsequently reported publication. The review below records the earlier state; current limits and gates are in [repository status](../REPOSITORY_STATUS.md).
+
+**Fabrication HOLD.** Rev K library commit `4d3d7a7` removes five dangling U1 group references without changing physical copper, pads, keepouts or rules. Fresh native KiCad 10.0.8 run [46183442303](https://github.com/RV-crtl/smartbench-pro/actions/runs/46183442303): ERC 0, DRC 1 U1 library-consistency warning, unconnected 0, parity 0. Strict CAD job failed; no warning suppressed. Three inherited DRC checks and four inherited ERC checks remain ignored, as recorded in reports. Independent comparison matches 84 pads, 18 zones and 7 groups; does not prove manufacturer land-pattern approval. Software job passed (Pico SDK build, 7 Python tests and 10 C++ policy scenarios). Static 406-terminal mapping and 4096 ideal Boolean scenarios passed, not a transient safety validation.
+
+All-part footprint, assembly and live stock approval remain pending; INA228AIDGSR sourcing and selector C&K 7203MDZQE availability/contact suitability are unresolved. No physical bench, thermal or mechanical fit tests. No Gerbers released. Firmware capture timing and persistent calibration not fully implemented/qualified.
+
+Competition deadline 1 December 2026 18:59 AEDT. [Official rules](https://heypcb.ai/challenge) allow free accounts but permit removal of boards not designed in HeyPCB. Project began there and was substantially externally edited. Ask organiser to confirm eligibility, review import, verify rights and choose licence before public competition entry. No entry has been published. See submission/ENTRY.md.

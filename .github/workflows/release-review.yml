@@ -1,27 +1,40 @@
-name: SmartBench native release review
+name: SmartBench engineering verification
 on:
   push:
-    paths:
-      - '**.kicad_*'
-      - 'tools/**'
-      - '.github/workflows/**'
-      - 'firmware/**'
-      - 'host/**'
-      - 'mechanical/**'
+    branches: [main]
   pull_request:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: smartbench-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
-  cad:
+  integrity:
+    name: Source and keepout integrity
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Verify electrical terminal mapping and safety model
+        run: python3 tools/verify_static.py
+      - name: Verify Pico geometry and all 18 rule areas
+        run: python3 tools/check_pico_footprint.py
+  cad:
+    name: Native KiCad ERC and DRC
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - name: Require complete project
         run: test -s smartbench-pro-rev-b.kicad_pcb && test -s smartbench-pro-rev-b.kicad_sch && test -s tools/verify_native.sh
-      - name: KiCad native ERC, zone refill and DRC
+      - name: Native ERC, zone refill, parity and DRC
         run: docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/work" -w /work --entrypoint /bin/sh kicad/kicad:10.0.8 -c 'sh tools/verify_native.sh'
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
           name: native-kicad-review
@@ -29,11 +42,16 @@ jobs:
             validation/native-*
             validation/native.net
             smartbench-pro-rev-b.kicad_pcb
-          if-no-files-found: warn
+          if-no-files-found: error
+          retention-days: 90
   software:
+    name: Host tests and Pico 2 firmware build
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
       - name: Host and safety policy tests
         run: |
           test -s firmware/main.cpp
@@ -47,8 +65,11 @@ jobs:
           git clone --branch 2.2.0 --depth 1 --recurse-submodules https://github.com/raspberrypi/pico-sdk.git /tmp/pico-sdk
           PICO_SDK_PATH=/tmp/pico-sdk cmake -S firmware -B build/firmware -DPICO_BOARD=pico2
           cmake --build build/firmware -j2
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: pico2-firmware-candidate
-          path: build/firmware/*.uf2
+          path: |
+            build/firmware/*.uf2
+            build/firmware/*.elf
           if-no-files-found: error
+          retention-days: 90

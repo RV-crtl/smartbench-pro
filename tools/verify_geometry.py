@@ -24,7 +24,7 @@ def arcpts(a):
  if (an[1]-an[0])%(2*math.pi)>span:span-=2*math.pi
  r=math.dist(s,(cx,cy));return [(cx+r*math.cos(an[0]+span*i/48),cy+r*math.sin(an[0]+span*i/48)) for i in range(49)]
 kos=[]
-for z in kids(fm['U1'],'zone'):
+for z in kids(fm['U1'],'zone') + [z for z in kids(b,'zone') if get(z,'keepout')]:
  po=[]
  for a in get(get(z,'polygon'),'pts')[1:]:
   if a[0]=='xy':po.append(pt(a))

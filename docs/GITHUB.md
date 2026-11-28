@@ -1,5 +1,9 @@
-# GitHub repository
+# Repository and engineering workflow
 
-Target: https://github.com/RV-crtl/smartbench-pro . The release-control record and Actions workflow were initialized in the connected account. Git history and the complete candidate are imported as a separate integrity-checked transport operation. Native CAD and firmware reports must be reviewed; repository existence or a successful upload is not an engineering pass.
+The default branch contains the current editable hardware, firmware, host and mechanical sources. History and archived snapshots preserve the prior development stages.
 
-If direct import is blocked, download the accompanying Git bundle, clone locally, and run `tools/publish.ps1` from the clone. This fetches the current remote main branch and merges the initialization commit non-destructively. Never force-push. Keep a copy of previous history; do not commit secrets or supplier credentials.
+Use a feature branch and pull request for changes. CI runs source-integrity checks, native KiCad ERC/DRC with zone refill and schematic parity, host tests, C++ safety-policy tests and a Pico SDK target build. The native CAD artifact contains reports, netlist, refilled PCB and native render/PDF outputs when supported. The software artifact contains compiled UF2 and ELF files. Download them from the specific workflow run; artifacts expire after their retention period.
+
+For PCB changes, preserve safety circuitry and keepouts; inspect the actual native reports. Never remove checks or relax design rules merely to obtain a passing status. The reference library contains the full portable Pico footprint, and the current board has sixteen board-level underside keepouts. The regression checker enforces their relative geometry.
+
+Use the release checklist for manual engineering signoff. Manufacturing outputs are gated and are not published automatically. Commit sources and reproducible tests, not temporary files or supplier credentials. Keep historical evidence separate from current release claims. No force-push is required.
