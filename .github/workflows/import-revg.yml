@@ -1,0 +1,88 @@
+name: Import verified Rev G history and run release review
+on:
+  push:
+    branches: [transport/rev-g]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Reassemble and verify complete local history
+        run: |
+          cat transport/part-* > "$RUNNER_TEMP/smartbench.gitbundle"
+          echo "33fcd7c45bd07c7cd2062a5bec261652881ea6bcc4cadb6cffaf1853cf6102d1  $RUNNER_TEMP/smartbench.gitbundle" | sha256sum -c -
+          git bundle verify "$RUNNER_TEMP/smartbench.gitbundle"
+          git fetch "$RUNNER_TEMP/smartbench.gitbundle" refs/heads/main:refs/heads/engineering-revg refs/tags/rev-d:refs/tags/rev-d refs/tags/rev-e:refs/tags/rev-e refs/tags/rev-f:refs/tags/rev-f refs/tags/rev-g:refs/tags/rev-g
+          test "$(git rev-parse engineering-revg)" = 33d861a227b6a25fdeaaca470cfc07e3c5072162
+      - name: Preserve main history and import project (no force-push)
+        run: |
+          git fetch origin main
+          git switch -c import-main engineering-revg
+          git config user.name "SmartBench Engineering"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git merge-base --is-ancestor engineering-revg origin/main; then
+            echo "Rev G already imported; no main update necessary."
+          else
+            test "$(git rev-parse origin/main)" = 295985357bc36e139113381257bf70385dc4691e
+            git merge --allow-unrelated-histories --no-edit origin/main
+            git push origin HEAD:refs/heads/main
+          fi
+          git push origin refs/tags/rev-d refs/tags/rev-e refs/tags/rev-f refs/tags/rev-g
+  cad:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack design
+        run: |
+          cat transport/part-* > "$RUNNER_TEMP/smartbench.gitbundle"
+          echo "33fcd7c45bd07c7cd2062a5bec261652881ea6bcc4cadb6cffaf1853cf6102d1  $RUNNER_TEMP/smartbench.gitbundle" | sha256sum -c -
+          git clone -b main "$RUNNER_TEMP/smartbench.gitbundle" project
+          test "$(git -C project rev-parse HEAD)" = 33d861a227b6a25fdeaaca470cfc07e3c5072162
+      - name: Native ERC, zone refill, and DRC
+        working-directory: project
+        run: docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/work" -w /work --entrypoint /bin/sh kicad/kicad:10.0.8 -c 'sh tools/verify_native.sh'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-kicad-review
+          path: |
+            project/validation/native-*
+            project/validation/native.net
+            project/smartbench-pro-rev-b.kicad_pcb
+          if-no-files-found: warn
+  software:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and unpack design
+        run: |
+          cat transport/part-* > "$RUNNER_TEMP/smartbench.gitbundle"
+          echo "33fcd7c45bd07c7cd2062a5bec261652881ea6bcc4cadb6cffaf1853cf6102d1  $RUNNER_TEMP/smartbench.gitbundle" | sha256sum -c -
+          git clone -b main "$RUNNER_TEMP/smartbench.gitbundle" project
+          test "$(git -C project rev-parse HEAD)" = 33d861a227b6a25fdeaaca470cfc07e3c5072162
+      - name: Host and safety tests
+        working-directory: project
+        run: |
+          python3 -m unittest discover -s host -v
+          g++ -std=c++17 -Wall -Wextra -Werror firmware/test_safety.cpp -o /tmp/test_safety
+          /tmp/test_safety
+      - name: Build RP2350 firmware
+        working-directory: project
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
+          git clone --branch 2.2.0 --depth 1 --recurse-submodules https://github.com/raspberrypi/pico-sdk.git /tmp/pico-sdk
+          PICO_SDK_PATH=/tmp/pico-sdk cmake -S firmware -B build/firmware -DPICO_BOARD=pico2
+          cmake --build build/firmware -j2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pico2-firmware-candidate
+          path: project/build/firmware/*.uf2
+          if-no-files-found: error
