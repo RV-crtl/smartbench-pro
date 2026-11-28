@@ -2000,45 +2000,13 @@
 	(paper "A3")
 	(title_block
 		(title "SmartBench Pro | Power")
-		(rev "D")
+		(rev "E")
 		(date "2026-11-29")
-		(comment 1 "Routed engineering candidate — native verification pending")
-	)
-	(text "SMARTBENCH PRO  /  POWER"
-		(at 15.24 10.16 0)
-		(effects
-			(font
-				(size 2.8 2.8)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "1d496239-eaf8-4606-af0d-840270537b07")
-	)
-	(text "5 V / 350 mA   |   REV D   |   J3 is a rated external DPDT ON–OFF–ON selector; disarm before changing mode. J4 is a maintained ARM switch."
-		(at 15.24 19.05 0)
-		(effects
-			(font
-				(size 1.05 1.05)
-			)
-			(justify left top)
-		)
-		(uuid "8528f57d-47d3-4564-8071-5e42309887ca")
-	)
-	(text "01  INPUT PROTECTION"
-		(at 15.24 29.21 0)
-		(effects
-			(font
-				(size 1.6 1.6)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "656cca18-a664-43c3-98ad-26fa9b7e06ed")
+		(comment 1 "Design review candidate | native ERC pending")
 	)
 	(symbol
 		(lib_id "SmartBench:Connector_Generic__Conn_01x02")
-		(at 22.86 60.96 180)
+		(at 21.59 44.45 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2046,7 +2014,7 @@
 		(dnp no)
 		(uuid "f6f8b727-8a17-502a-a119-5ff9634682b7")
 		(property "Reference" "J1"
-			(at 22.86 54.61 0)
+			(at 21.59 38.1 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2054,7 +2022,7 @@
 			)
 		)
 		(property "Value" "5 V DUT SUPPLY"
-			(at 22.86 57.15 0)
+			(at 21.59 40.64 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2062,7 +2030,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 54.61 63.5 0)
+			(at 53.34 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2071,7 +2039,7 @@
 			)
 		)
 		(property "MPN" "1715721"
-			(at 54.61 63.5 0)
+			(at 53.34 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2080,7 +2048,7 @@
 			)
 		)
 		(property "LCSC" "C480516"
-			(at 54.61 63.5 0)
+			(at 53.34 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2105,7 +2073,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__Fuse")
-		(at 57.15 60.96 90)
+		(at 55.88 44.45 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2113,7 +2081,7 @@
 		(dnp no)
 		(uuid "5e08cd37-ef4d-50d3-94b0-b79b268c8652")
 		(property "Reference" "F1"
-			(at 57.15 55.88 0)
+			(at 55.88 39.37 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2121,7 +2089,7 @@
 			)
 		)
 		(property "Value" "750mA"
-			(at 57.15 58.42 0)
+			(at 55.88 41.91 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2129,7 +2097,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:Fuse_1206_3216Metric"
-			(at 148.59 63.5 0)
+			(at 147.32 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2138,7 +2106,7 @@
 			)
 		)
 		(property "MPN" "0466.750NRHF"
-			(at 148.59 63.5 0)
+			(at 147.32 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2147,7 +2115,7 @@
 			)
 		)
 		(property "LCSC" "C187594"
-			(at 148.59 63.5 0)
+			(at 147.32 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2172,7 +2140,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Transistor_FET__AO3401A")
-		(at 88.9 63.5 90)
+		(at 87.63 46.99 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2180,7 +2148,7 @@
 		(dnp no)
 		(uuid "3cb17a81-b79f-51b8-9227-291f3e050c09")
 		(property "Reference" "Q1"
-			(at 88.9 57.15 0)
+			(at 87.63 40.64 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2188,7 +2156,7 @@
 			)
 		)
 		(property "Value" "AO3401A"
-			(at 88.9 59.69 0)
+			(at 87.63 43.18 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2196,7 +2164,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:SOT95P280X125-3N"
-			(at 242.57 63.5 0)
+			(at 241.3 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2205,7 +2173,7 @@
 			)
 		)
 		(property "MPN" "AO3401A"
-			(at 242.57 63.5 0)
+			(at 241.3 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2214,7 +2182,7 @@
 			)
 		)
 		(property "LCSC" "C15127"
-			(at 242.57 63.5 0)
+			(at 241.3 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2242,7 +2210,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R")
-		(at 88.9 91.44 0)
+		(at 87.63 74.93 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2250,7 +2218,7 @@
 		(dnp no)
 		(uuid "1cd4b916-3db3-50f2-afcb-587ba7e02438")
 		(property "Reference" "R20"
-			(at 92.71 90.17 0)
+			(at 91.44 73.66 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2259,7 +2227,7 @@
 			)
 		)
 		(property "Value" "100k"
-			(at 92.71 92.71 0)
+			(at 91.44 76.2 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2268,7 +2236,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_0603_1608Metric"
-			(at 336.55 63.5 0)
+			(at 335.28 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2277,7 +2245,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1003T5E"
-			(at 336.55 63.5 0)
+			(at 335.28 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2286,7 +2254,7 @@
 			)
 		)
 		(property "LCSC" "C25803"
-			(at 336.55 63.5 0)
+			(at 335.28 46.99 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2311,7 +2279,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__C")
-		(at 127.0 78.74 0)
+		(at 114.3 44.45 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2319,7 +2287,7 @@
 		(dnp no)
 		(uuid "fdd2890d-4fc3-5ddd-b9b4-cdc9f9738db8")
 		(property "Reference" "C17"
-			(at 130.81 77.47 0)
+			(at 118.11 43.18 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2328,7 +2296,7 @@
 			)
 		)
 		(property "Value" "10uF"
-			(at 130.81 80.01 0)
+			(at 118.11 45.72 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2337,7 +2305,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:C_0805_2012Metric"
-			(at 430.53 63.5 0)
+			(at 417.83 29.21 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2346,7 +2314,7 @@
 			)
 		)
 		(property "MPN" "TCC0805X7R106K160FT"
-			(at 430.53 63.5 0)
+			(at 417.83 29.21 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2355,7 +2323,7 @@
 			)
 		)
 		(property "LCSC" "C380347"
-			(at 430.53 63.5 0)
+			(at 417.83 29.21 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2380,7 +2348,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__C")
-		(at 158.75 78.74 0)
+		(at 146.05 44.45 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2388,7 +2356,7 @@
 		(dnp no)
 		(uuid "7322a21a-1c03-53f8-96b2-e47fa78be8f8")
 		(property "Reference" "C20"
-			(at 162.56 77.47 0)
+			(at 149.86 43.18 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2397,7 +2365,7 @@
 			)
 		)
 		(property "Value" "100nF"
-			(at 162.56 80.01 0)
+			(at 149.86 45.72 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2406,7 +2374,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:C_0603_1608Metric"
-			(at 524.51 63.5 0)
+			(at 511.81 29.21 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2415,7 +2383,7 @@
 			)
 		)
 		(property "MPN" "CC0603KRX7R9BB104"
-			(at 524.51 63.5 0)
+			(at 511.81 29.21 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2424,7 +2392,7 @@
 			)
 		)
 		(property "LCSC" "C14663"
-			(at 524.51 63.5 0)
+			(at 511.81 29.21 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2447,20 +2415,9 @@
 			)
 		)
 	)
-	(text "02  CURRENT LIMIT / KELVIN SENSE"
-		(at 190.5 29.21 0)
-		(effects
-			(font
-				(size 1.6 1.6)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "ffe573a5-06f6-44ce-aee2-1872a449a4e7")
-	)
 	(symbol
 		(lib_id "SmartBench:My_parts__TPS2553")
-		(at 231.14 72.39 0)
+		(at 196.85 67.31 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2468,7 +2425,7 @@
 		(dnp no)
 		(uuid "07993653-0463-532a-970e-38c2ec177451")
 		(property "Reference" "U2"
-			(at 231.14 58.42 0)
+			(at 196.85 53.34 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2476,7 +2433,7 @@
 			)
 		)
 		(property "Value" "TPS2553DBVR-1"
-			(at 231.14 60.96 0)
+			(at 196.85 55.88 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2484,7 +2441,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:SOT-23-6"
-			(at 54.61 138.43 0)
+			(at 20.32 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2493,7 +2450,7 @@
 			)
 		)
 		(property "MPN" "TPS2553DBVR-1"
-			(at 54.61 138.43 0)
+			(at 20.32 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2502,7 +2459,7 @@
 			)
 		)
 		(property "LCSC" "C111738"
-			(at 54.61 138.43 0)
+			(at 20.32 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2539,7 +2496,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R")
-		(at 273.05 92.71 0)
+		(at 238.76 87.63 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2547,7 +2504,7 @@
 		(dnp no)
 		(uuid "ffa57886-c408-58da-aae5-c01497172e69")
 		(property "Reference" "R23"
-			(at 276.86 91.44 0)
+			(at 242.57 86.36 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2556,7 +2513,7 @@
 			)
 		)
 		(property "Value" "60.4k"
-			(at 276.86 93.98 0)
+			(at 242.57 88.9 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2565,7 +2522,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_0603_1608Metric"
-			(at 148.59 138.43 0)
+			(at 114.3 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2574,7 +2531,7 @@
 			)
 		)
 		(property "MPN" "FRC0603F6042TS"
-			(at 148.59 138.43 0)
+			(at 114.3 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2583,7 +2540,7 @@
 			)
 		)
 		(property "LCSC" "C2933245"
-			(at 148.59 138.43 0)
+			(at 114.3 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2608,7 +2565,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R")
-		(at 200.66 105.41 0)
+		(at 166.37 100.33 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2616,7 +2573,7 @@
 		(dnp no)
 		(uuid "63e1c436-eecb-5fad-b40d-d614f5d4c65e")
 		(property "Reference" "R24"
-			(at 204.47 104.14 0)
+			(at 170.18 99.06 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2625,7 +2582,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 204.47 106.68 0)
+			(at 170.18 101.6 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2634,7 +2591,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_0603_1608Metric"
-			(at 242.57 138.43 0)
+			(at 208.28 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2643,7 +2600,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0710KL"
-			(at 242.57 138.43 0)
+			(at 208.28 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2652,7 +2609,7 @@
 			)
 		)
 		(property "LCSC" "C95204"
-			(at 242.57 138.43 0)
+			(at 208.28 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2677,7 +2634,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R")
-		(at 273.05 52.07 0)
+		(at 238.76 46.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2685,7 +2642,7 @@
 		(dnp no)
 		(uuid "91553d9e-91c2-5eaa-ae91-9a1c05479f2d")
 		(property "Reference" "R25"
-			(at 276.86 50.8 0)
+			(at 242.57 45.72 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2694,7 +2651,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 276.86 53.34 0)
+			(at 242.57 48.26 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2703,7 +2660,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_0603_1608Metric"
-			(at 336.55 138.43 0)
+			(at 302.26 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2712,7 +2669,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0710KL"
-			(at 336.55 138.43 0)
+			(at 302.26 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2721,7 +2678,7 @@
 			)
 		)
 		(property "LCSC" "C95204"
-			(at 336.55 138.43 0)
+			(at 302.26 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2746,7 +2703,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__C")
-		(at 307.34 92.71 0)
+		(at 259.08 64.77 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2754,7 +2711,7 @@
 		(dnp no)
 		(uuid "946eb938-2378-5b81-97c8-e2749dfd9610")
 		(property "Reference" "C18"
-			(at 311.15 91.44 0)
+			(at 262.89 63.5 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2763,7 +2720,7 @@
 			)
 		)
 		(property "Value" "1uF"
-			(at 311.15 93.98 0)
+			(at 262.89 66.04 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2772,7 +2729,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:C_0603_1608Metric"
-			(at 430.53 138.43 0)
+			(at 382.27 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2781,7 +2738,7 @@
 			)
 		)
 		(property "MPN" "CL10B105KB8NQNC"
-			(at 430.53 138.43 0)
+			(at 382.27 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2790,7 +2747,7 @@
 			)
 		)
 		(property "LCSC" "C5199872"
-			(at 430.53 138.43 0)
+			(at 382.27 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2815,7 +2772,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R_Shunt")
-		(at 345.44 76.2 90)
+		(at 297.18 48.26 90)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2823,7 +2780,7 @@
 		(dnp no)
 		(uuid "f9c5dae7-23f8-5cca-9802-0f473705b171")
 		(property "Reference" "R39"
-			(at 345.44 71.12 0)
+			(at 297.18 43.18 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2831,7 +2788,7 @@
 			)
 		)
 		(property "Value" "25mΩ"
-			(at 345.44 73.66 0)
+			(at 297.18 45.72 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2839,7 +2796,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm"
-			(at 524.51 138.43 0)
+			(at 476.25 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2848,7 +2805,7 @@
 			)
 		)
 		(property "MPN" "WSK2512R0250DEA"
-			(at 524.51 138.43 0)
+			(at 476.25 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2857,7 +2814,7 @@
 			)
 		)
 		(property "LCSC" "C1517443"
-			(at 524.51 138.43 0)
+			(at 476.25 110.49 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2886,20 +2843,9 @@
 			)
 		)
 	)
-	(text "03  MODE SELECTION / DISCHARGE"
-		(at 15.24 140.97 0)
-		(effects
-			(font
-				(size 1.6 1.6)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "f5b5ddb6-71c5-4350-806e-db1aa261c213")
-	)
 	(symbol
 		(lib_id "SmartBench:Connector_Generic__Conn_01x06")
-		(at 54.61 182.88 180)
+		(at 26.67 153.67 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2907,7 +2853,7 @@
 		(dnp no)
 		(uuid "53e612c9-f8c6-5882-bc47-cdf1dde38c5e")
 		(property "Reference" "J3"
-			(at 54.61 171.45 0)
+			(at 26.67 142.24 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2915,7 +2861,7 @@
 			)
 		)
 		(property "Value" "DUT/OFF/TEST selector harness"
-			(at 54.61 173.99 0)
+			(at 26.67 144.78 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2923,7 +2869,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical"
-			(at 54.61 213.36 0)
+			(at 26.67 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2932,7 +2878,7 @@
 			)
 		)
 		(property "MPN" "B6B-XH-A(LF)(SN)"
-			(at 54.61 213.36 0)
+			(at 26.67 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2941,7 +2887,7 @@
 			)
 		)
 		(property "LCSC" "C144397"
-			(at 54.61 213.36 0)
+			(at 26.67 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -2978,7 +2924,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Connector_Generic__Conn_01x02")
-		(at 199.39 182.88 0)
+		(at 130.81 140.97 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2986,7 +2932,7 @@
 		(dnp no)
 		(uuid "84cf7876-9075-5e3b-b7a1-6b0c423ecadd")
 		(property "Reference" "J2"
-			(at 199.39 177.8 0)
+			(at 130.81 135.89 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -2994,7 +2940,7 @@
 			)
 		)
 		(property "Value" "DUT OUTPUT"
-			(at 199.39 180.34 0)
+			(at 130.81 138.43 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3002,7 +2948,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
-			(at 148.59 213.36 0)
+			(at 80.01 171.45 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3011,7 +2957,7 @@
 			)
 		)
 		(property "MPN" "1715721"
-			(at 148.59 213.36 0)
+			(at 80.01 171.45 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3020,7 +2966,7 @@
 			)
 		)
 		(property "LCSC" "C480516"
-			(at 148.59 213.36 0)
+			(at 80.01 171.45 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3045,7 +2991,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R")
-		(at 97.79 171.45 0)
+		(at 69.85 142.24 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3053,7 +2999,7 @@
 		(dnp no)
 		(uuid "7f644fe6-41e8-5730-a4a8-4456a6381341")
 		(property "Reference" "R21"
-			(at 101.6 170.18 0)
+			(at 73.66 140.97 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3062,7 +3008,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 101.6 172.72 0)
+			(at 73.66 143.51 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3071,7 +3017,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_0603_1608Metric"
-			(at 430.53 213.36 0)
+			(at 402.59 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3080,7 +3026,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0710KL"
-			(at 430.53 213.36 0)
+			(at 402.59 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3089,7 +3035,7 @@
 			)
 		)
 		(property "LCSC" "C95204"
-			(at 430.53 213.36 0)
+			(at 402.59 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3114,7 +3060,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R")
-		(at 134.62 171.45 0)
+		(at 87.63 142.24 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3122,7 +3068,7 @@
 		(dnp no)
 		(uuid "b1aa1d97-a202-5a1b-8664-371b3434688f")
 		(property "Reference" "R27"
-			(at 138.43 170.18 0)
+			(at 91.44 140.97 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3131,7 +3077,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 138.43 172.72 0)
+			(at 91.44 143.51 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3140,7 +3086,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_0603_1608Metric"
-			(at 524.51 213.36 0)
+			(at 477.52 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3149,7 +3095,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0710KL"
-			(at 524.51 213.36 0)
+			(at 477.52 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3158,7 +3104,7 @@
 			)
 		)
 		(property "LCSC" "C95204"
-			(at 524.51 213.36 0)
+			(at 477.52 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3183,7 +3129,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R")
-		(at 170.18 215.9 0)
+		(at 101.6 173.99 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3191,7 +3137,7 @@
 		(dnp no)
 		(uuid "a96ff012-6ca7-5267-a7f3-8981927ccafe")
 		(property "Reference" "R22"
-			(at 173.99 214.63 0)
+			(at 105.41 172.72 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3200,7 +3146,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 173.99 217.17 0)
+			(at 105.41 175.26 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3209,7 +3155,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_0603_1608Metric"
-			(at 242.57 213.36 0)
+			(at 173.99 171.45 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3218,7 +3164,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0710KL"
-			(at 242.57 213.36 0)
+			(at 173.99 171.45 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3227,7 +3173,7 @@
 			)
 		)
 		(property "LCSC" "C95204"
-			(at 242.57 213.36 0)
+			(at 173.99 171.45 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3252,7 +3198,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R")
-		(at 97.79 215.9 0)
+		(at 69.85 186.69 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3260,7 +3206,7 @@
 		(dnp no)
 		(uuid "10620454-4ae7-5b5a-bb3f-bf49168efb39")
 		(property "Reference" "R32"
-			(at 101.6 214.63 0)
+			(at 73.66 185.42 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3269,7 +3215,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 101.6 217.17 0)
+			(at 73.66 187.96 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3278,7 +3224,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_0603_1608Metric"
-			(at 336.55 213.36 0)
+			(at 308.61 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3287,7 +3233,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0710KL"
-			(at 336.55 213.36 0)
+			(at 308.61 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3296,7 +3242,7 @@
 			)
 		)
 		(property "LCSC" "C95204"
-			(at 336.55 213.36 0)
+			(at 308.61 184.15 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3319,20 +3265,9 @@
 			)
 		)
 	)
-	(text "04  HARDWARE ARM"
-		(at 251.46 140.97 0)
-		(effects
-			(font
-				(size 1.6 1.6)
-				(bold yes)
-			)
-			(justify left top)
-		)
-		(uuid "cd03dfb5-ccf6-457a-9ff2-aeeadebc1b63")
-	)
 	(symbol
 		(lib_id "SmartBench:Connector_Generic__Conn_01x02")
-		(at 285.75 184.15 180)
+		(at 152.4 147.32 180)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3340,7 +3275,7 @@
 		(dnp no)
 		(uuid "8cb639d8-33fa-597b-bf25-0182dcbfc220")
 		(property "Reference" "J4"
-			(at 285.75 177.8 0)
+			(at 152.4 140.97 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3348,7 +3283,7 @@
 			)
 		)
 		(property "Value" "ARM switch harness"
-			(at 285.75 180.34 0)
+			(at 152.4 143.51 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3356,7 +3291,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:JSTXH2VN"
-			(at 54.61 288.29 0)
+			(at -78.74 251.46 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3365,7 +3300,7 @@
 			)
 		)
 		(property "MPN" "B2B-XH-A(LF)(SN)"
-			(at 54.61 288.29 0)
+			(at -78.74 251.46 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3374,7 +3309,7 @@
 			)
 		)
 		(property "LCSC" "C158012"
-			(at 54.61 288.29 0)
+			(at -78.74 251.46 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3399,7 +3334,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:Device__R")
-		(at 341.63 196.85 0)
+		(at 208.28 160.02 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -3407,7 +3342,7 @@
 		(dnp no)
 		(uuid "d77ea8ed-b44d-55a0-af1a-29044be52354")
 		(property "Reference" "R44"
-			(at 345.44 195.58 0)
+			(at 212.09 158.75 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3416,7 +3351,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 345.44 198.12 0)
+			(at 212.09 161.29 0)
 			(effects
 				(font
 					(size 1.05 1.05)
@@ -3425,7 +3360,7 @@
 			)
 		)
 		(property "Footprint" "SmartBench:R_0603_1608Metric"
-			(at 148.59 288.29 0)
+			(at 15.24 251.46 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3434,7 +3369,7 @@
 			)
 		)
 		(property "MPN" "0603WAF1001T5E"
-			(at 148.59 288.29 0)
+			(at 15.24 251.46 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3443,7 +3378,7 @@
 			)
 		)
 		(property "LCSC" "C21190"
-			(at 148.59 288.29 0)
+			(at 15.24 251.46 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3468,7 +3403,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:power__PWR_FLAG")
-		(at 31.75 273.05 0)
+		(at 227.33 138.43 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -3476,7 +3411,7 @@
 		(dnp no)
 		(uuid "c6fdd090-84bd-5557-a5c6-55034c7d6cc6")
 		(property "Reference" "#FLG20"
-			(at 31.75 273.05 0)
+			(at 227.33 138.43 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3485,7 +3420,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 31.75 273.05 0)
+			(at 227.33 138.43 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3507,8 +3442,8 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 273.05)
-			(xy 31.75 275.59)
+			(xy 227.33 138.43)
+			(xy 227.33 140.97)
 		)
 		(stroke
 			(width 0)
@@ -3518,7 +3453,7 @@
 	)
 	(global_label "DUT_SUPPLY_5V"
 		(shape passive)
-		(at 31.75 275.59 270)
+		(at 227.33 140.97 270)
 		(effects
 			(font
 				(size .9 .9)
@@ -3527,7 +3462,7 @@
 		)
 		(uuid "465fe3f2-a86e-4103-8ce2-73465037fb33")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 31.75 275.59 0)
+			(at 227.33 140.97 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -3538,7 +3473,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:power__PWR_FLAG")
-		(at 101.6 273.05 0)
+		(at 238.76 135.89 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -3546,7 +3481,7 @@
 		(dnp no)
 		(uuid "d242059a-6ef5-52b3-b214-5652c5b19f41")
 		(property "Reference" "#FLG21"
-			(at 101.6 273.05 0)
+			(at 238.76 135.89 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3555,7 +3490,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 101.6 273.05 0)
+			(at 238.76 135.89 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3577,8 +3512,8 @@
 	)
 	(wire
 		(pts
-			(xy 101.6 273.05)
-			(xy 101.6 275.59)
+			(xy 238.76 135.89)
+			(xy 238.76 138.43)
 		)
 		(stroke
 			(width 0)
@@ -3588,7 +3523,7 @@
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
-		(at 101.6 275.59 270)
+		(at 238.76 138.43 270)
 		(effects
 			(font
 				(size .9 .9)
@@ -3597,7 +3532,7 @@
 		)
 		(uuid "0c9e23fd-e8b4-4407-a0a8-cccf7323e0de")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 101.6 275.59 0)
+			(at 238.76 138.43 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -3608,7 +3543,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:power__PWR_FLAG")
-		(at 171.45 273.05 0)
+		(at 250.19 133.35 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -3616,7 +3551,7 @@
 		(dnp no)
 		(uuid "a8254f42-ec48-505f-9406-01991e0dae4e")
 		(property "Reference" "#FLG22"
-			(at 171.45 273.05 0)
+			(at 250.19 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3625,7 +3560,7 @@
 			)
 		)
 		(property "Value" "PWR_FLAG"
-			(at 171.45 273.05 0)
+			(at 250.19 133.35 0)
 			(effects
 				(font
 					(size 1 1)
@@ -3647,8 +3582,8 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 273.05)
-			(xy 171.45 275.59)
+			(xy 250.19 133.35)
+			(xy 250.19 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3658,7 +3593,7 @@
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 171.45 275.59 270)
+		(at 250.19 135.89 270)
 		(effects
 			(font
 				(size .9 .9)
@@ -3667,7 +3602,7 @@
 		)
 		(uuid "f2745b7e-aef4-49fe-bb87-1a8e6c95e579")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 171.45 275.59 0)
+			(at 250.19 135.89 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -3678,8 +3613,8 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 60.96)
-			(xy 30.48 60.96)
+			(xy 26.67 44.45)
+			(xy 29.21 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3689,8 +3624,8 @@
 	)
 	(wire
 		(pts
-			(xy 27.94 58.42)
-			(xy 30.48 58.42)
+			(xy 26.67 41.91)
+			(xy 29.21 41.91)
 		)
 		(stroke
 			(width 0)
@@ -3700,8 +3635,8 @@
 	)
 	(wire
 		(pts
-			(xy 53.34 60.96)
-			(xy 50.8 60.96)
+			(xy 52.07 44.45)
+			(xy 49.53 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3711,8 +3646,8 @@
 	)
 	(wire
 		(pts
-			(xy 60.96 60.96)
-			(xy 63.5 60.96)
+			(xy 59.69 44.45)
+			(xy 62.23 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3722,8 +3657,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 68.58)
-			(xy 88.9 71.12)
+			(xy 87.63 52.07)
+			(xy 87.63 54.61)
 		)
 		(stroke
 			(width 0)
@@ -3733,8 +3668,8 @@
 	)
 	(wire
 		(pts
-			(xy 93.98 60.96)
-			(xy 96.52 60.96)
+			(xy 92.71 44.45)
+			(xy 95.25 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3744,8 +3679,8 @@
 	)
 	(wire
 		(pts
-			(xy 83.82 60.96)
-			(xy 81.28 60.96)
+			(xy 82.55 44.45)
+			(xy 80.01 44.45)
 		)
 		(stroke
 			(width 0)
@@ -3755,8 +3690,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 87.63)
-			(xy 88.9 85.09)
+			(xy 87.63 71.12)
+			(xy 87.63 68.58)
 		)
 		(stroke
 			(width 0)
@@ -3766,8 +3701,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 95.25)
-			(xy 88.9 97.79)
+			(xy 87.63 78.74)
+			(xy 87.63 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3777,8 +3712,8 @@
 	)
 	(wire
 		(pts
-			(xy 127.0 74.93)
-			(xy 127.0 72.39)
+			(xy 114.3 40.64)
+			(xy 114.3 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3788,8 +3723,8 @@
 	)
 	(wire
 		(pts
-			(xy 127.0 82.55)
-			(xy 127.0 85.09)
+			(xy 114.3 48.26)
+			(xy 114.3 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3799,8 +3734,8 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 74.93)
-			(xy 158.75 72.39)
+			(xy 146.05 40.64)
+			(xy 146.05 38.1)
 		)
 		(stroke
 			(width 0)
@@ -3810,8 +3745,8 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 82.55)
-			(xy 158.75 85.09)
+			(xy 146.05 48.26)
+			(xy 146.05 50.8)
 		)
 		(stroke
 			(width 0)
@@ -3821,8 +3756,8 @@
 	)
 	(wire
 		(pts
-			(xy 220.98 69.85)
-			(xy 218.44 69.85)
+			(xy 186.69 64.77)
+			(xy 184.15 64.77)
 		)
 		(stroke
 			(width 0)
@@ -3832,8 +3767,8 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 69.85)
-			(xy 243.84 69.85)
+			(xy 207.01 64.77)
+			(xy 209.55 64.77)
 		)
 		(stroke
 			(width 0)
@@ -3843,8 +3778,8 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 72.39)
-			(xy 243.84 72.39)
+			(xy 207.01 67.31)
+			(xy 209.55 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3854,8 +3789,8 @@
 	)
 	(wire
 		(pts
-			(xy 241.3 74.93)
-			(xy 243.84 74.93)
+			(xy 207.01 69.85)
+			(xy 209.55 69.85)
 		)
 		(stroke
 			(width 0)
@@ -3865,8 +3800,8 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 59.69)
-			(xy 231.14 57.15)
+			(xy 196.85 54.61)
+			(xy 196.85 52.07)
 		)
 		(stroke
 			(width 0)
@@ -3876,8 +3811,8 @@
 	)
 	(wire
 		(pts
-			(xy 231.14 85.09)
-			(xy 231.14 87.63)
+			(xy 196.85 80.01)
+			(xy 196.85 82.55)
 		)
 		(stroke
 			(width 0)
@@ -3887,8 +3822,8 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 88.9)
-			(xy 273.05 86.36)
+			(xy 238.76 83.82)
+			(xy 238.76 81.28)
 		)
 		(stroke
 			(width 0)
@@ -3898,8 +3833,8 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 96.52)
-			(xy 273.05 99.06)
+			(xy 238.76 91.44)
+			(xy 238.76 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3909,8 +3844,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 101.6)
-			(xy 200.66 99.06)
+			(xy 166.37 96.52)
+			(xy 166.37 93.98)
 		)
 		(stroke
 			(width 0)
@@ -3920,8 +3855,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 109.22)
-			(xy 200.66 111.76)
+			(xy 166.37 104.14)
+			(xy 166.37 106.68)
 		)
 		(stroke
 			(width 0)
@@ -3931,8 +3866,8 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 48.26)
-			(xy 273.05 45.72)
+			(xy 238.76 43.18)
+			(xy 238.76 40.64)
 		)
 		(stroke
 			(width 0)
@@ -3942,8 +3877,8 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 55.88)
-			(xy 273.05 58.42)
+			(xy 238.76 50.8)
+			(xy 238.76 53.34)
 		)
 		(stroke
 			(width 0)
@@ -3953,8 +3888,8 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 88.9)
-			(xy 307.34 86.36)
+			(xy 259.08 60.96)
+			(xy 259.08 58.42)
 		)
 		(stroke
 			(width 0)
@@ -3964,8 +3899,8 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 96.52)
-			(xy 307.34 99.06)
+			(xy 259.08 68.58)
+			(xy 259.08 71.12)
 		)
 		(stroke
 			(width 0)
@@ -3975,8 +3910,8 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 76.2)
-			(xy 337.82 76.2)
+			(xy 292.1 48.26)
+			(xy 289.56 48.26)
 		)
 		(stroke
 			(width 0)
@@ -3986,8 +3921,8 @@
 	)
 	(wire
 		(pts
-			(xy 342.9 73.66)
-			(xy 342.9 71.12)
+			(xy 294.64 45.72)
+			(xy 294.64 43.18)
 		)
 		(stroke
 			(width 0)
@@ -3997,8 +3932,8 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 73.66)
-			(xy 347.98 71.12)
+			(xy 299.72 45.72)
+			(xy 299.72 43.18)
 		)
 		(stroke
 			(width 0)
@@ -4008,8 +3943,8 @@
 	)
 	(wire
 		(pts
-			(xy 350.52 76.2)
-			(xy 353.06 76.2)
+			(xy 302.26 48.26)
+			(xy 304.8 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4019,8 +3954,8 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 187.96)
-			(xy 62.23 187.96)
+			(xy 31.75 158.75)
+			(xy 34.29 158.75)
 		)
 		(stroke
 			(width 0)
@@ -4030,8 +3965,8 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 185.42)
-			(xy 62.23 185.42)
+			(xy 31.75 156.21)
+			(xy 34.29 156.21)
 		)
 		(stroke
 			(width 0)
@@ -4041,8 +3976,8 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 182.88)
-			(xy 62.23 182.88)
+			(xy 31.75 153.67)
+			(xy 34.29 153.67)
 		)
 		(stroke
 			(width 0)
@@ -4052,8 +3987,8 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 180.34)
-			(xy 62.23 180.34)
+			(xy 31.75 151.13)
+			(xy 34.29 151.13)
 		)
 		(stroke
 			(width 0)
@@ -4063,8 +3998,8 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 177.8)
-			(xy 62.23 177.8)
+			(xy 31.75 148.59)
+			(xy 34.29 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4074,8 +4009,8 @@
 	)
 	(wire
 		(pts
-			(xy 59.69 175.26)
-			(xy 62.23 175.26)
+			(xy 31.75 146.05)
+			(xy 34.29 146.05)
 		)
 		(stroke
 			(width 0)
@@ -4085,8 +4020,8 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 182.88)
-			(xy 191.77 182.88)
+			(xy 125.73 140.97)
+			(xy 123.19 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4096,8 +4031,8 @@
 	)
 	(wire
 		(pts
-			(xy 194.31 185.42)
-			(xy 191.77 185.42)
+			(xy 125.73 143.51)
+			(xy 123.19 143.51)
 		)
 		(stroke
 			(width 0)
@@ -4107,8 +4042,8 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 167.64)
-			(xy 97.79 165.1)
+			(xy 69.85 138.43)
+			(xy 69.85 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4118,8 +4053,8 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 175.26)
-			(xy 97.79 177.8)
+			(xy 69.85 146.05)
+			(xy 69.85 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4129,8 +4064,8 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 167.64)
-			(xy 134.62 165.1)
+			(xy 87.63 138.43)
+			(xy 87.63 135.89)
 		)
 		(stroke
 			(width 0)
@@ -4140,8 +4075,8 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 175.26)
-			(xy 134.62 177.8)
+			(xy 87.63 146.05)
+			(xy 87.63 148.59)
 		)
 		(stroke
 			(width 0)
@@ -4151,8 +4086,8 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 212.09)
-			(xy 170.18 209.55)
+			(xy 101.6 170.18)
+			(xy 101.6 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4162,8 +4097,8 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 219.71)
-			(xy 170.18 222.25)
+			(xy 101.6 177.8)
+			(xy 101.6 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4173,8 +4108,8 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 212.09)
-			(xy 97.79 209.55)
+			(xy 69.85 182.88)
+			(xy 69.85 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4184,8 +4119,8 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 219.71)
-			(xy 97.79 222.25)
+			(xy 69.85 190.5)
+			(xy 69.85 193.04)
 		)
 		(stroke
 			(width 0)
@@ -4195,8 +4130,8 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 184.15)
-			(xy 293.37 184.15)
+			(xy 157.48 147.32)
+			(xy 160.02 147.32)
 		)
 		(stroke
 			(width 0)
@@ -4206,8 +4141,8 @@
 	)
 	(wire
 		(pts
-			(xy 290.83 181.61)
-			(xy 293.37 181.61)
+			(xy 157.48 144.78)
+			(xy 160.02 144.78)
 		)
 		(stroke
 			(width 0)
@@ -4217,8 +4152,8 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 193.04)
-			(xy 341.63 190.5)
+			(xy 208.28 156.21)
+			(xy 208.28 153.67)
 		)
 		(stroke
 			(width 0)
@@ -4228,8 +4163,8 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 200.66)
-			(xy 341.63 203.2)
+			(xy 208.28 163.83)
+			(xy 208.28 166.37)
 		)
 		(stroke
 			(width 0)
@@ -4239,8 +4174,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 60.96)
-			(xy 31.75 60.96)
+			(xy 29.21 44.45)
+			(xy 30.48 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4250,8 +4185,8 @@
 	)
 	(wire
 		(pts
-			(xy 31.75 60.96)
-			(xy 49.53 60.96)
+			(xy 30.48 44.45)
+			(xy 48.26 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4261,8 +4196,8 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 60.96)
-			(xy 50.8 60.96)
+			(xy 48.26 44.45)
+			(xy 49.53 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4272,8 +4207,8 @@
 	)
 	(wire
 		(pts
-			(xy 30.48 60.96)
-			(xy 30.48 63.5)
+			(xy 29.21 44.45)
+			(xy 29.21 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4283,7 +4218,7 @@
 	)
 	(global_label "DUT_SUPPLY_5V"
 		(shape passive)
-		(at 30.48 63.5 270)
+		(at 29.21 46.99 270)
 		(effects
 			(font
 				(size .9 .9)
@@ -4292,7 +4227,7 @@
 		)
 		(uuid "8acd31a5-7fd9-49d9-bfa5-1cd8812f983e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.48 63.5 0)
+			(at 29.21 46.99 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -4302,15 +4237,15 @@
 		)
 	)
 	(junction
-		(at 30.48 60.96)
+		(at 29.21 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ed7143f0-cfa6-4316-91ca-ca5d875d4461")
 	)
 	(wire
 		(pts
-			(xy 63.5 60.96)
-			(xy 64.77 60.96)
+			(xy 62.23 44.45)
+			(xy 63.5 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4320,8 +4255,8 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 60.96)
-			(xy 80.01 60.96)
+			(xy 63.5 44.45)
+			(xy 78.74 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4331,8 +4266,8 @@
 	)
 	(wire
 		(pts
-			(xy 80.01 60.96)
-			(xy 81.28 60.96)
+			(xy 78.74 44.45)
+			(xy 80.01 44.45)
 		)
 		(stroke
 			(width 0)
@@ -4342,8 +4277,8 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 60.96)
-			(xy 63.5 63.5)
+			(xy 62.23 44.45)
+			(xy 62.23 46.99)
 		)
 		(stroke
 			(width 0)
@@ -4353,7 +4288,7 @@
 	)
 	(global_label "VIN_FUSED"
 		(shape passive)
-		(at 63.5 63.5 270)
+		(at 62.23 46.99 270)
 		(effects
 			(font
 				(size .9 .9)
@@ -4362,7 +4297,7 @@
 		)
 		(uuid "e485d0b9-077c-44cd-8b13-99b665b4c9a1")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 63.5 63.5 0)
+			(at 62.23 46.99 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -4372,15 +4307,15 @@
 		)
 	)
 	(junction
-		(at 63.5 60.96)
+		(at 62.23 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1da38939-24d9-43f2-ba1c-450eb3bed5d2")
 	)
 	(wire
 		(pts
-			(xy 88.9 71.12)
-			(xy 88.9 72.39)
+			(xy 87.63 54.61)
+			(xy 87.63 55.88)
 		)
 		(stroke
 			(width 0)
@@ -4390,8 +4325,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 72.39)
-			(xy 88.9 83.82)
+			(xy 87.63 55.88)
+			(xy 87.63 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4401,8 +4336,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 83.82)
-			(xy 88.9 85.09)
+			(xy 87.63 67.31)
+			(xy 87.63 68.58)
 		)
 		(stroke
 			(width 0)
@@ -4412,8 +4347,8 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 71.12)
-			(xy 86.36 71.12)
+			(xy 87.63 54.61)
+			(xy 85.09 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4423,7 +4358,7 @@
 	)
 	(global_label "REVERSE_PMOS_GATE"
 		(shape passive)
-		(at 86.36 71.12 180)
+		(at 85.09 54.61 180)
 		(effects
 			(font
 				(size .9 .9)
@@ -4432,7 +4367,7 @@
 		)
 		(uuid "36bd8874-1eff-416d-9bb4-a1bc58750dd0")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 86.36 71.12 0)
+			(at 85.09 54.61 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -4442,15 +4377,15 @@
 		)
 	)
 	(junction
-		(at 88.9 71.12)
+		(at 87.63 54.61)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "89c1486b-d3cf-47ea-b583-be2a5fbaa9cc")
 	)
 	(wire
 		(pts
-			(xy 127.0 72.39)
-			(xy 127.0 71.12)
+			(xy 114.3 38.1)
+			(xy 114.3 36.83)
 		)
 		(stroke
 			(width 0)
@@ -4460,8 +4395,8 @@
 	)
 	(wire
 		(pts
-			(xy 127.0 71.12)
-			(xy 158.75 71.12)
+			(xy 114.3 36.83)
+			(xy 146.05 36.83)
 		)
 		(stroke
 			(width 0)
@@ -4471,8 +4406,8 @@
 	)
 	(wire
 		(pts
-			(xy 158.75 71.12)
-			(xy 158.75 72.39)
+			(xy 146.05 36.83)
+			(xy 146.05 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4482,8 +4417,8 @@
 	)
 	(wire
 		(pts
-			(xy 127.0 72.39)
-			(xy 129.54 72.39)
+			(xy 114.3 38.1)
+			(xy 116.84 38.1)
 		)
 		(stroke
 			(width 0)
@@ -4493,7 +4428,7 @@
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
-		(at 129.54 72.39 0)
+		(at 116.84 38.1 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -4502,7 +4437,7 @@
 		)
 		(uuid "ef6cc173-5592-415f-88fd-865504ce7c6d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 129.54 72.39 0)
+			(at 116.84 38.1 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -4512,15 +4447,15 @@
 		)
 	)
 	(junction
-		(at 127.0 72.39)
+		(at 114.3 38.1)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "481da696-7557-4e79-8e1b-af825d197b6d")
 	)
 	(wire
 		(pts
-			(xy 218.44 69.85)
-			(xy 217.17 69.85)
+			(xy 184.15 64.77)
+			(xy 182.88 64.77)
 		)
 		(stroke
 			(width 0)
@@ -4530,8 +4465,8 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 69.85)
-			(xy 217.17 97.79)
+			(xy 182.88 64.77)
+			(xy 182.88 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4541,8 +4476,8 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 97.79)
-			(xy 200.66 97.79)
+			(xy 182.88 92.71)
+			(xy 166.37 92.71)
 		)
 		(stroke
 			(width 0)
@@ -4552,8 +4487,8 @@
 	)
 	(wire
 		(pts
-			(xy 200.66 97.79)
-			(xy 200.66 99.06)
+			(xy 166.37 92.71)
+			(xy 166.37 93.98)
 		)
 		(stroke
 			(width 0)
@@ -4563,8 +4498,8 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 69.85)
-			(xy 218.44 67.31)
+			(xy 184.15 64.77)
+			(xy 184.15 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4574,7 +4509,7 @@
 	)
 	(global_label "DUT_ENABLE"
 		(shape passive)
-		(at 218.44 67.31 90)
+		(at 184.15 62.23 90)
 		(effects
 			(font
 				(size .9 .9)
@@ -4583,7 +4518,7 @@
 		)
 		(uuid "26dc6a18-dbba-41fb-badb-8f9ca4dd80e5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 218.44 67.31 0)
+			(at 184.15 62.23 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -4593,15 +4528,15 @@
 		)
 	)
 	(junction
-		(at 218.44 69.85)
+		(at 184.15 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d128e475-74d8-4487-b6a0-a637ccf5ca66")
 	)
 	(wire
 		(pts
-			(xy 243.84 69.85)
-			(xy 245.11 69.85)
+			(xy 209.55 64.77)
+			(xy 210.82 64.77)
 		)
 		(stroke
 			(width 0)
@@ -4611,8 +4546,8 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 69.85)
-			(xy 245.11 59.69)
+			(xy 210.82 64.77)
+			(xy 210.82 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4622,8 +4557,8 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 59.69)
-			(xy 273.05 59.69)
+			(xy 210.82 54.61)
+			(xy 238.76 54.61)
 		)
 		(stroke
 			(width 0)
@@ -4633,8 +4568,8 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 59.69)
-			(xy 273.05 58.42)
+			(xy 238.76 54.61)
+			(xy 238.76 53.34)
 		)
 		(stroke
 			(width 0)
@@ -4644,8 +4579,8 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 69.85)
-			(xy 243.84 67.31)
+			(xy 209.55 64.77)
+			(xy 209.55 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4655,7 +4590,7 @@
 	)
 	(global_label "SWITCH_FAULT_N"
 		(shape passive)
-		(at 243.84 67.31 90)
+		(at 209.55 62.23 90)
 		(effects
 			(font
 				(size .9 .9)
@@ -4664,7 +4599,7 @@
 		)
 		(uuid "001eb4f6-e7c4-4324-bffd-2ee3d9a407d9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 243.84 67.31 0)
+			(at 209.55 62.23 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -4674,15 +4609,15 @@
 		)
 	)
 	(junction
-		(at 243.84 69.85)
+		(at 209.55 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0f7b1c82-5256-4312-a0a0-fbf60d634448")
 	)
 	(wire
 		(pts
-			(xy 243.84 72.39)
-			(xy 245.11 72.39)
+			(xy 209.55 67.31)
+			(xy 210.82 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4692,8 +4627,8 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 72.39)
-			(xy 273.05 72.39)
+			(xy 210.82 67.31)
+			(xy 238.76 67.31)
 		)
 		(stroke
 			(width 0)
@@ -4703,8 +4638,8 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 72.39)
-			(xy 273.05 85.09)
+			(xy 238.76 67.31)
+			(xy 238.76 80.01)
 		)
 		(stroke
 			(width 0)
@@ -4714,8 +4649,8 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 85.09)
-			(xy 273.05 86.36)
+			(xy 238.76 80.01)
+			(xy 238.76 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4725,8 +4660,8 @@
 	)
 	(wire
 		(pts
-			(xy 273.05 86.36)
-			(xy 275.59 86.36)
+			(xy 238.76 81.28)
+			(xy 241.3 81.28)
 		)
 		(stroke
 			(width 0)
@@ -4736,7 +4671,7 @@
 	)
 	(global_label "ILIM_SET"
 		(shape passive)
-		(at 275.59 86.36 0)
+		(at 241.3 81.28 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -4745,7 +4680,7 @@
 		)
 		(uuid "b3e125e1-9489-406c-9503-be4f98e203da")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 275.59 86.36 0)
+			(at 241.3 81.28 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -4755,15 +4690,15 @@
 		)
 	)
 	(junction
-		(at 273.05 86.36)
+		(at 238.76 81.28)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "43687e56-82f4-4ba1-85fa-e27a1dce0a45")
 	)
 	(wire
 		(pts
-			(xy 307.34 86.36)
-			(xy 307.34 85.09)
+			(xy 259.08 58.42)
+			(xy 259.08 57.15)
 		)
 		(stroke
 			(width 0)
@@ -4773,8 +4708,8 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 85.09)
-			(xy 307.34 76.2)
+			(xy 259.08 57.15)
+			(xy 259.08 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4784,8 +4719,8 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 76.2)
-			(xy 336.55 76.2)
+			(xy 259.08 48.26)
+			(xy 288.29 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4795,8 +4730,8 @@
 	)
 	(wire
 		(pts
-			(xy 336.55 76.2)
-			(xy 337.82 76.2)
+			(xy 288.29 48.26)
+			(xy 289.56 48.26)
 		)
 		(stroke
 			(width 0)
@@ -4806,8 +4741,8 @@
 	)
 	(wire
 		(pts
-			(xy 307.34 86.36)
-			(xy 309.88 86.36)
+			(xy 259.08 58.42)
+			(xy 261.62 58.42)
 		)
 		(stroke
 			(width 0)
@@ -4817,7 +4752,7 @@
 	)
 	(global_label "SW_OUT"
 		(shape passive)
-		(at 309.88 86.36 0)
+		(at 261.62 58.42 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -4826,7 +4761,7 @@
 		)
 		(uuid "9d5f5320-29b6-4b8d-9201-c28b1afb0b44")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 309.88 86.36 0)
+			(at 261.62 58.42 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -4836,15 +4771,15 @@
 		)
 	)
 	(junction
-		(at 307.34 86.36)
+		(at 259.08 58.42)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "99fe3a85-81d5-41cc-ab95-f315dceb9e5b")
 	)
 	(wire
 		(pts
-			(xy 191.77 182.88)
-			(xy 190.5 182.88)
+			(xy 123.19 140.97)
+			(xy 121.92 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4854,8 +4789,8 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 182.88)
-			(xy 170.18 182.88)
+			(xy 121.92 140.97)
+			(xy 101.6 140.97)
 		)
 		(stroke
 			(width 0)
@@ -4865,8 +4800,8 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 182.88)
-			(xy 170.18 208.28)
+			(xy 101.6 140.97)
+			(xy 101.6 166.37)
 		)
 		(stroke
 			(width 0)
@@ -4876,8 +4811,8 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 208.28)
-			(xy 170.18 209.55)
+			(xy 101.6 166.37)
+			(xy 101.6 167.64)
 		)
 		(stroke
 			(width 0)
@@ -4887,8 +4822,8 @@
 	)
 	(wire
 		(pts
-			(xy 191.77 182.88)
-			(xy 191.77 180.34)
+			(xy 123.19 140.97)
+			(xy 123.19 138.43)
 		)
 		(stroke
 			(width 0)
@@ -4898,7 +4833,7 @@
 	)
 	(global_label "DUT_OUT"
 		(shape passive)
-		(at 191.77 180.34 90)
+		(at 123.19 138.43 90)
 		(effects
 			(font
 				(size .9 .9)
@@ -4907,7 +4842,7 @@
 		)
 		(uuid "347a7d62-cf17-48da-a976-b3adb8e8dec9")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.77 180.34 0)
+			(at 123.19 138.43 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -4917,15 +4852,15 @@
 		)
 	)
 	(junction
-		(at 191.77 182.88)
+		(at 123.19 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "811b08e3-477f-42e7-b8c4-8d68405b017e")
 	)
 	(wire
 		(pts
-			(xy 62.23 182.88)
-			(xy 63.5 182.88)
+			(xy 34.29 153.67)
+			(xy 35.56 153.67)
 		)
 		(stroke
 			(width 0)
@@ -4935,8 +4870,8 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 182.88)
-			(xy 76.2 182.88)
+			(xy 35.56 153.67)
+			(xy 48.26 153.67)
 		)
 		(stroke
 			(width 0)
@@ -4946,8 +4881,8 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 182.88)
-			(xy 76.2 208.28)
+			(xy 48.26 153.67)
+			(xy 48.26 179.07)
 		)
 		(stroke
 			(width 0)
@@ -4957,8 +4892,8 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 208.28)
-			(xy 97.79 208.28)
+			(xy 48.26 179.07)
+			(xy 69.85 179.07)
 		)
 		(stroke
 			(width 0)
@@ -4968,8 +4903,8 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 208.28)
-			(xy 97.79 209.55)
+			(xy 69.85 179.07)
+			(xy 69.85 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4979,8 +4914,8 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 209.55)
-			(xy 100.33 209.55)
+			(xy 69.85 180.34)
+			(xy 72.39 180.34)
 		)
 		(stroke
 			(width 0)
@@ -4990,7 +4925,7 @@
 	)
 	(global_label "REF_BUS"
 		(shape passive)
-		(at 100.33 209.55 0)
+		(at 72.39 180.34 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -4999,7 +4934,7 @@
 		)
 		(uuid "a3c05283-68e7-4ae4-8d0b-30df8dc20c8e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.33 209.55 0)
+			(at 72.39 180.34 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5009,15 +4944,15 @@
 		)
 	)
 	(junction
-		(at 97.79 209.55)
+		(at 69.85 180.34)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ea68e34b-0573-4b63-b50f-67d4f541954e")
 	)
 	(wire
 		(pts
-			(xy 62.23 177.8)
-			(xy 63.5 177.8)
+			(xy 34.29 148.59)
+			(xy 35.56 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5027,8 +4962,8 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 177.8)
-			(xy 63.5 179.07)
+			(xy 35.56 148.59)
+			(xy 35.56 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5038,8 +4973,8 @@
 	)
 	(wire
 		(pts
-			(xy 63.5 179.07)
-			(xy 97.79 179.07)
+			(xy 35.56 149.86)
+			(xy 69.85 149.86)
 		)
 		(stroke
 			(width 0)
@@ -5049,8 +4984,8 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 179.07)
-			(xy 97.79 177.8)
+			(xy 69.85 149.86)
+			(xy 69.85 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5060,8 +4995,8 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 177.8)
-			(xy 95.25 177.8)
+			(xy 69.85 148.59)
+			(xy 67.31 148.59)
 		)
 		(stroke
 			(width 0)
@@ -5071,7 +5006,7 @@
 	)
 	(global_label "DUT_MODE_N"
 		(shape passive)
-		(at 95.25 177.8 180)
+		(at 67.31 148.59 180)
 		(effects
 			(font
 				(size .9 .9)
@@ -5080,7 +5015,7 @@
 		)
 		(uuid "48ba7860-8cfc-4377-ae53-c4b0af68db30")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 95.25 177.8 0)
+			(at 67.31 148.59 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5090,15 +5025,15 @@
 		)
 	)
 	(junction
-		(at 97.79 177.8)
+		(at 69.85 148.59)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1784daf3-a442-4ee5-be9c-80bc3aef5a89")
 	)
 	(wire
 		(pts
-			(xy 293.37 181.61)
-			(xy 294.64 181.61)
+			(xy 160.02 144.78)
+			(xy 161.29 144.78)
 		)
 		(stroke
 			(width 0)
@@ -5108,8 +5043,8 @@
 	)
 	(wire
 		(pts
-			(xy 294.64 181.61)
-			(xy 341.63 181.61)
+			(xy 161.29 144.78)
+			(xy 208.28 144.78)
 		)
 		(stroke
 			(width 0)
@@ -5119,8 +5054,8 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 181.61)
-			(xy 341.63 189.23)
+			(xy 208.28 144.78)
+			(xy 208.28 152.4)
 		)
 		(stroke
 			(width 0)
@@ -5130,8 +5065,8 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 189.23)
-			(xy 341.63 190.5)
+			(xy 208.28 152.4)
+			(xy 208.28 153.67)
 		)
 		(stroke
 			(width 0)
@@ -5141,8 +5076,8 @@
 	)
 	(wire
 		(pts
-			(xy 293.37 181.61)
-			(xy 293.37 179.07)
+			(xy 160.02 144.78)
+			(xy 160.02 142.24)
 		)
 		(stroke
 			(width 0)
@@ -5152,7 +5087,7 @@
 	)
 	(global_label "ARM_PERMISSION"
 		(shape passive)
-		(at 293.37 179.07 90)
+		(at 160.02 142.24 90)
 		(effects
 			(font
 				(size .9 .9)
@@ -5161,7 +5096,7 @@
 		)
 		(uuid "10d70a38-010b-423b-8c94-3a3d9f572905")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 293.37 179.07 0)
+			(at 160.02 142.24 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5171,14 +5106,14 @@
 		)
 	)
 	(junction
-		(at 293.37 181.61)
+		(at 160.02 144.78)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3441c429-ef3b-493e-ae70-93b205bb3030")
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 30.48 58.42 0)
+		(at 29.21 41.91 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -5187,7 +5122,7 @@
 		)
 		(uuid "d897e066-ab03-42cb-9ef8-302c57ef314d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 30.48 58.42 0)
+			(at 29.21 41.91 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5198,7 +5133,7 @@
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
-		(at 96.52 60.96 0)
+		(at 95.25 44.45 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -5207,7 +5142,7 @@
 		)
 		(uuid "67624b04-f5e3-4928-83b5-11304caece54")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 96.52 60.96 0)
+			(at 95.25 44.45 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5218,7 +5153,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 88.9 97.79 0)
+		(at 87.63 81.28 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5226,7 +5161,7 @@
 		(dnp no)
 		(uuid "b0635529-3e7a-4228-b2f7-bd9bd17ef474")
 		(property "Reference" "#PWR0001"
-			(at 88.9 97.79 0)
+			(at 87.63 81.28 0)
 			(hide yes)
 			(effects
 				(font
@@ -5235,7 +5170,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 101.6 0)
+			(at 87.63 85.09 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5256,7 +5191,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 127.0 85.09 0)
+		(at 114.3 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5264,7 +5199,7 @@
 		(dnp no)
 		(uuid "9dae31a1-963e-42a4-8dc3-770fa457712b")
 		(property "Reference" "#PWR0002"
-			(at 127.0 85.09 0)
+			(at 114.3 50.8 0)
 			(hide yes)
 			(effects
 				(font
@@ -5273,7 +5208,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 127.0 88.9 0)
+			(at 114.3 54.61 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5294,7 +5229,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 158.75 85.09 0)
+		(at 146.05 50.8 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5302,7 +5237,7 @@
 		(dnp no)
 		(uuid "6bafd296-9918-472d-ac83-3fa7ab9d2bca")
 		(property "Reference" "#PWR0003"
-			(at 158.75 85.09 0)
+			(at 146.05 50.8 0)
 			(hide yes)
 			(effects
 				(font
@@ -5311,7 +5246,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 158.75 88.9 0)
+			(at 146.05 54.61 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5332,7 +5267,7 @@
 	)
 	(global_label "SW_OUT"
 		(shape passive)
-		(at 243.84 74.93 0)
+		(at 209.55 69.85 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -5341,7 +5276,7 @@
 		)
 		(uuid "12fa193a-ce8b-413a-b3be-65c747beb2ff")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 243.84 74.93 0)
+			(at 209.55 69.85 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5352,7 +5287,7 @@
 	)
 	(global_label "VIN_PROT"
 		(shape passive)
-		(at 231.14 57.15 90)
+		(at 196.85 52.07 90)
 		(effects
 			(font
 				(size .9 .9)
@@ -5361,7 +5296,7 @@
 		)
 		(uuid "9ce04764-b86c-4476-9b5b-e7b9670a9c7e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 231.14 57.15 0)
+			(at 196.85 52.07 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5372,7 +5307,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 231.14 87.63 0)
+		(at 196.85 82.55 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5380,7 +5315,7 @@
 		(dnp no)
 		(uuid "72b53458-f84d-4465-8e92-296d290e7875")
 		(property "Reference" "#PWR0004"
-			(at 231.14 87.63 0)
+			(at 196.85 82.55 0)
 			(hide yes)
 			(effects
 				(font
@@ -5389,7 +5324,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 231.14 91.44 0)
+			(at 196.85 86.36 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5410,7 +5345,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 273.05 99.06 0)
+		(at 238.76 93.98 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5418,7 +5353,7 @@
 		(dnp no)
 		(uuid "172204e0-783a-494d-a3d0-8b7e52c8ad8d")
 		(property "Reference" "#PWR0005"
-			(at 273.05 99.06 0)
+			(at 238.76 93.98 0)
 			(hide yes)
 			(effects
 				(font
@@ -5427,7 +5362,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 273.05 102.87 0)
+			(at 238.76 97.79 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5448,7 +5383,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 200.66 111.76 0)
+		(at 166.37 106.68 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5456,7 +5391,7 @@
 		(dnp no)
 		(uuid "93f0011e-c50b-4c6d-8295-f0f917ab4bfd")
 		(property "Reference" "#PWR0006"
-			(at 200.66 111.76 0)
+			(at 166.37 106.68 0)
 			(hide yes)
 			(effects
 				(font
@@ -5465,7 +5400,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 200.66 115.57 0)
+			(at 166.37 110.49 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5486,7 +5421,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:3V3")
-		(at 273.05 45.72 0)
+		(at 238.76 40.64 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5494,7 +5429,7 @@
 		(dnp no)
 		(uuid "f7df87d7-74fc-45c0-a5ee-69cbd0c4888f")
 		(property "Reference" "#PWR0007"
-			(at 273.05 45.72 0)
+			(at 238.76 40.64 0)
 			(hide yes)
 			(effects
 				(font
@@ -5503,7 +5438,7 @@
 			)
 		)
 		(property "Value" "3V3"
-			(at 273.05 41.91 0)
+			(at 238.76 36.83 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5524,7 +5459,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 307.34 99.06 0)
+		(at 259.08 71.12 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5532,7 +5467,7 @@
 		(dnp no)
 		(uuid "8d7af0db-269d-449a-9654-e5438023d77c")
 		(property "Reference" "#PWR0008"
-			(at 307.34 99.06 0)
+			(at 259.08 71.12 0)
 			(hide yes)
 			(effects
 				(font
@@ -5541,7 +5476,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 307.34 102.87 0)
+			(at 259.08 74.93 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5562,7 +5497,7 @@
 	)
 	(global_label "SHUNT_P"
 		(shape passive)
-		(at 342.9 71.12 90)
+		(at 294.64 43.18 90)
 		(effects
 			(font
 				(size .9 .9)
@@ -5571,7 +5506,7 @@
 		)
 		(uuid "26fd9142-8b59-4681-af0c-bd6c1718502f")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 342.9 71.12 0)
+			(at 294.64 43.18 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5582,7 +5517,7 @@
 	)
 	(global_label "SHUNT_N"
 		(shape passive)
-		(at 347.98 71.12 90)
+		(at 299.72 43.18 90)
 		(effects
 			(font
 				(size .9 .9)
@@ -5591,7 +5526,7 @@
 		)
 		(uuid "be5adbe3-2b64-4d8b-b73c-8593e733192e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 347.98 71.12 0)
+			(at 299.72 43.18 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5602,7 +5537,7 @@
 	)
 	(global_label "MON_OUT"
 		(shape passive)
-		(at 353.06 76.2 0)
+		(at 304.8 48.26 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -5611,7 +5546,7 @@
 		)
 		(uuid "9d61a9b4-f53b-4359-bece-86038b1bda82")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 353.06 76.2 0)
+			(at 304.8 48.26 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5622,7 +5557,7 @@
 	)
 	(global_label "MON_OUT"
 		(shape passive)
-		(at 62.23 187.96 0)
+		(at 34.29 158.75 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -5631,7 +5566,7 @@
 		)
 		(uuid "4a094c40-adba-4aa6-b6a3-8e403ab2ca5d")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 187.96 0)
+			(at 34.29 158.75 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5642,7 +5577,7 @@
 	)
 	(global_label "DUT_OUT"
 		(shape passive)
-		(at 62.23 185.42 0)
+		(at 34.29 156.21 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -5651,7 +5586,7 @@
 		)
 		(uuid "5c5cb9fe-c8ed-4f1b-b3ce-0c585f7e0346")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 185.42 0)
+			(at 34.29 156.21 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5662,7 +5597,7 @@
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 62.23 180.34 0)
+		(at 34.29 151.13 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -5671,7 +5606,7 @@
 		)
 		(uuid "7f2f54c2-3df7-482b-99f3-d34172396474")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 180.34 0)
+			(at 34.29 151.13 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5682,7 +5617,7 @@
 	)
 	(global_label "TEST_MODE_N"
 		(shape passive)
-		(at 62.23 175.26 0)
+		(at 34.29 146.05 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -5691,7 +5626,7 @@
 		)
 		(uuid "6e546606-a327-41f8-9e8a-4970dd431b32")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 62.23 175.26 0)
+			(at 34.29 146.05 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5702,7 +5637,7 @@
 	)
 	(global_label "GND"
 		(shape passive)
-		(at 191.77 185.42 180)
+		(at 123.19 143.51 180)
 		(effects
 			(font
 				(size .9 .9)
@@ -5711,7 +5646,7 @@
 		)
 		(uuid "e9902c02-dc35-4186-9ca5-78f0c35806a7")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 191.77 185.42 0)
+			(at 123.19 143.51 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5722,7 +5657,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:3V3")
-		(at 97.79 165.1 0)
+		(at 69.85 135.89 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5730,7 +5665,7 @@
 		(dnp no)
 		(uuid "421b4918-c50c-4f2e-af3f-03160e90ca20")
 		(property "Reference" "#PWR0009"
-			(at 97.79 165.1 0)
+			(at 69.85 135.89 0)
 			(hide yes)
 			(effects
 				(font
@@ -5739,7 +5674,7 @@
 			)
 		)
 		(property "Value" "3V3"
-			(at 97.79 161.29 0)
+			(at 69.85 132.08 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5760,7 +5695,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:3V3")
-		(at 134.62 165.1 0)
+		(at 87.63 135.89 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5768,7 +5703,7 @@
 		(dnp no)
 		(uuid "f2f5ef8f-d061-4dd9-ad21-c0549c9264fb")
 		(property "Reference" "#PWR0010"
-			(at 134.62 165.1 0)
+			(at 87.63 135.89 0)
 			(hide yes)
 			(effects
 				(font
@@ -5777,7 +5712,7 @@
 			)
 		)
 		(property "Value" "3V3"
-			(at 134.62 161.29 0)
+			(at 87.63 132.08 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5798,7 +5733,7 @@
 	)
 	(global_label "TEST_MODE_N"
 		(shape passive)
-		(at 134.62 177.8 270)
+		(at 87.63 148.59 270)
 		(effects
 			(font
 				(size .9 .9)
@@ -5807,7 +5742,7 @@
 		)
 		(uuid "3b7b9228-ff04-440a-9579-56be88634e08")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 134.62 177.8 0)
+			(at 87.63 148.59 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5818,7 +5753,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 170.18 222.25 0)
+		(at 101.6 180.34 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5826,7 +5761,7 @@
 		(dnp no)
 		(uuid "879cfe57-bdec-416a-8551-8b93de257fbf")
 		(property "Reference" "#PWR0011"
-			(at 170.18 222.25 0)
+			(at 101.6 180.34 0)
 			(hide yes)
 			(effects
 				(font
@@ -5835,7 +5770,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 226.06 0)
+			(at 101.6 184.15 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5856,7 +5791,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 97.79 222.25 0)
+		(at 69.85 193.04 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5864,7 +5799,7 @@
 		(dnp no)
 		(uuid "8c0347a9-ca3a-41fc-b87f-739a5ab120dd")
 		(property "Reference" "#PWR0012"
-			(at 97.79 222.25 0)
+			(at 69.85 193.04 0)
 			(hide yes)
 			(effects
 				(font
@@ -5873,7 +5808,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 97.79 226.06 0)
+			(at 69.85 196.85 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5894,7 +5829,7 @@
 	)
 	(global_label "3V3"
 		(shape passive)
-		(at 293.37 184.15 0)
+		(at 160.02 147.32 0)
 		(effects
 			(font
 				(size .9 .9)
@@ -5903,7 +5838,7 @@
 		)
 		(uuid "c00864ce-d762-414a-9716-751d72816e8b")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 293.37 184.15 0)
+			(at 160.02 147.32 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5914,7 +5849,7 @@
 	)
 	(symbol
 		(lib_id "SmartBench:GND")
-		(at 341.63 203.2 0)
+		(at 208.28 166.37 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom no)
@@ -5922,7 +5857,7 @@
 		(dnp no)
 		(uuid "a03a1116-9793-43f2-b636-04479538d6ca")
 		(property "Reference" "#PWR0013"
-			(at 341.63 203.2 0)
+			(at 208.28 166.37 0)
 			(hide yes)
 			(effects
 				(font
@@ -5931,7 +5866,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 341.63 207.01 0)
+			(at 208.28 170.18 0)
 			(effects
 				(font
 					(size .9 .9)
@@ -5949,5 +5884,81 @@
 				)
 			)
 		)
+	)
+	(text "SMARTBENCH PRO  /  POWER"
+		(at 12.7 10.16 0)
+		(effects
+			(font
+				(size 2.8 2.8)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "b33bbe6f-1df1-418f-a8a1-38c40a35f3ef")
+	)
+	(text "5 V regulated input • 350 mA continuous target • external selector and ARM switch"
+		(at 12.7 19.05 0)
+		(effects
+			(font
+				(size 1.13 1.13)
+			)
+			(justify left top)
+		)
+		(uuid "c2b9e855-b291-48d1-9c86-c64393ab766f")
+	)
+	(text "01  INPUT PROTECTION"
+		(at 12.7 27.94 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "afab6c72-ba40-43cd-a9ff-a817aedb66b7")
+	)
+	(text "02  CURRENT LIMIT / KELVIN SENSE"
+		(at 160.02 27.94 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "ae8f3ba6-3340-4252-9237-08abf393beee")
+	)
+	(text "03  MODE SELECTION / DISCHARGE"
+		(at 12.7 122.3 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "26d574fa-14ce-4a24-8d66-1dbcc67df3ed")
+	)
+	(text "04  HARDWARE ARM"
+		(at 142.24 122.3 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "60911a66-1a26-4b97-a72c-7391434875bf")
+	)
+	(text "POWER REFERENCES / NET DECLARATIONS"
+		(at 220.98 122.3 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "5f31baed-286f-4f6a-9b8d-2b2095ce09c6")
 	)
 )

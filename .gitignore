@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.kicad_prl
+*.lck
+~*.lck
+*-backups/
+validation/native-*.rpt
+validation/native.net
+fabrication/

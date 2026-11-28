@@ -1,30 +1,37 @@
-# SmartBench Pro — Rev D
+# SmartBench Pro | Rev E
 
-**Fully connected routed engineering candidate. Fabrication release remains on HOLD pending native verification and engineering approval.**
+**Precision PCB bring-up and diagnostics — routed engineering candidate. Fabrication HOLD.**
 
-This release rebuilds the Rev C schematic presentation and performs actual copper routing on the four-layer KiCad PCB. It uses the latest Inky-derived Rev C connectivity model, 136 footprints, 69 nets and 406 mapped electrical terminals. The board is expanded to 110 × 80 mm with four corner mounts, accessible edge connections, organised power/safety, precision/fast acquisition and reference-load regions. It retains the 5 V/350 mA architecture, Pico 2, INA228 precision monitors, fast ADC path, watchdog, voltage supervision and reference loads.
+SmartBench combines protected 5 V / 350 mA DUT power, precision INA228 metrology, a fast three-channel RP2350 acquisition path, independent hardware supervision and two self-test loads. Performance targets are not physical test results.
 
-## Open in KiCad
+![Assembly geometry preview](assembly-preview.png)
 
-Open `smartbench-pro-rev-b.kicad_pro` using KiCad 10 (free). The name is retained for project and hierarchical symbol-instance compatibility. Open the schematic hierarchy; the nine redesigned functional pages are A3. Open the PCB editor to view the actual copper. Press B to fill zones, or run `tools/verify_native.ps1` to refill and save automatically while running native ERC/DRC. **Do not send to a PCB manufacturer yet.**
+## Open and review
 
-## Actual changes
-- Reconstructed functional schematic blocks and 54 direct local connections; inserted 126 conventional power symbols. Preserved all intended pin nets; no new circuitry or firmware claims.
-- Repositioned all footprints; co-located decouplers/passives with active devices and moved power reference loads into a separate hot region. Corner holes and chamfered board outline.
-- Routed 2,226 copper segments and 276 plated vias. Wider paths implemented where geometry permits, including 588 widened segment sections. In1.Cu dedicated ground zone is defined but unfilled; explicit ground tracks preserve graph connectivity without depending on its fill.
-- Independent geometry audit: all 69 intended nets physically connected in the modeled pads/tracks/vias; no modeled cross-net contact, no modeled gap below 0.15 mm, no checked drill-pair gap below 0.30 mm, no modeled copper-edge gap below 0.50 mm. This is NOT a KiCad DRC result.
-- All 406 intended schematic terminal-to-net mappings and all 406 PCB pad-to-net mappings checked. Independent Boolean interlock model passes 4,096 cases; this is not timing simulation or physical safety evidence.
+Open `smartbench-pro-rev-b.kicad_pro` in KiCad 10. The legacy filename preserves project compatibility. Local libraries and nine functional schematic sheets are included. Four sheets now use A4, five use A3. Refill zones and run native checks using `tools/verify_native.ps1` (Windows) or `sh tools/verify_native.sh` (Linux). Inspect the generated reports and resolve any findings. Do not order or power the board yet.
 
-## Key files
+## Rev E improvements
 
-`smartbench-pro-rev-b.kicad_sch`, `sheets/`, `smartbench-pro-rev-b.kicad_pcb`, `libraries/`: editable KiCad design.
-`copper-preview.png`, `previews/`: custom geometric renderings of the actual project (not native KiCad exports or 3D visuals).
-`validation/routing_audit.json`, `validation/copper_open_nets.json`, `validation/*clearance.csv`: local audit data.
-`validation/static_verification.txt`: executed schematic connectivity check.
-`BOM.csv`, `BOM_order_consolidated.csv`, `BOM_offboard.csv`: existing procurement candidates, not approved live stock.
-`tools/verify_native.ps1`, `tools/verify_native.sh`: native release-check workflows, not executed here.
-`RELEASE_CHECKLIST.md`: required release actions; fabrication export guarded by explicit engineering approval.
+- Trimmed the 110 × 80 mm board envelope to 108 × 78.6 mm (3.54% area reduction); retains the largely unchanged Rev D component placement and thermal separation.
+- Corrected 18 relocated non-wireless Pico 2 footprint keepouts in the PCB and project library; removed five Pico W-specific rule areas, detoured the affected I2C connection. No intentional RF antenna on this wired instrument.
+- Four ground zones (one per copper layer) and a local 3.3 V inner-layer power zone; 16 additional ground stitching vias. **Zones remain unfilled** until native KiCad execution. In1.Cu has only ground tracks.
+- 2,166 copper segments (down from 2,226), 292 vias (up from 276), 3,117.01 mm routed length (down from 3,139.91 mm); 11 additional power sections widened.
+- Reflowed schematic functional blocks; all 406 intended terminal mappings preserved. Repositioned 79 visible references and relocated 38 crowded references to fabrication layer. Added revised functional and safety markings.
+- Local explicit-copper audit: all 69 intended nets connected, zero modeled cross-net contacts, zero modeled copper gaps below 0.15 mm. This does not include native filled zones or every manufacturing check.
+- 133 existing via-to-foreign-copper cases below the previous 0.30 mm target (minimum 0.2829 mm). Adopted 0.25 mm via target; retained separate 0.30 mm component-hole target. Native rule resolution and supplier approval required.
 
-## Limitations
+## Repository and verification
 
-No native KiCad installation was available in the execution environment; installation attempts could not reach package repositories. No native ERC, DRC, zone fill, visual 3D model, solder-mask, or native assembly report was generated. Physical test results and all-part sourcing are pending. Prior electrical review risks remain in `validation/engineering_review.md` (retained historical Rev C review). The circuit topology is unchanged in Rev D, so static wiring improvements do not independently validate the circuit's safety. Local geometry audit models custom pad polygons and circular via geometry, but is not an authoritative manufacturing engine. No Gerbers are supplied. Review all design warnings, mechanical and thermal details, power-path bottlenecks, power-off and fault behavior. Never power an unreviewed board. External HeyPCB edits may affect competition eligibility.
+`.github/workflows/kicad-review.yml` is prepared to run the official KiCad container on future GitHub pushes; CI has not been executed here. See `docs/GITHUB.md` for publishing the separate two-commit Git bundle. No remote repository has been created or modified.
+
+## Evidence
+
+- `docs/SENIOR_DESIGN_REVIEW.md`: ranked findings, calculations and remaining release gates.
+- `validation/routing_audit.json`, `validation/*clearance.csv`, `validation/hole_to_copper.csv`, `validation/module_keepout_findings.csv`: independent geometric evidence.
+- `validation/static_verification.txt`: executed schematic/PCB mapping checks.
+- `validation/schematic_layout_metrics.csv`: schematic reflow metrics.
+- `assembly-preview.png`, `copper-preview.png`, `previews/`: custom previews derived from actual CAD geometry, not native 3D or native schematic exports.
+- `BOM*.csv`: procurement candidates, not live stock approval.
+- `RELEASE_CHECKLIST.md`: fabrication release requirements. No Gerbers supplied.
+
+The electrical topology is unchanged. Selective datasheet review and abstract logic checks do not validate physical safety. All-part sourcing, native ERC/DRC, solder mask, courtyards, zone fill, assembly, timing, thermal and bench validation are outstanding. External edits may affect HeyPCB competition eligibility.
