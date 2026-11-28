@@ -1359,7 +1359,7 @@
 	(paper "A4")
 	(title_block
 		(title "SmartBench Pro | Fast")
-		(rev "H")
+		(rev "I")
 		(date "2026-11-29")
 		(comment 1 "Design review candidate | native ERC pending")
 	)

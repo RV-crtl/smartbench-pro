@@ -1,0 +1,7 @@
+Schematic geometry pin-to-label checks: 406 expected connected pins; 12 explicit unconnected pins
+Connectivity errors: 0
+
+PCB pad-map equality: 406 / 406
+PCB footprints: 136 tracks: 1274 zones: 31
+Ideal Boolean interlock checks: 4096 cases passed (not timing simulation)
+All CAD S-expressions parsed successfully (not native KiCad ERC/DRC).

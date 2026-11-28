@@ -1,0 +1,22 @@
+** Drc report for smartbench-pro-rev-b.kicad_pcb **
+** Created on 2026-11-28T19:29:34 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 1 DRC violations **
+[lib_footprint_mismatch]: Footprint 'RaspberryPi_Pico_Common_SMD' does not match copy in library 'SmartBench'
+    Local override; warning
+    @(30.5000 mm, 27.5000 mm): Footprint U1
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Solder mask aperture bridges items with different nets
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
