@@ -45829,7 +45829,7 @@
 			)
 		)
 	)
-	(gr_text "REV H"
+	(gr_text "REV I"
 		(at 42.0 60.0 0.0)
 		(layer "F.SilkS")
 		(uuid "f84a742f-69d9-43cb-b70a-55b6cc350713")

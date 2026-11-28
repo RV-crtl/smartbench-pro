@@ -1,0 +1,3 @@
+# Rev I — footprint library normalization and stricter manufacturing checks
+
+Rev H native KiCad 10.0.8: ERC zero, DRC one warning (Pico library mismatch), zero unconnected items and zero schematic/PCB parity findings. Rev I normalizes the Pico module library keepout polygon coordinates directly from the board instance at the actual placed origin; neither copper geometry nor board keepouts change. Re-enabled solder-mask aperture bridge, missing-courtyard and track-to-via centering checks that the imported project had disabled. All other original electrical and manufacturing rules remain; no exclusions added. Native Rev I results must be checked. No fabrication approval yet.
