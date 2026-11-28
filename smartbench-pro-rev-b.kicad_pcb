@@ -45781,7 +45781,7 @@
 			)
 		)
 	)
-	(gr_text "REV I"
+	(gr_text "REV K"
 		(at 42.0 60.0 0.0)
 		(layer "F.SilkS")
 		(uuid "f84a742f-69d9-43cb-b70a-55b6cc350713")
@@ -46232,7 +46232,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "PRECISION DIAGNOSTICS  /  REV G"
+	(gr_text "PRECISION DIAGNOSTICS  /  REV K"
 		(at 45 29 0)
 		(layer "B.SilkS")
 		(uuid "1369a51e-6f3a-4a50-84cc-c2fcc107c127")
