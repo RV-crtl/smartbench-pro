@@ -12729,7 +12729,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "68cd7774-f7bc-412e-a4b8-92e6d34f3f35")
-			(name "Pad Keep Out TP3")
+			(name "Pad Keep Out TP3 A")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -12825,7 +12825,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "f2bbf097-f2d6-424f-a526-aa19182fe10c")
-			(name "Pad Keep Out TP3")
+			(name "Pad Keep Out TP3 B")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -12873,7 +12873,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "30dd621f-6bb5-42c0-905c-2c5278d9c510")
-			(name "Pad Keep Out TP1")
+			(name "Pad Keep Out TP1 A")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -12921,7 +12921,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "de7d72d9-f618-47ff-af8a-ea58ecd7d83e")
-			(name "Pad Keep Out TP1")
+			(name "Pad Keep Out TP1 B")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -12969,7 +12969,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "c1c9c19e-d188-4480-ab83-e7263b776805")
-			(name "Pad Keep Out TP2")
+			(name "Pad Keep Out TP2 A")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -13017,7 +13017,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "05696832-b346-4757-a7e4-6ec2d94515b1")
-			(name "Pad Keep Out TP7")
+			(name "Pad Keep Out TP7 A")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -13065,7 +13065,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "c9d72264-3363-446d-b97e-d7e7b7733b50")
-			(name "Pad Keep Out TP2")
+			(name "Pad Keep Out TP2 B")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -13113,7 +13113,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "61337c63-3e3c-400c-b482-6cac8da75cd7")
-			(name "Pad Keep Out TP7")
+			(name "Pad Keep Out TP7 B")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -13161,7 +13161,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "10165c6e-39ce-4d5b-bc71-115aed965816")
-			(name "Pad Keep Out D2")
+			(name "Pad Keep Out D2 A")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -13204,7 +13204,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "e75b5ab7-310a-47fc-a184-25d991d1755f")
-			(name "Pad Keep Out D2")
+			(name "Pad Keep Out D2 B")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -13247,7 +13247,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "36f09c51-d7b1-40f5-879a-c823b0a4fc94")
-			(name "Pad Keep Out D1")
+			(name "Pad Keep Out D1 A")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -13287,7 +13287,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "d3faa35e-ccd3-4b27-9712-9edeac2b0117")
-			(name "Pad Keep Out D1")
+			(name "Pad Keep Out D1 B")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -13327,7 +13327,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "f73946b9-5d68-4ad0-afd4-b1289a9a2a73")
-			(name "Pad Keep Out D3")
+			(name "Pad Keep Out D3 A")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
@@ -13367,7 +13367,7 @@
 		(zone
 			(layers "F.Cu" "F.Paste")
 			(uuid "431e7493-9158-4e1b-b6dd-b7bea5bfded0")
-			(name "Pad Keep Out D3")
+			(name "Pad Keep Out D3 B")
 			(hatch full 0.5)
 			(connect_pads
 				(clearance 0)
