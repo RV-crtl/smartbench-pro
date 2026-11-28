@@ -12,7 +12,7 @@
 	(paper "A3")
 	(title_block
 		(title "SmartBench Pro | Precision PCB diagnostics")
-		(rev "F")
+		(rev "H")
 		(date "2026-11-29")
 	)
 	(lib_symbols)

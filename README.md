@@ -1,3 +1,7 @@
+# Rev H: native-check corrective candidate
+
+**Fabrication HOLD.** See [Rev H corrections](docs/REV_H_CORRECTIONS.md). Rev G native ERC passed, DRC did not. Target firmware compilation passed on GitHub. Rev H recheck required.
+
 # SmartBench Pro | Rev G
 
 **Protected 5 V PCB bring-up · precision and transient diagnostics**
