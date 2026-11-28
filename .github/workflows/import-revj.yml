@@ -1,0 +1,39 @@
+name: Rev J native via-centering review and import
+on:
+  push:
+    branches: [repair/rev-j]
+permissions:
+  contents: read
+jobs:
+  native:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Import reviewed engineering commit
+        run: |
+          set -eu
+          cp transport/revj.bundle "$RUNNER_TEMP/revj.bundle"
+          echo "609823063b4eb87275bd73aae25e106251e419ebb36b06f40139489be947de73  $RUNNER_TEMP/revj.bundle" | sha256sum -c -
+          git bundle verify "$RUNNER_TEMP/revj.bundle"
+          git fetch "$RUNNER_TEMP/revj.bundle" refs/heads/main:refs/heads/candidate-revj
+          test "$(git rev-parse candidate-revj)" = "5696e3d481cfd183fdd78272c3570067fe7b0b33"
+          git fetch origin main
+          git switch -c import-revj origin/main
+          git config user.name "SmartBench Engineering"
+          git config user.email "engineering@example.invalid"
+          git merge --no-edit candidate-revj
+          git push origin HEAD:refs/heads/main
+      - name: KiCad 10 native review
+        run: docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/work" -w /work --entrypoint /bin/sh kicad/kicad:10.0.8 -c 'sh tools/verify_native.sh'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: revj-native-review
+          path: |
+            validation/native-*
+            validation/native.net
+            smartbench-pro-rev-b.kicad_pcb
