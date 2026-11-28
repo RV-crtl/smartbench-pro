@@ -129,4 +129,15 @@
 		(uuid "33c7c563-a8de-4f5c-8bb5-221d3bbb8939")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/JST_XH_2_mechanical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )

@@ -12,7 +12,7 @@
 	(paper "A3")
 	(title_block
 		(title "SmartBench Pro | Precision PCB diagnostics")
-		(rev "E")
+		(rev "F")
 		(date "2026-11-29")
 	)
 	(lib_symbols)
@@ -37,7 +37,7 @@
 		)
 		(uuid "561f2636-1221-5ab5-95c3-85be0249d3dd")
 	)
-	(text "REV E • 5 V / 350 mA • 4 layers • native ERC/DRC pending"
+	(text "REV F • 5 V / 350 mA • 4 layers • native ERC/DRC pending"
 		(at 15 33 0)
 		(effects
 			(font

@@ -248,7 +248,7 @@
 		(uuid "80daae34-47a4-46a5-9aa4-438c00a59b3b")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm.step"
+	(model "${KIPRJMOD}/models/WSK2512_mechanical.step"
 		(offset
 			(xyz 0 0 0)
 		)

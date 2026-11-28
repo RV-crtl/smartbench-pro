@@ -1,0 +1,4 @@
+net,from,to,layer,width_mm,length_mm,trace_milliohm_estimate
+DUT_OUT,J3:2,J2:1,B.Cu,1.2,22.919,9.489
+REF_BUS,J3:3,R41:1,B.Cu,1.2,54.161,22.424
+REF_BUS,R41:1,R40:1,B.Cu,1.2,8.76,3.627

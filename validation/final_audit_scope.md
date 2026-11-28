@@ -1,0 +1,1 @@
+Final Rev F reports are routing_audit.json, final_*.csv and static_verification.txt. Empty final CSV files mean no findings under the model. Placement-derived pad polygons and circular drill approximations are not native KiCad geometry. The snapshot must be regenerated if footprints or placement change. Unfilled zones and all native ERC/DRC and CAM checks are excluded.

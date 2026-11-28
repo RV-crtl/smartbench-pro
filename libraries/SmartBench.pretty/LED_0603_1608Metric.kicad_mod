@@ -96,7 +96,7 @@
 		(uuid "7f45e8d4-6046-56df-99f0-0d783bfcf2c8")
 	)
 	(embedded_fonts no)
-	(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0603_1608Metric.step"
+	(model "${KIPRJMOD}/models/LED_0603_D1.step"
 		(offset
 			(xyz 0 0 0)
 		)

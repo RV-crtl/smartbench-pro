@@ -1,4 +1,4 @@
-# Fabrication release hold — Rev E
+# Fabrication release hold — Rev F
 
 Do not order until each of these has been checked using the actual KiCad project and supplier data.
 
@@ -14,6 +14,4 @@ Do not order until each of these has been checked using the actual KiCad project
 - [ ] For competition publication, confirm eligibility of external KiCad modifications with HeyPCB. No native HeyPCB project or submission was modified in this turn.
 
 ## Process choices
-Four-layer FR4, 108 × 78.6 mm, nominal 1.6 mm. In1.Cu reserved for GND and has an unfilled GND zone. Minimum nominal trace and spacing 0.15 mm, through vias 0.55 mm / 0.30 mm drill, nominal annular ring 0.125 mm; preferred main power routing 0.8 mm. The old 0.20 mm / 0.70 mm via constraints were replaced with these explicit process targets; verify actual supplier stackup and capabilities. Four-layer capability reference: https://jlcpcb.com/capabilities/pcb-capabilities/ ; CLI reference: https://docs.kicad.org/10.0/en/cli/cli.html . No native fabrication outputs included in this archive.
-
-Rev E: review the relocated Pico keepouts, five unfilled copper zones, 16 ground-stitch vias, and the 0.25 mm via / 0.30 mm component-hole clearance rule. Confirm actual process, native zone fill, mask and DRC. See docs/SENIOR_DESIGN_REVIEW.md.
+Four-layer nominal 1.6 mm FR4, 90 × 64 mm, 4 mm radius corners. Nominal 0.15 mm width and clearance, 0.60/0.30 mm through vias, 0.50 mm copper-edge gap, 0.25 mm via-hole and 0.30 mm component-hole copper spacing targets. Black mask, white legend, ENIG preferred; confirm zero mask expansion and 0.13 mm mask web with chosen fabricator. Native fill of 31 defined zones and DRC are pending. Verify local approximate STEP models, mounting clearance, 1.2 mm power trunks, thermal reliefs, reference-load heat and all silkscreen warnings. No fabrication outputs included.

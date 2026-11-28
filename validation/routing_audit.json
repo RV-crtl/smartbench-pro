@@ -1,41 +1,186 @@
 {
-  "baseline_tracks": 2226,
-  "baseline_vias": 276,
-  "baseline_length_mm": 3139.91,
   "baseline_board_mm": [
-    110,
-    80
-  ],
-  "board_mm": [
     108,
     78.6
   ],
-  "tracks": 2166,
-  "vias": 292,
-  "length_mm": 3117.01,
+  "board_mm": [
+    90,
+    64
+  ],
+  "bounding_area_reduction_percent": 32.15,
+  "raw_tracks": 2865,
+  "tracks": 1270,
+  "vias": 309,
+  "length_mm": 2779.21,
   "open_nets": {},
   "cross_net_contacts": 0,
   "clearances_below_0.15mm": 0,
   "drill_pair_clearance_under_0.3mm": 0,
   "copper_edge_clearance_under_0.5mm": 0,
-  "hole_to_foreign_copper_under_0.3mm": 133,
-  "minimum_checked_hole_to_foreign_copper_mm": 0.2829,
+  "hole_to_foreign_copper_below_rule": 0,
+  "minimum_checked_hole_to_foreign_copper_mm": 0.3,
   "minimum_checked_clearance_mm": 0.15,
-  "ground_stitch_vias_added": 16,
-  "power_track_sections_widened": 11,
-  "track_segments_removed_by_pair_optimization": 66,
-  "shortening_mm": 24.15,
-  "retained_keepouts_relocated": 18,
-  "wireless_only_keepouts_removed": 5,
-  "wired_keepout_detours": 1,
-  "remaining_keepout_track_or_via_findings": 0,
-  "keepout_detour_failures": [],
+  "track_sections_widened": 644,
+  "route_cleanup_removed_segments": 1587,
+  "route_shortening_mm": 45.403,
+  "keepout_findings": 0,
+  "mst_failures": [],
   "native_erc_drc": "not executed",
-  "zones": "5 unfilled; native refill required",
-  "new_silkscreen_graphics": 35,
-  "repositioned_visible_references": 79,
-  "references_moved_to_fab": 38,
-  "via_hole_target_mm": 0.25,
-  "component_hole_target_mm": 0.3,
-  "via_hole_clearance_findings_under_selected_target": 0
+  "zones": 31,
+  "zone_status": "defined, unfilled; native refill required",
+  "ground_layer_signal_tracks": 0,
+  "power_zone_records": [
+    [
+      "DUT_SUPPLY_5V",
+      "F.Cu",
+      2.376
+    ],
+    [
+      "DUT_SUPPLY_5V",
+      "In2.Cu",
+      8.633
+    ],
+    [
+      "VIN_FUSED",
+      "F.Cu",
+      5.071
+    ],
+    [
+      "VIN_PROT",
+      "F.Cu",
+      2.121
+    ],
+    [
+      "VIN_PROT",
+      "F.Cu",
+      3.647
+    ],
+    [
+      "VIN_PROT",
+      "F.Cu",
+      17.619
+    ],
+    [
+      "VIN_PROT",
+      "B.Cu",
+      28.303
+    ],
+    [
+      "SW_OUT",
+      "F.Cu",
+      10.469
+    ],
+    [
+      "MON_OUT",
+      "F.Cu",
+      12.971
+    ],
+    [
+      "MON_OUT",
+      "F.Cu",
+      2.451
+    ],
+    [
+      "DUT_OUT",
+      "F.Cu",
+      58.25
+    ],
+    [
+      "DUT_OUT",
+      "In2.Cu",
+      25.556
+    ],
+    [
+      "REF_BUS",
+      "F.Cu",
+      8.069
+    ],
+    [
+      "REF_BUS",
+      "F.Cu",
+      18.391
+    ],
+    [
+      "REF_BUS",
+      "F.Cu",
+      9.649
+    ],
+    [
+      "REF_BUS",
+      "In2.Cu",
+      2.16
+    ],
+    [
+      "REF_BUS",
+      "In2.Cu",
+      4.195
+    ],
+    [
+      "REF_BUS",
+      "In2.Cu",
+      25.668
+    ],
+    [
+      "REF_BUS",
+      "In2.Cu",
+      9.679
+    ],
+    [
+      "REF_BUS",
+      "B.Cu",
+      1.428
+    ],
+    [
+      "LOAD_A_DRAIN",
+      "F.Cu",
+      5.967
+    ],
+    [
+      "LOAD_B_DRAIN",
+      "F.Cu",
+      5.42
+    ]
+  ],
+  "rounded_corner_radius_mm": 4,
+  "front_back_labels": 39,
+  "decorative_silk_segments": 44,
+  "reference_labels_front": 65,
+  "reference_labels_fab": 52,
+  "footprint_silk_shapes_moved_to_fab": 0,
+  "mask_expansion_mm": 0,
+  "mask_web_target_mm": 0.13,
+  "local_mechanical_step_models": 7,
+  "tent_vias_both_sides": true,
+  "wide_power_trunks": [
+    [
+      "DUT_OUT",
+      "J3:2",
+      "J2:1",
+      "B.Cu",
+      1.2,
+      22.919,
+      9.489
+    ],
+    [
+      "REF_BUS",
+      "J3:3",
+      "R41:1",
+      "B.Cu",
+      1.2,
+      54.161,
+      22.424
+    ],
+    [
+      "REF_BUS",
+      "R41:1",
+      "R40:1",
+      "B.Cu",
+      1.2,
+      8.76,
+      3.627
+    ]
+  ],
+  "audit_performed_on_final_pcb": true,
+  "connected_pad_nets": 69,
+  "geometry_scope": "Explicit routed copper using placement-derived pad polygons, conservative chamfered outline, circular drill approximations; unfilled zones and native rules excluded."
 }

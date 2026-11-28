@@ -286,4 +286,15 @@
 		(uuid "df12efe3-b83a-47b0-8fbc-0924a251e78f")
 	)
 	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/SOT23_5_mechanical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
 )
