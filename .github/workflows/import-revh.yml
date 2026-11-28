@@ -1,0 +1,40 @@
+name: Rev H native corrective review and import
+on:
+  push:
+    branches: [repair/rev-h]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cad-and-import:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Verify and import exact incremental engineering commit
+        run: |
+          cp transport/revh.bundle "$RUNNER_TEMP/revh.bundle"
+          echo "9da0d60f890a74c969157747f06a94f7dbf6c4f7fe14610e143fff46e5a9006b  $RUNNER_TEMP/revh.bundle" | sha256sum -c -
+          git bundle verify "$RUNNER_TEMP/revh.bundle"
+          git fetch "$RUNNER_TEMP/revh.bundle" refs/heads/main:refs/heads/candidate-revh
+          test "$(git rev-parse candidate-revh)" = 25e61fd512d39d739ebc091d1e6c71b92ac1e251
+          git fetch origin main
+          git switch -c import-revh origin/main
+          git config user.name "SmartBench Engineering"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git merge --no-edit candidate-revh
+          git push origin HEAD:refs/heads/main
+      - name: Native KiCad 10 ERC, fill and DRC
+        run: docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/work" -w /work --entrypoint /bin/sh kicad/kicad:10.0.8 -c 'sh tools/verify_native.sh'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-kicad-rev-h
+          path: |
+            validation/native-*
+            validation/native.net
+            smartbench-pro-rev-b.kicad_pcb
+          if-no-files-found: warn
