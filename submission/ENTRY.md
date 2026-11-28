@@ -5,7 +5,7 @@ SmartBench Pro is a compact four-layer instrument designed to help engineers inv
 The engineering contribution is the integration of protection, dual-path metrology, reference-load verification and repeatable test sequencing on a 90 × 64 mm PCB, with a separate mechanical bench base. No claim of traceable calibration, hardware-measured performance or unique component-level fault identification is made.
 
 ## Evidence and provenance
-The design began in HeyPCB and underwent iterative external KiCad engineering; the complete history is at https://github.com/RV-crtl/smartbench-pro. Native Rev J reports (https://github.com/RV-crtl/smartbench-pro/actions/runs/46181916224) show 0 ERC violations, 0 unconnected pads, 0 footprint errors and one library-consistency warning at U1. Rev K removes five dangling library group members; a fresh native result is required before claiming the warning cleared. The earlier Pico SDK build passed; physical testing, full sourcing approval and final mechanical/thermal review are outstanding. Fabrication HOLD.
+The design began in HeyPCB and underwent iterative external KiCad engineering; the complete history is at https://github.com/RV-crtl/smartbench-pro. Native Rev J reports (https://github.com/RV-crtl/smartbench-pro/actions/runs/46181916224) show 0 ERC violations, 0 unconnected pads, 0 footprint errors and one library-consistency warning at U1. Rev K removes five dangling library group members; the fresh native result still reports one U1 footprint-library warning. The fresh Pico SDK build passed; physical testing, full sourcing approval and final mechanical/thermal review are outstanding. Fabrication HOLD.
 
 ## Listing fields
 - Title: SmartBench Pro — Self-Verifying PCB Bring-Up & Diagnostics
