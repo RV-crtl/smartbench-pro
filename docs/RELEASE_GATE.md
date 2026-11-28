@@ -1,4 +1,6 @@
-# Rev G — release-candidate assessment
+# Historical Rev G release-candidate assessment
+
+**Superseded:** for current Rev K verification and outstanding gates, see [repository status](../REPOSITORY_STATUS.md) and [release checklist](../RELEASE_CHECKLIST.md). The text below records the earlier Rev G state.
 
 The current project is a fabrication HOLD, not an approved production release. The independent checks were rerun against the Rev G design; they are not native KiCad results. No fabrication files have been generated. The current board is 90 × 64 mm, 136 footprints, 69 connected nets, 406 mapped terminals, 1,270 segments, 309 vias, 31 unfilled zones. The conservative route-shortening pass accepted zero candidates; copper and placement were retained rather than worsen geometry or power-path resistance. The back silkscreen was replaced with a minimal wordmark, rating and operating cautions. No topology or procurement changes were introduced.
 
