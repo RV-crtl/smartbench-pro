@@ -1,47 +1,75 @@
-# Rev J — fabrication hold
+# SmartBench Pro
 
-Rev J centers seven via junctions flagged in Rev I, removes six duplicate/zero-length segments, and preserves the previous clearance constraints. Rev I native ERC: 0; DRC: 15 warnings (14 via centering, one Pico library mismatch), 0 errors, 0 unconnected, 0 parity findings. Rev J native recheck required. No physical or procurement qualification.
+**Self-verifying PCB bring-up and precision diagnostics | Rev K**
 
-# Rev H: native-check corrective candidate
+[![Engineering verification](https://github.com/RV-crtl/smartbench-pro/actions/workflows/release-review.yml/badge.svg?branch=main)](https://github.com/RV-crtl/smartbench-pro/actions/workflows/release-review.yml)
 
-**Fabrication HOLD.** See [Rev H corrections](docs/REV_H_CORRECTIONS.md). Rev G native ERC passed, DRC did not. Target firmware compilation passed on GitHub. Rev H recheck required.
+SmartBench Pro combines protected 5 V PCB power-up, precision current and voltage metrology, fast transient acquisition and four-state reference-load verification in a compact four-layer instrument. It is an engineering design candidate, not a qualified commercial instrument.
 
-# SmartBench Pro | Rev G
+**Native CAD: zero reported ERC/DRC violations, unconnected items and parity findings in [run 46200468140](https://github.com/RV-crtl/smartbench-pro/actions/runs/46200468140). Fabrication remains on hold pending manual and physical qualification.**
 
-**Protected 5 V PCB bring-up · precision and transient diagnostics**
+![CAD-derived front assembly preview](assembly-preview.png)
 
-Engineering candidate — **FABRICATION HOLD**. Rev G retains the compact 90 × 64 mm four-layer Rev F board and its protected load path, three precision INA228 monitors, fast analogue acquisition, RP2350, independent watchdog/latch and four-state reference-load design. Back silk is now minimal; the restored firmware is revised to match the actual GPIO and sensor configuration; an open mechanical base and automated verification/exports are included. No native or hardware performance claims are made.
+*Assembly illustration from the compact Rev F layout; use the current native CI render for actual artwork and revision markings.*
 
-![Front layout from Rev F baseline, same physical layout in Rev G](assembly-preview.png)
+## Architecture
 
-![Rev G rear silkscreen, simplified CAD-derived preview](rear-preview.png)
+| Subsystem | Design |
+|---|---|
+| Protected power path | 5 V nominal / 350 mA continuous DUT target; current-limited latch-off switch and four-terminal shunt |
+| Independent supervision | Physical ARM and mode selector, voltage-window monitor, hardware latch and external watchdog |
+| Precision acquisition | Three INA228 monitors; selected-load voltage and shunt current |
+| Fast acquisition | Three sequential RP2350 ADC channels; target 100 kS/s/channel, approximately 10 kHz analogue bandwidth |
+| Self-verification | 100 Ω and 22 Ω switched reference loads, four load combinations |
+| Thermal monitoring | Two sensors near the precision and reference-load regions |
+| Controller | Raspberry Pi Pico 2, independently USB powered; shared ground, no isolation |
+| Mechanical | 90 × 64 mm four-layer board and open bench base |
 
-## Start here
+The acquisition rates and measurement accuracy are design targets, not measured performance. The firmware supports scheduled-event capture, not qualified arbitrary-event pre-trigger capture. Persistent calibration, full dashboard and validated fault classifiers remain development work.
 
-Open `smartbench-pro-rev-b.kicad_pro` in KiCad 10.0.8. The legacy filename is retained. Press B to refill zones, and execute native ERC and DRC with schematic parity using `tools/verify_native.ps1` or `tools/verify_native.sh`. GitHub Actions runs the native CAD and firmware checks and retains actual results. The local execution environment had no KiCad CLI or Pico SDK; both native attempts were blocked. Never order before the release gates pass.
+## Quick start
 
-| Metric | Rev G |
-|---|---:|
-| Bounding size | 90 × 64 mm |
-| Layers | 4 |
-| Footprints | 136 |
-| Explicit connected nets | 69 |
-| Schematic/PCB mapped terminals | 406 |
-| Track segments / total length | 1,270 / 2,779.21 mm |
-| Vias | 309 |
-| Defined copper zones | 31 (native refill required) |
+1. Clone or download this repository.
+2. Open `smartbench-pro-rev-b.kicad_pro` in KiCad 10.0.8 (the legacy filename is intentional). Use the included local libraries.
+3. Inspect the nine functional schematic sheets and four-layer PCB. Refill copper zones before reviewing the board.
+4. Run `sh tools/verify_native.sh` on Linux, or `powershell -ExecutionPolicy Bypass -File tools/verify_native.ps1` on Windows.
+5. Review the latest [CI artifacts](https://github.com/RV-crtl/smartbench-pro/actions) and [release checklist](RELEASE_CHECKLIST.md). Do not order or energise a prototype without appropriate engineering review.
 
-Conservative route shortening found no acceptable candidates with the current geometric constraints; no further compaction was forced. The previous front preview is a simplified Rev F geometry representation with the old revision label; physical placement and copper are unchanged, the actual front silk says Rev G. Native renders are not yet generated.
+### Firmware and host
 
-## Files
-- KiCad project, nine functional sheets, local symbols, footprints and approximate STEP models.
-- `firmware/`: Pico SDK C++ reference firmware, pure C++ re-arm policy tests, `host/`: interactive USB CLI, waveform CSV/JSON, reference-load screening and offline unit tests.
-- `mechanical/`: valid open support base STEP/STL, source, mounting geometry check.
-- `validation/`: actual static connectivity checks, copper-geometry audit, host tests, native/SDK attempt logs, rear legend checks and historical results.
-- `BOM.csv`, `BOM_order_consolidated.csv`, `BOM_offboard.csv`: candidate parts, not guaranteed stock.
-- `archive/`: exact Rev A, B.1, C and original Inky source snapshots; Rev D–G in Git history.
-- `docs/RELEASE_GATE.md`, `RELEASE_CHECKLIST.md`: outstanding review and fabrication blockers.
-- `tools/export_fabrication.*`: gated fabrication, assembly and mechanical export scripts. No Gerbers included until actual validation passes.
+Build with Pico SDK 2.2.0 (including submodules) and the ARM embedded toolchain:
 
-## Development history
-Rev A concept; Rev B.1 engineering candidate; Rev C schematic; Rev D routed baseline; Rev E plane/keepout improvement; Rev F compact board; Rev G firmware/mechanical/rear artwork and release-control work. Earlier geometry checks are independent approximations; not evidence of native DRC. No licence is selected by this package; confirm original design rights, library attribution and competition eligibility before treating the public Git repository as an open-hardware release.
+```sh
+cmake -S firmware -B build/firmware -DPICO_BOARD=pico2
+cmake --build build/firmware -j2
+python -m unittest discover -s host -v
+```
+
+See [firmware](firmware/README.md) and [host tools](host/README.md) for SDK setup, USB commands and operational limitations. The compiled UF2 and ELF are CI artifacts, not proof of hardware operation.
+
+## Project map
+
+| Resource | Location |
+|---|---|
+| PCB, root schematic and project | Root KiCad files |
+| Functional schematics | [sheets/](sheets/) |
+| Local component libraries | [libraries/](libraries/) |
+| Embedded software and tests | [firmware/](firmware/) |
+| USB host tools | [host/](host/) |
+| Mechanical CAD | [mechanical/](mechanical/) |
+| Procurement BOM | [BOM](BOM.csv), [consolidated BOM](BOM_order_consolidated.csv), [external controls](BOM_offboard.csv) |
+| Engineering checks | [tools/](tools/), [validation/](validation/) |
+| Release gates | [REPOSITORY_STATUS.md](REPOSITORY_STATUS.md), [RELEASE_CHECKLIST.md](RELEASE_CHECKLIST.md) |
+| Prototype acceptance | [Test plan](docs/PROTOTYPE_ACCEPTANCE.md) |
+| Competition description | [submission/ENTRY.md](submission/ENTRY.md) |
+| Historical source snapshots | [archive/](archive/) and Git history |
+
+## Verification and contribution
+
+Every pull request and main-branch update is checked by GitHub Actions. The pipeline checks schematic terminal mapping, the ideal Boolean safety model, all 18 Pico keepout regions, native ERC, zone-refilled DRC, schematic parity, host tests, re-arm policy tests and the target firmware build. Native reports, rendered board views and compiled firmware are downloadable from the run. The original portable Pico footprint is in `libraries/reference/`; the current carrier uses 16 board-level underside keepouts and two footprint-level USB rule areas. Do not move U1 without preserving these rules.
+
+The engineering verification pipeline does not certify manufacturer footprint suitability, electrical timing, calibration, procurement, mechanical fit or physical safety. Review the inherited ignored rules in the actual reports. No fabrication release is approved.
+
+## Development and provenance
+
+SmartBench began in HeyPCB and was developed further in KiCad with AI-assisted engineering. Rev A–C established the concept and circuit; Rev D–F introduced routing, planes and compact placement; Rev G added firmware and mechanical CAD; Rev H–J resolved native CAD findings; Rev K finalised artwork and Pico keepout consistency. The author reports publishing the design to Circuit World. Competition eligibility and Entry badge have not been independently confirmed. Verify licensing and third-party library rights before reuse; the author selected CERN-OHL-S v2 on the publication, but repository-wide licensing has not been established.
