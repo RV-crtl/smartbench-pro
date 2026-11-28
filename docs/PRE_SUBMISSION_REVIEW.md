@@ -1,4 +1,6 @@
-# Rev K pre-submission review
+# Rev K historical pre-submission review
+
+**Update:** subsequent keepout repair passed native ERC and DRC with zero reported violations ([run 46200468140](https://github.com/RV-crtl/smartbench-pro/actions/runs/46200468140)). The author subsequently reported publication. The review below records the earlier state; current limits and gates are in [repository status](../REPOSITORY_STATUS.md).
 
 **Fabrication HOLD.** Rev K library commit `4d3d7a7` removes five dangling U1 group references without changing physical copper, pads, keepouts or rules. Fresh native KiCad 10.0.8 run [46183442303](https://github.com/RV-crtl/smartbench-pro/actions/runs/46183442303): ERC 0, DRC 1 U1 library-consistency warning, unconnected 0, parity 0. Strict CAD job failed; no warning suppressed. Three inherited DRC checks and four inherited ERC checks remain ignored, as recorded in reports. Independent comparison matches 84 pads, 18 zones and 7 groups; does not prove manufacturer land-pattern approval. Software job passed (Pico SDK build, 7 Python tests and 10 C++ policy scenarios). Static 406-terminal mapping and 4096 ideal Boolean scenarios passed, not a transient safety validation.
 
