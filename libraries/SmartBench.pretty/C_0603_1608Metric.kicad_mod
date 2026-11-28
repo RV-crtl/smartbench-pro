@@ -5,7 +5,7 @@
 	(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf)")
 	(tags "capacitor")
 	(property "Reference" "REF**"
-		(at 2.756191 -0.4 180.0)
+		(at 2.756191 -0.4 0)
 		(layer "F.SilkS")
 		(uuid "be797007-38e6-4844-907d-00d255c6b2d8")
 		(effects
@@ -16,7 +16,7 @@
 		)
 	)
 	(property "Value" "C_0603_1608Metric"
-		(at 0 1.43 180.0)
+		(at 0 1.43 0)
 		(layer "F.Fab")
 		(uuid "56302908-8704-4724-8c8e-d3aa0eced482")
 		(effects
@@ -71,7 +71,7 @@
 		(uuid "f61f8eb5-350e-477d-aa46-d390eed3d956")
 	)
 	(fp_text user "${REFERENCE}"
-		(at 0 0 180.0)
+		(at 0 0 0)
 		(layer "F.Fab")
 		(uuid "e07f1304-b4ba-4644-bf6c-a8e49fe6d3f6")
 		(effects
@@ -82,14 +82,14 @@
 		)
 	)
 	(pad "1" smd roundrect
-		(at -0.775 0 180.0)
+		(at -0.775 0 0)
 		(size 0.9 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)
 		(uuid "e911949a-f235-4da5-bc41-83aa7a31a6e4")
 	)
 	(pad "2" smd roundrect
-		(at 0.775 0 180.0)
+		(at 0.775 0 0)
 		(size 0.9 0.95)
 		(layers "F.Cu" "F.Mask" "F.Paste")
 		(roundrect_rratio 0.25)

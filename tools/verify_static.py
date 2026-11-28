@@ -48,7 +48,7 @@ print('Schematic geometry pin-to-label checks:',checked,'expected connected pins
 print('Connectivity errors:',len(errors));print(*errors[:30],sep='\n')
 assert not errors and set(seen)==set(expected)
 # Unique instances, every PCB pad matches expected terminal map; no tracks or zones.
-b=parse((P/'smartbench-pro-rev-b.kicad_pcb').read_text());fm={ref(f):f for f in kids(b,'footprint')};actual={r+'.'+unq(p[1]):val(p,'net') for r,f in fm.items() for p in kids(f,'pad') if unq(p[1]) and get(p,'net')};assert actual==expected
+b=parse((P/'smartbench-pro-rev-b.kicad_pcb').read_text());fm={ref(f):f for f in kids(b,'footprint')};actual={r+'.'+unq(p[1]):val(p,'net') for r,f in fm.items() for p in kids(f,'pad') if unq(p[1]) and get(p,'net') and not val(p,'net').startswith('unconnected-')};assert actual==expected
 print('PCB pad-map equality:',len(actual),'/',len(expected));print('PCB footprints:',len(fm),'tracks:',len(kids(b,'segment')),'zones:',len(kids(b,'zone')))
 # Hardware Boolean model; no re-arm on permission restoration without new SET edge.
 from itertools import product

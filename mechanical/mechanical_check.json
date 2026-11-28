@@ -2,37 +2,37 @@
   "fixture": "open nonconductive support; no enclosure/thermal rating",
   "board_mount_centres_mm": {
     "H3": [
-      5.5,
+      5.0,
       58.5
     ],
     "H2": [
-      84.5,
+      85.0,
       5.5
     ],
     "H4": [
-      84.5,
+      85.0,
       58.5
     ],
     "H1": [
-      5.5,
+      5.0,
       5.5
     ]
   },
   "fixture_hole_centres_mm": [
     [
-      -39.5,
+      -40.0,
       -26.5
     ],
     [
-      39.5,
+      40.0,
       26.5
     ],
     [
-      39.5,
+      40.0,
       -26.5
     ],
     [
-      -39.5,
+      -40.0,
       26.5
     ]
   ],

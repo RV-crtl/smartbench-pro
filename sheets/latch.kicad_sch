@@ -1694,7 +1694,7 @@
 	(paper "A3")
 	(title_block
 		(title "SmartBench Pro | Latch")
-		(rev "F")
+		(rev "H")
 		(date "2026-11-29")
 		(comment 1 "Design review candidate | native ERC pending")
 	)
