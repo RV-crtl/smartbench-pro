@@ -1,0 +1,51 @@
+{
+  "fixture": "open nonconductive support; no enclosure/thermal rating",
+  "board_mount_centres_mm": {
+    "H3": [
+      5.5,
+      58.5
+    ],
+    "H2": [
+      84.5,
+      5.5
+    ],
+    "H4": [
+      84.5,
+      58.5
+    ],
+    "H1": [
+      5.5,
+      5.5
+    ]
+  },
+  "fixture_hole_centres_mm": [
+    [
+      -39.5,
+      -26.5
+    ],
+    [
+      39.5,
+      26.5
+    ],
+    [
+      39.5,
+      -26.5
+    ],
+    [
+      -39.5,
+      26.5
+    ]
+  ],
+  "fixture_dimensions_mm": [
+    94.00271083173418,
+    68.00271083173418,
+    11.002225806264809
+  ],
+  "standoff_mm": 7.0,
+  "bore_mm": 3.4,
+  "base_solid_valid": true,
+  "base_volume_mm3": 25505.36,
+  "bottom_pad_overlap": [],
+  "bottom_track_or_via_overlap": [],
+  "qualification": "physical fit, fastener choice, insulation, actual filled-zone and hot-resistor temperature inspection pending"
+}

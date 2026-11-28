@@ -15,3 +15,12 @@ Do not order until each of these has been checked using the actual KiCad project
 
 ## Process choices
 Four-layer nominal 1.6 mm FR4, 90 × 64 mm, 4 mm radius corners. Nominal 0.15 mm width and clearance, 0.60/0.30 mm through vias, 0.50 mm copper-edge gap, 0.25 mm via-hole and 0.30 mm component-hole copper spacing targets. Black mask, white legend, ENIG preferred; confirm zero mask expansion and 0.13 mm mask web with chosen fabricator. Native fill of 31 defined zones and DRC are pending. Verify local approximate STEP models, mounting clearance, 1.2 mm power trunks, thermal reliefs, reference-load heat and all silkscreen warnings. No fabrication outputs included.
+
+## Rev G supplemental gates
+- [ ] Actual native ERC/DRC reports and filled-zone inspection completed and every genuine issue fixed.
+- [ ] Firmware compiled for Pico 2 with actual SDK; test GPIOs with DUT supply absent; verify fault timeout and physical rearm.
+- [ ] Four-state self-test, calibration, timing, temperature and fault acceptance tests completed.
+- [ ] Open bench base physically fitted and hot-load temperature/insulation/fastener clearances confirmed.
+- [ ] Verify current availability and precise footprints of all parts and selector harness; no unresolved stock or lifecycle exceptions.
+- [ ] Final generated Gerber/Excellon/PnP/STEP checked in actual viewers; no unsupported assumption of native verification.
+- [ ] Competition organiser confirms external-edit workflow; user approves licence and publication.

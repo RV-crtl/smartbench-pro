@@ -7,3 +7,7 @@ __pycache__/
 validation/native-*.rpt
 validation/native.net
 fabrication/
+
+firmware/build/
+build/
+fabrication_review_required/

@@ -1,0 +1,2 @@
+KiCad 10 CLI not installed
+Exit status: 1

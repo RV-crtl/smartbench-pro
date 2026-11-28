@@ -1,36 +1,39 @@
-# SmartBench Pro | Rev F — compact instrument layout
+# SmartBench Pro | Rev G
 
-**5 V PCB bring-up and precision diagnostics · Engineering candidate · Fabrication HOLD**
+**Protected 5 V PCB bring-up · precision and transient diagnostics**
 
-![Front assembly preview](assembly-preview.png)
+Engineering candidate — **FABRICATION HOLD**. Rev G retains the compact 90 × 64 mm four-layer Rev F board and its protected load path, three precision INA228 monitors, fast analogue acquisition, RP2350, independent watchdog/latch and four-state reference-load design. Back silk is now minimal; the restored firmware is revised to match the actual GPIO and sensor configuration; an open mechanical base and automated verification/exports are included. No native or hardware performance claims are made.
 
-Rev F is a new 90 × 64 mm rounded, four-layer PCB implementation of the existing SmartBench design. All 136 footprints, 69 intended electrical nets and 406 connected terminals are preserved. The design provides protected DUT power, INA228 precision measurements, RP2350 transient acquisition, independent latch/watchdog protection and reference-load verification. Performance specifications remain design targets, not bench results.
+![Front layout from Rev F baseline, same physical layout in Rev G](assembly-preview.png)
 
-## Open the design
-Open `smartbench-pro-rev-b.kicad_pro` in KiCad 10. The legacy filename is retained for schematic and library compatibility. Native 3D view uses standard library models plus seven local approximate mechanical STEP models. Choose black mask and ENIG when specifying the manufacturing order; the actual finish is determined by the supplier.
+![Rev G rear silkscreen, simplified CAD-derived preview](rear-preview.png)
 
-Before fabrication, refill zones (B in the PCB editor) and run native ERC and DRC. Alternatively run `powershell -ExecutionPolicy Bypass -File .\tools\verify_native.ps1` or `sh tools/verify_native.sh`. Save and review the resulting reports. Do not order until the release checklist is completed.
+## Start here
 
-## Rev E → F
-| Metric | Rev E | Rev F |
-|---|---:|---:|
-| Bounding dimensions | 108 × 78.6 mm | 90 × 64 mm |
-| Bounding area | 8,488.8 mm² | 5,760 mm² |
-| Copper segments | 2,166 | 1,270 |
-| Routed length | 3,117.01 mm | 2,779.21 mm |
-| Vias | 292 | 309 |
-| Defined copper zones | 5 | 31 |
-| Footprints | 136 | 136 |
-| Explicit connected pad nets | 69 | 69 |
+Open `smartbench-pro-rev-b.kicad_pro` in KiCad 10.0.8. The legacy filename is retained. Press B to refill zones, and execute native ERC and DRC with schematic parity using `tools/verify_native.ps1` or `tools/verify_native.sh`. GitHub Actions runs the native CAD and firmware checks and retains actual results. The local execution environment had no KiCad CLI or Pico SDK; both native attempts were blocked. Never order before the release gates pass.
 
-- Replaced placement and routing; grouped protection, metrology, logic and hot-load bank; 4 mm-radius corners.
-- Dedicated In1.Cu ground layer; ground zones on all four layers; local power zones and three independent 1.2 mm connector/load-bank power trunks. All zones require native fill. Explicit tracks provide connectivity without relying on zones.
-- New black/white/ENIG styling, compact functional silkscreen, rear operating guide, mounting holes, accessible test pads, assembly map and local approximate STEP models. Some crowded probe labels are shown in the assembly map instead of on the front silk.
-- No exposed solder busbars: the operating current is only 350 mA and adequately sized copper conductors are preferable. No intentional RF antenna; Pico 2 is the wired version.
-- The electrical topology, BOM and off-board mechanical controls remain unchanged; no new all-part sourcing, circuit safety approval or firmware/bench validation has been performed.
+| Metric | Rev G |
+|---|---:|
+| Bounding size | 90 × 64 mm |
+| Layers | 4 |
+| Footprints | 136 |
+| Explicit connected nets | 69 |
+| Schematic/PCB mapped terminals | 406 |
+| Track segments / total length | 1,270 / 2,779.21 mm |
+| Vias | 309 |
+| Defined copper zones | 31 (native refill required) |
 
-## Evidence
-`validation/routing_audit.json`: final independent geometry check of explicit tracks, vias and placement-derived pad polygons (not native KiCad DRC, does not evaluate filled zones). `validation/static_verification.txt`: executed static schematic and PCB mapping. `validation/power_path_estimates.csv`: approximate shortest resistive copper paths, not field-extracted resistance. `validation/wide_power_trunks.csv`: actual added conductors. `assembly-map.png`: footprint and test-pad identification. `docs/SENIOR_DESIGN_REVIEW.md`: decisions and outstanding checks. Earlier Rev E evidence is in `validation/history_rev_e` or named historical files. `tools/verify_geometry.py` repeats the independent snapshot audit (requires Shapely; pad geometry snapshot must be regenerated if placements or footprints change). `RELEASE_CHECKLIST.md`: mandatory fabrication hold gates.
+Conservative route shortening found no acceptable candidates with the current geometric constraints; no further compaction was forced. The previous front preview is a simplified Rev F geometry representation with the old revision label; physical placement and copper are unchanged, the actual front silk says Rev G. Native renders are not yet generated.
 
-## Repository
-See `docs/GITHUB.md` for Git bundle upload instructions. Native CI is prepared but has not run. No remote repository has been created or modified.
+## Files
+- KiCad project, nine functional sheets, local symbols, footprints and approximate STEP models.
+- `firmware/`: Pico SDK C++ reference firmware, pure C++ re-arm policy tests, `host/`: interactive USB CLI, waveform CSV/JSON, reference-load screening and offline unit tests.
+- `mechanical/`: valid open support base STEP/STL, source, mounting geometry check.
+- `validation/`: actual static connectivity checks, copper-geometry audit, host tests, native/SDK attempt logs, rear legend checks and historical results.
+- `BOM.csv`, `BOM_order_consolidated.csv`, `BOM_offboard.csv`: candidate parts, not guaranteed stock.
+- `archive/`: exact Rev A, B.1, C and original Inky source snapshots; Rev D–G in Git history.
+- `docs/RELEASE_GATE.md`, `RELEASE_CHECKLIST.md`: outstanding review and fabrication blockers.
+- `tools/export_fabrication.*`: gated fabrication, assembly and mechanical export scripts. No Gerbers included until actual validation passes.
+
+## Development history
+Rev A concept; Rev B.1 engineering candidate; Rev C schematic; Rev D routed baseline; Rev E plane/keepout improvement; Rev F compact board; Rev G firmware/mechanical/rear artwork and release-control work. Earlier geometry checks are independent approximations; not evidence of native DRC. No licence is selected by this package; confirm original design rights, library attribution and competition eligibility before treating the public Git repository as an open-hardware release.

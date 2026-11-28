@@ -25,7 +25,7 @@
   "route_shortening_mm": 45.403,
   "keepout_findings": 0,
   "mst_failures": [],
-  "native_erc_drc": "not executed",
+  "native_erc_drc": "blocked: kicad-cli not installed; executed local CLI detection only",
   "zones": 31,
   "zone_status": "defined, unfilled; native refill required",
   "ground_layer_signal_tracks": 0,
@@ -182,5 +182,7 @@
   ],
   "audit_performed_on_final_pcb": true,
   "connected_pad_nets": 69,
-  "geometry_scope": "Explicit routed copper using placement-derived pad polygons, conservative chamfered outline, circular drill approximations; unfilled zones and native rules excluded."
+  "geometry_scope": "Explicit routed copper using placement-derived pad polygons, conservative chamfered outline, circular drill approximations; unfilled zones and native rules excluded.",
+  "revision": "Rev G",
+  "rev_g_routing_change": "none; no candidate passed conservative shortening filter"
 }

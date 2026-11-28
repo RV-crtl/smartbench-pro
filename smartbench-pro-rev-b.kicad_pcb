@@ -45282,7 +45282,7 @@
 			)
 		)
 	)
-	(gr_text "REV F"
+	(gr_text "REV G"
 		(at 42.0 60.0 0.0)
 		(layer "F.SilkS")
 		(uuid "f84a742f-69d9-43cb-b70a-55b6cc350713")
@@ -45680,286 +45680,6 @@
 		(layer "F.SilkS")
 		(uuid "ddabe4a5-552f-4210-b86e-e6e04c2c6ade")
 	)
-	(gr_text "SMARTBENCH"
-		(at 45.0 10.5 0.0)
-		(layer "B.SilkS")
-		(uuid "6d93c9fe-b567-4d59-acbb-6acda9c5b184")
-		(effects
-			(font
-				(size 3.1 3.1)
-				(thickness 0.434)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "P R O   /   R E V  F"
-		(at 45.0 14.0 0.0)
-		(layer "B.SilkS")
-		(uuid "5083ae7b-04bc-4b38-96a9-e3bc1116b07e")
-		(effects
-			(font
-				(size 1.45 1.45)
-				(thickness 0.203)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "PRECISION PCB DIAGNOSTICS"
-		(at 45.0 18.0 0.0)
-		(layer "B.SilkS")
-		(uuid "c9b2cfd5-0775-4452-8261-4c419f87eedf")
-		(effects
-			(font
-				(size 1.15 1.15)
-				(thickness 0.161)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "5 V REGULATED  /  350 mA CONTINUOUS TARGET"
-		(at 45.0 24.0 0.0)
-		(layer "B.SilkS")
-		(uuid "ea102f0a-956f-4630-905e-656d0a0cd705")
-		(effects
-			(font
-				(size 1.05 1.05)
-				(thickness 0.147)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "01  PROTECT"
-		(at 71.0 31.0 0.0)
-		(layer "B.SilkS")
-		(uuid "ea5c1db9-aa1e-4f32-a117-55158c7ead68")
-		(effects
-			(font
-				(size 1.3 1.3)
-				(thickness 0.182)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "02  MEASURE"
-		(at 45.0 31.0 0.0)
-		(layer "B.SilkS")
-		(uuid "eefdd69f-ddcb-40b4-8933-c2667e2e3df3")
-		(effects
-			(font
-				(size 1.3 1.3)
-				(thickness 0.182)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "03  VERIFY"
-		(at 19.0 31.0 0.0)
-		(layer "B.SilkS")
-		(uuid "2b24fdc3-0880-4eb0-91b9-6cc77e49d7db")
-		(effects
-			(font
-				(size 1.3 1.3)
-				(thickness 0.182)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "HARDWARE LATCH"
-		(at 71.0 34.0 0.0)
-		(layer "B.SilkS")
-		(uuid "ce2018fd-9dd7-4fa9-8527-27b92386edf2")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.126)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "DUAL ACQUISITION"
-		(at 45.0 34.0 0.0)
-		(layer "B.SilkS")
-		(uuid "ed659a43-36c4-404a-804d-677f9d56346d")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.126)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "REFERENCE LOADS"
-		(at 19.0 34.0 0.0)
-		(layer "B.SilkS")
-		(uuid "707c2acd-c1e4-4a57-8896-ba6bf9949614")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.126)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "USB FIRST  /  UNPOWERED DUT ONLY"
-		(at 45.0 42.0 0.0)
-		(layer "B.SilkS")
-		(uuid "a1f20a7d-7ed4-40a1-9fc0-0263d7f28cf2")
-		(effects
-			(font
-				(size 1.12 1.12)
-				(thickness 0.1568)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "DISARM AND DISCHARGE BEFORE MODE CHANGE"
-		(at 45.0 45.0 0.0)
-		(layer "B.SilkS")
-		(uuid "589e4cb2-8263-48e9-b297-be4137c86611")
-		(effects
-			(font
-				(size 0.98 0.98)
-				(thickness 0.1372)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J3  1 MON  2 DUT  3 REF  4 GND  5 DUT_N  6 TEST_N"
-		(at 45.0 49.0 0.0)
-		(layer "B.SilkS")
-		(uuid "2105ebd7-aae4-4b83-8e05-95dca932fd82")
-		(effects
-			(font
-				(size 0.88 0.88)
-				(thickness 0.1232)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "J4  1 3V3  2 ARM  /  COMMON GND"
-		(at 45.0 54.0 0.0)
-		(layer "B.SilkS")
-		(uuid "22a49e5f-b318-41fb-9faf-eb4e1cff86c4")
-		(effects
-			(font
-				(size 0.9 0.9)
-				(thickness 0.126)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_text "SERIAL: __________________"
-		(at 44.0 59.0 0.0)
-		(layer "B.SilkS")
-		(uuid "eaf56eb9-f259-4361-bcb8-de718296d400")
-		(effects
-			(font
-				(size 0.95 0.95)
-				(thickness 0.133)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_line
-		(start 7.0 2.2)
-		(end 26.86094 2.2)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "13196144-59a9-4685-92db-acbb0a76cf53")
-	)
-	(gr_line
-		(start 28.68906 2.2)
-		(end 32.31094 2.2)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "6cb102ad-568d-4529-9112-beb3dfbf2f2f")
-	)
-	(gr_line
-		(start 34.13906 2.2)
-		(end 83.0 2.2)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "d50b4347-22f9-413f-a3ef-2a6d8277d0c4")
-	)
-	(gr_line
-		(start 2.2 7.0)
-		(end 2.2 57.0)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "719a79de-9a6b-4d6d-9786-ed2271e0c708")
-	)
-	(gr_line
-		(start 87.8 7.0)
-		(end 87.8 57.0)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "d76d2a9b-570a-43e2-9bf8-ee3eb979835e")
-	)
-	(gr_line
-		(start 7.0 61.8)
-		(end 83.0 61.8)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "dc839698-d77b-4998-a489-a62b8d7ab055")
-	)
-	(gr_line
-		(start 9.0 20.5)
-		(end 81.0 20.5)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "9711efe0-8c48-4ad6-916a-baf6f56d2558")
-	)
-	(gr_line
-		(start 9.0 38.0)
-		(end 81.0 38.0)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "8532890a-de1f-4433-84cd-64af4a6c07fc")
-	)
-	(gr_line
-		(start 31.0 28.0)
-		(end 31.0 36.0)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "53a69595-8dc6-4683-ae04-79624ab38c31")
-	)
-	(gr_line
-		(start 59.0 28.0)
-		(end 59.0 36.0)
-		(stroke
-			(width 0.22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "147d1aca-73da-4c5c-bd6a-206dcf3551dc")
-	)
 	(gr_text "5V IN"
 		(at 48.25 6.5 90)
 		(layer "F.SilkS")
@@ -46003,158 +45723,6 @@
 				(thickness .12)
 			)
 		)
-	)
-	(gr_text "J1: 1 +5V  2 GND  |  J2: 1 +OUT  2 GND"
-		(at 45.0 39.7 0)
-		(layer "B.SilkS")
-		(uuid "3015166f-c090-4ab0-9c77-c070750f7c6f")
-		(effects
-			(font
-				(size 0.85 0.85)
-				(thickness .12)
-			)
-			(justify mirror)
-		)
-	)
-	(gr_line
-		(start 67.5 25.5)
-		(end 71 24.4)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "cc239df8-9909-472f-b493-06ee640fbfe2")
-	)
-	(gr_line
-		(start 71 24.4)
-		(end 74.5 25.5)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "24a487f2-dc58-4522-b001-be1cc2d7e7a6")
-	)
-	(gr_line
-		(start 74.5 25.5)
-		(end 74 27.6)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "861e1e5a-90ac-49a7-9de3-ec74671917f2")
-	)
-	(gr_line
-		(start 74 27.6)
-		(end 71 29)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "52786fd1-f308-46e6-9bda-e4d456fe069b")
-	)
-	(gr_line
-		(start 71 29)
-		(end 68 27.6)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "08d99e0f-9328-4efc-a21e-3e9e2fa951e0")
-	)
-	(gr_line
-		(start 68 27.6)
-		(end 67.5 25.5)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "54e4a5ea-ead1-45f1-a55c-d5951d83af7e")
-	)
-	(gr_line
-		(start 40.5 27)
-		(end 42 27)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "a7b50604-42dc-4bdc-92e2-ca8efc262eb3")
-	)
-	(gr_line
-		(start 42 27)
-		(end 43.5 25)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "7ea37dba-14c7-4599-a486-8aad93050eed")
-	)
-	(gr_line
-		(start 43.5 25)
-		(end 45 29)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "ef1f88af-4fec-4821-845a-0c68eab58f2a")
-	)
-	(gr_line
-		(start 45 29)
-		(end 46.5 25)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "3d56f77e-90ee-4b14-9e45-7daa1d9de523")
-	)
-	(gr_line
-		(start 46.5 25)
-		(end 48 27)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "ba0744fb-afb8-4160-ad29-e84c3e49d5c5")
-	)
-	(gr_line
-		(start 48 27)
-		(end 49.5 27)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "e935b3a4-d731-4ce3-8053-201042ca6983")
-	)
-	(gr_line
-		(start 16 27)
-		(end 18.3 29)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "4d31ba11-1d51-4df0-ad30-7e850e9e5d6f")
-	)
-	(gr_line
-		(start 18.3 29)
-		(end 22.5 24.5)
-		(stroke
-			(width .22)
-			(type default)
-		)
-		(layer "B.SilkS")
-		(uuid "73b1f493-5a7c-4b5a-9e58-8cc23ec0f636")
 	)
 	(segment
 		(start 85.2 19.0)
@@ -46373,6 +45941,88 @@
 				(xy 58.45 51.4)
 				(xy 56.75 51.4)
 			)
+		)
+	)
+	(gr_text "SMARTBENCH PRO"
+		(at 45 24 0)
+		(layer "B.SilkS")
+		(uuid "8ed0e757-ac20-4611-9aa6-2c63734371e8")
+		(effects
+			(font
+				(size 2.5 2.5)
+				(thickness 0.3)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "PRECISION DIAGNOSTICS  /  REV G"
+		(at 45 29 0)
+		(layer "B.SilkS")
+		(uuid "1369a51e-6f3a-4a50-84cc-c2fcc107c127")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.16)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_line
+		(start 31 32)
+		(end 59 32)
+		(stroke
+			(width 0.22)
+			(type default)
+		)
+		(layer "B.SilkS")
+		(uuid "c4edc926-60b0-4fd3-853e-cd5bae100e69")
+	)
+	(gr_text "5 V DC  |  350 mA MAX"
+		(at 45 36 0)
+		(layer "B.SilkS")
+		(uuid "bcfd1ff9-42db-469b-8833-aa0d510ed0ad")
+		(effects
+			(font
+				(size 1.2 1.2)
+				(thickness 0.17)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "USB FIRST  /  UNPOWERED DUT ONLY"
+		(at 45 40 0)
+		(layer "B.SilkS")
+		(uuid "ec8aa8e6-9742-4df7-b604-66bdc41a8116")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "DISARM BEFORE MODE CHANGE"
+		(at 45 44 0)
+		(layer "B.SilkS")
+		(uuid "ccf2c5bc-1295-4465-8c6e-6bf8428dc44c")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+			(justify mirror)
+		)
+	)
+	(gr_text "HOT LOADS"
+		(at 45 48 0)
+		(layer "B.SilkS")
+		(uuid "005340f3-9381-485b-a7df-81b753423985")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+			(justify mirror)
 		)
 	)
 )

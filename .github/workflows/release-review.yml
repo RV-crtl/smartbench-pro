@@ -1,0 +1,54 @@
+name: SmartBench native release review
+on:
+  push:
+    paths:
+      - '**.kicad_*'
+      - 'tools/**'
+      - '.github/workflows/**'
+      - 'firmware/**'
+      - 'host/**'
+      - 'mechanical/**'
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cad:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Require complete project
+        run: test -s smartbench-pro-rev-b.kicad_pcb && test -s smartbench-pro-rev-b.kicad_sch && test -s tools/verify_native.sh
+      - name: KiCad native ERC, zone refill and DRC
+        run: docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/work" -w /work --entrypoint /bin/sh kicad/kicad:10.0.8 -c 'sh tools/verify_native.sh'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: native-kicad-review
+          path: |
+            validation/native-*
+            validation/native.net
+            smartbench-pro-rev-b.kicad_pcb
+          if-no-files-found: warn
+  software:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Host and safety policy tests
+        run: |
+          test -s firmware/main.cpp
+          python3 -m unittest discover -s host -v
+          g++ -std=c++17 -Wall -Wextra -Werror firmware/test_safety.cpp -o /tmp/test_safety
+          /tmp/test_safety
+      - name: Build RP2350 firmware
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y gcc-arm-none-eabi libnewlib-arm-none-eabi libstdc++-arm-none-eabi-newlib
+          git clone --branch 2.2.0 --depth 1 --recurse-submodules https://github.com/raspberrypi/pico-sdk.git /tmp/pico-sdk
+          PICO_SDK_PATH=/tmp/pico-sdk cmake -S firmware -B build/firmware -DPICO_BOARD=pico2
+          cmake --build build/firmware -j2
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pico2-firmware-candidate
+          path: build/firmware/*.uf2
+          if-no-files-found: error

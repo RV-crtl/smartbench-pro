@@ -1,15 +1,5 @@
-# Publish the project to GitHub
+# GitHub repository
 
-The connected GitHub account has no accessible SmartBench repository. Its available API cannot create repositories, so this package includes an Actions workflow and a separate Git bundle instead. No unrelated repositories were touched.
+Target: https://github.com/RV-crtl/smartbench-pro . The release-control record and Actions workflow were initialized in the connected account. Git history and the complete candidate are imported as a separate integrity-checked transport operation. Native CAD and firmware reports must be reviewed; repository existence or a successful upload is not an engineering pass.
 
-Create an empty private repository named `smartbench-pro` at https://github.com/new (do not initialise with a README). Download the accompanying `SmartBench_Pro_RevF.gitbundle` and run these commands in the directory containing that file:
-
-```sh
-git clone SmartBench_Pro_RevF.gitbundle smartbench-pro
-cd smartbench-pro
-git remote remove origin
-git remote add origin https://github.com/RV-crtl/smartbench-pro.git
-git push -u origin main
-```
-
-Sign in using your normal GitHub credentials. The branch contains a Rev D baseline commit and Rev E and F optimisation commits. GitHub Actions should then run native KiCad ERC, netlist export, zone refill and DRC with schematic parity. Download the CI evidence artifact; failed checks block release. The workflow itself has not run yet. Keep the repository private until licensing and competition eligibility are settled. Do not commit credentials or supplier account information.
+If direct import is blocked, download the accompanying Git bundle, clone locally, and run `tools/publish.ps1` from the clone. This fetches the current remote main branch and merges the initialization commit non-destructively. Never force-push. Keep a copy of previous history; do not commit secrets or supplier credentials.

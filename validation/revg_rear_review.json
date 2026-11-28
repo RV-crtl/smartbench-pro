@@ -1,0 +1,4 @@
+{
+  "approximate_text_to_through_hole_conflicts": [],
+  "scope": "mirrored back silk preview, conservative text bounding boxes vs through-hole pads only; native DRC required"
+}

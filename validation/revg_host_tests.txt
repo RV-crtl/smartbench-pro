@@ -1,0 +1,12 @@
+test_invalid_metadata (test_decode.Extra.test_invalid_metadata) ... ok
+test_summary (test_decode.Extra.test_summary) ... ok
+test_selftest_and_disarm (test_decode.SelfTest.test_selftest_and_disarm) ... ok
+test_selftest_fail_closed (test_decode.SelfTest.test_selftest_fail_closed) ... ok
+test_crc (test_decode.Test.test_crc) ... ok
+test_error (test_decode.Test.test_error) ... ok
+test_sample (test_decode.Test.test_sample) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.017s
+
+OK
