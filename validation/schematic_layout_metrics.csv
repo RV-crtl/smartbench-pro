@@ -1,0 +1,10 @@
+sheet,pin_locations,direct_local_wire_pairs,global_labels,wire_segments
+power,51,12,29,111
+safety,51,6,22,79
+latch,63,6,25,89
+precision,60,0,33,58
+fast,37,10,19,85
+voltage,50,9,32,93
+loads,38,8,16,74
+mcu,46,3,33,50
+probes,15,0,14,15

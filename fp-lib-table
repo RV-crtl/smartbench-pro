@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "SmartBench") (type "KiCad") (uri "${KIPRJMOD}/libraries/SmartBench.pretty") (options "") (descr "Project-local footprints")))

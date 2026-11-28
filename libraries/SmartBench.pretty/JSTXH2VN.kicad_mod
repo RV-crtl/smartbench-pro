@@ -1,0 +1,132 @@
+(footprint "JSTXH2VN"
+	(version 20260206)
+	(generator "pcbnew")
+	(layer "F.Cu")
+	(descr "JST, 2 pin, IPC-7351B nominal density, HeyPCB ipc7351b-hp-r1 (KiCad 10.0.6 footprint library (calibration.JST_SERIES))")
+	(tags "jst connector")
+	(property "Reference" "REF**"
+		(at 1.25 4.92325)
+		(layer "F.SilkS")
+		(uuid "474ba0fd-9241-466b-a70f-51762a36a606")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "JSTXH2VN"
+		(at 1.25 4.6)
+		(layer "F.Fab")
+		(uuid "7810bddb-d6c6-43e8-9388-fd8f754659da")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.56 -2.46)
+		(end -2.56 3.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "76d3d211-d434-438f-83af-8406bc584df1")
+	)
+	(fp_line
+		(start -2.56 -2.46)
+		(end 5.06 -2.46)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d349a6e6-dbe0-4e93-8b5d-9327c5f4f603")
+	)
+	(fp_line
+		(start -2.56 3.51)
+		(end 5.06 3.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "58546794-8b66-4442-8838-18560f3d245d")
+	)
+	(fp_line
+		(start -1.11 -1.26)
+		(end 1.11 -1.26)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "923fcf97-901a-47c0-938a-d83059050b52")
+	)
+	(fp_line
+		(start 5.06 -2.46)
+		(end 5.06 3.51)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8bbe8ff5-5db0-4f1b-bab7-b2c0004a2d46")
+	)
+	(fp_rect
+		(start -2.95 -2.85)
+		(end 5.45 3.9)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "18827ad1-b702-4758-81eb-bdc98ca25a3c")
+	)
+	(fp_rect
+		(start -2.45 -2.35)
+		(end 4.95 3.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b56d33bb-fea7-4a3b-82ab-dfba97c95679")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 1.25 0.525)
+		(layer "F.Fab")
+		(uuid "ce08371a-e2a2-4101-9776-31411d61c3bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole roundrect
+		(at 0 0)
+		(size 1.7 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(roundrect_rratio 0.147059)
+		(uuid "90d3c23f-766b-4389-b304-56adf7be2bc4")
+	)
+	(pad "2" thru_hole oval
+		(at 2.5 0)
+		(size 1.7 2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "33c7c563-a8de-4f5c-8bb5-221d3bbb8939")
+	)
+	(embedded_fonts no)
+)

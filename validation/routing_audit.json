@@ -1,0 +1,19 @@
+{
+  "board_mm": [
+    110,
+    80
+  ],
+  "tracks": 2226,
+  "vias": 276,
+  "widened_tracks": 588,
+  "length_mm": 3139.91,
+  "open_nets": {},
+  "cross_net_contacts": 0,
+  "clearances_below_0.15mm": 0,
+  "same_net_via_spacing_findings": 0,
+  "ground_zone": "unfilled, native refill required",
+  "native_erc_drc": "not available",
+  "drill_pair_clearance_under_0_3mm": 0,
+  "minimum_checked_drill_pair_clearance_mm": 0.4,
+  "copper_edge_clearance_under_0_5mm": 0
+}

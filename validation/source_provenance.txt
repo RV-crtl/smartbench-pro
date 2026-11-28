@@ -1,0 +1,4 @@
+Source: smartbench-pro-rev-b-kicad (2).zip
+SHA256: f94c588c60e46671ca674f922411e40f31f06e11c33bb39b622cfda3c27b93b8
+Earlier RevB1 archive used solely for LED and test-point footprint geometry.
+Native HeyPCB project not modified; this is a KiCad candidate.

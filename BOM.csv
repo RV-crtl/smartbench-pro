@@ -1,0 +1,44 @@
+References,Quantity,Value,Manufacturer MPN,LCSC,Footprint,Stock status,Supplier link
+F1,1,750mA,0466.750NRHF,C187594,SmartBench:Fuse_1206_3216Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C187594.html
+"C10,C11,C12,C13",4,10nF,0603B103K500NT,C57112,SmartBench:C_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C57112.html
+"R10,R11,R12,R13,R28,R29,R30,R37,R38,R44,R45,R46,R47,R48,R49,R50",16,1k,0603WAF1001T5E,C21190,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C21190.html
+R20,1,100k,0603WAF1003T5E,C25803,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C25803.html
+"R1,R2,R3",3,4.7k,0603WAF4701T5E,C23162,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C23162.html
+R31,1,4.7R,0603WAF470KT5E,C23164,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C23164.html
+J1,1,5 V DUT SUPPLY,1715721,C480516,"SmartBench:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",UNVERIFIED,https://www.lcsc.com/product-detail/C480516.html
+J2,1,DUT OUTPUT,1715721,C480516,"SmartBench:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal",UNVERIFIED,https://www.lcsc.com/product-detail/C480516.html
+"Q2,Q3",2,AO3400A,AO3400A,C20917,SmartBench:SOT-23,UNVERIFIED,https://www.lcsc.com/product-detail/C20917.html
+Q1,1,AO3401A,AO3401A,C15127,SmartBench:SOT95P280X125-3N,UNVERIFIED,https://www.lcsc.com/product-detail/C15127.html
+R16,1,127k,ARG03BTC1273,C1509626,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C1509626.html
+J4,1,ARM switch harness,B2B-XH-A(LF)(SN),C158012,SmartBench:JSTXH2VN,UNVERIFIED,https://www.lcsc.com/product-detail/C158012.html
+J3,1,DUT/OFF/TEST selector harness,B6B-XH-A(LF)(SN),C144397,SmartBench:JST_XH_B6B-XH-A_1x06_P2.50mm_Vertical,UNVERIFIED,https://www.lcsc.com/product-detail/C144397.html
+"C1,C16,C19,C2,C20,C21,C22,C23,C24,C25,C26,C27,C28,C29,C3,C30,C31,C32,C4,C5,C6,C7,C8,C9",24,100nF,CC0603KRX7R9BB104,C14663,SmartBench:C_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C14663.html
+"C14,C15",2,1nF,CL10B102KB8NNNC,C1588,SmartBench:C_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C1588.html
+C18,1,1uF,CL10B105KB8NQNC,C5199872,SmartBench:C_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C5199872.html
+"R4,R5,R6,R7,R8,R9",6,20k,CRF0603Q203BN,C54973936,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C54973936.html
+R23,1,60.4k,FRC0603F6042TS,C2933245,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C2933245.html
+"U3,U4,U5",3,INA228AIDGSR,INA228AIDGSR,C2887910,SmartBench:TSSOP-10_3x3mm_P0.5mm,Indexed listing; refresh before purchase,https://www.lcsc.com/product-detail/C2887910.html
+U6,1,INA240A3DR,INA240A3DR,C2060584,SmartBench:SOIC-8_3.9x4.9mm_P1.27mm,UNVERIFIED,https://www.lcsc.com/product-detail/C2060584.html
+D2,1,STATUS,LTST-C190KFKT,C157740,SmartBench:LED_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C157740.html
+D1,1,ENABLED,LTST-C190KGKT,C125094,SmartBench:LED_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C125094.html
+D3,1,FAULT,LTST-C190KRKT,C94869,SmartBench:LED_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C94869.html
+R40,1,100R 3W 1%,MFR03SF1000A10,C80831,SmartBench:R_Axial_DIN0617_L17.0mm_D6.0mm_P20.32mm_Horizontal,Indexed listing; refresh before purchase,https://www.lcsc.com/product-detail/C80831.html
+R41,1,22Ω 3W 1%,MFR03SF220JA10,C122827,SmartBench:R_Axial_DIN0617_L17.0mm_D6.0mm_P20.32mm_Horizontal,Indexed listing; refresh before purchase,https://www.lcsc.com/product-detail/C122827.html
+R14,1,102k,RT0603BRD07102KL,C861068,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C861068.html
+"R15,R17,R19,R21,R22,R24,R25,R26,R27,R32,R33,R34,R35,R36,R42,R43",16,10k,RT0603BRD0710KL,C95204,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C95204.html
+R18,1,56k,RT0603BRD0756KL,C705785,SmartBench:R_0603_1608Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C705785.html
+U1,1,Pico 2 SC1631,SC1631,,SmartBench:RaspberryPi_Pico_Common_SMD,Indexed listing; refresh before purchase,
+U17,1,SN74LVC1G08DBVR,SN74LVC1G08DBVR,C7666,SmartBench:SOT-23-5,UNVERIFIED,https://www.lcsc.com/product-detail/C7666.html
+"U16,U22,U23",3,SN74LVC1G08DBVR,SN74LVC1G08DBVR,C7666,SmartBench:SOT95P280X130-5N,UNVERIFIED,https://www.lcsc.com/product-detail/C7666.html
+"U20,U21,U24,U25",4,SN74LVC1G11DBVR,SN74LVC1G11DBVR,C22046,SmartBench:SOT-23-6,UNVERIFIED,https://www.lcsc.com/product-detail/C22046.html
+U18,1,SN74LVC1G74DCUR,SN74LVC1G74DCUR,C70285,SmartBench:VSSOP-8_2.3x2mm_P0.5mm,UNVERIFIED,https://www.lcsc.com/product-detail/C70285.html
+U15,1,SN74LVC1G86DBVR,SN74LVC1G86DBVR,C402161,SmartBench:SOT95P280X130-5N,UNVERIFIED,https://www.lcsc.com/product-detail/C402161.html
+"C17,C33",2,10uF,TCC0805X7R106K160FT,C380347,SmartBench:C_0805_2012Metric,UNVERIFIED,https://www.lcsc.com/product-detail/C380347.html
+U7,1,TLV9064IDR,TLV9064IDR,C388176,SmartBench:SOIC-14_3.9x8.7mm_P1.27mm,UNVERIFIED,https://www.lcsc.com/product-detail/C388176.html
+"U13,U14",2,TMP117AIDRVR,TMP117AIDRVR,C699536,SmartBench:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm,UNVERIFIED,https://www.lcsc.com/product-detail/C699536.html
+U8,1,TMUX1574PWR,TMUX1574PWR,C2673443,SmartBench:TSSOP-16_4.4x5mm_P0.65mm,UNVERIFIED,https://www.lcsc.com/product-detail/C2673443.html
+U2,1,TPS2553DBVR-1,TPS2553DBVR-1,C111738,SmartBench:SOT-23-6,UNVERIFIED,https://www.lcsc.com/product-detail/C111738.html
+U19,1,TPS3431SDRBR,TPS3431SDRBR,,SmartBench:VSON-8-1EP_3x3mm_P0.65mm_EP1.6x2.4mm,UNVERIFIED,
+U9,1,TPS3700DDCR,TPS3700DDCR,C33002,SmartBench:SOT95P280X110-6N,UNVERIFIED,https://www.lcsc.com/product-detail/C33002.html
+U10,1,TPS3808G33DBVR,TPS3808G33DBVR,C43698,SmartBench:SOT-23-6,UNVERIFIED,https://www.lcsc.com/product-detail/C43698.html
+R39,1,25mΩ,WSK2512R0250DEA,C1517443,SmartBench:R_Shunt_Vishay_WSK2512_6332Metric_T1.19mm,UNVERIFIED,https://www.lcsc.com/product-detail/C1517443.html

@@ -1,0 +1,4526 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "2781b699-e5bf-51eb-938e-67d546992ce4")
+	(lib_symbols
+		(symbol "SmartBench:Device__C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Device__C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762)
+						(xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762)
+						(xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Device__C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SmartBench:Device__R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Device__R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Device__R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SmartBench:Sensor_Energy__INA228"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -6.35 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "INA228"
+				(at 3.81 11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_SO:TSSOP-10_3x3mm_P0.5mm"
+				(at 20.32 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/ina228.pdf"
+				(at 8.89 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "High-Side or Low-Side Measurement, Bi-Directional Current and Power Monitor (0-85V) with I2C, SMBus-, and PMBus-Compatible Interface, TSSOP-10 (Texas DGS0010A / VSSOP)"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "ADC I2C 20-Bit Oversampling Current Shunt"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "*TSSOP*3x3mm?P0.5mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Sensor_Energy__INA228_0_1"
+				(rectangle
+					(start 7.62 10.16)
+					(end -7.62 -10.16)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Sensor_Energy__INA228_1_1"
+				(pin input line
+					(at 10.16 7.62 180)
+					(length 2.54)
+					(name "A1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "A0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 10.16 -7.62 180)
+					(length 2.54)
+					(name "~{Alert}"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 10.16 0 180)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at 10.16 -2.54 180)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 12.7 270)
+					(length 2.54)
+					(name "VS"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -12.7 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 7.62 0)
+					(length 2.54)
+					(name "Vbus"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "8"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -5.08 0)
+					(length 2.54)
+					(name "Vin-"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "9"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "Vin+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "10"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SmartBench:Sensor_Temperature__TMP117xxDRV"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -2.54 10.795 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Value" "TMP117xxDRV"
+				(at -2.54 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify right)
+				)
+			)
+			(property "Footprint" "Package_SON:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+				(at 1.27 -8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tmp117.pdf"
+				(at 1.27 -11.43 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Description" "Digital Temperature Sensor with I2C/SMBus Interface, 16 bits, ±0.3°C, one-shot conversion, alert, nist traceable, EEPROM, WSON"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "digital temperature sensor i2c smbus nist"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "WSON*1EP?2x2mm?P0.65mm?EP1x1.6mm*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Sensor_Temperature__TMP117xxDRV_0_1"
+				(rectangle
+					(start -7.62 7.62)
+					(end 7.62 -7.62)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+			)
+			(symbol "Sensor_Temperature__TMP117xxDRV_1_1"
+				(polyline
+					(pts
+						(xy 2.413 1.905)
+						(xy 2.413 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 1.905)
+						(xy 3.048 1.905)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 1.27)
+						(xy 3.048 1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 0.635)
+						(xy 3.048 0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 0)
+						(xy 3.048 0)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 2.413 -0.635)
+						(xy 3.048 -0.635)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(arc
+					(start 2.413 1.905)
+					(mid 3.048 2.5373)
+					(end 3.683 1.905)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 3.048 -3.81)
+					(radius 1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(polyline
+					(pts
+						(xy 3.683 1.905)
+						(xy 3.683 -1.27)
+					)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 3.683 -3.175)
+					(end 2.413 -1.27)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+				(pin input line
+					(at -10.16 2.54 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -10.16 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin open_collector line
+					(at 10.16 5.08 180)
+					(length 2.54)
+					(name "ALERT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -10.16 -2.54 0)
+					(length 2.54)
+					(name "ADD0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 10.16 270)
+					(length 2.54)
+					(name "V+"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -10.16 5.08 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 -10.16 90)
+					(length 2.54)
+					(name "EP"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SmartBench:GND"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "GND"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "GND_0_1"
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 -1.27)
+						(xy 1.27 -1.27)
+						(xy 0 -2.54)
+						(xy -1.27 -1.27)
+						(xy 0 -1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "GND_1_1"
+				(pin power_in line
+					(at 0 0 270)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "SmartBench:3V3"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom no)
+			(on_board no)
+			(in_pos_files no)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#PWR"
+				(at 0 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "3V3"
+				(at 0 3.556 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Power symbol creates a global label with name \"VCC\""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "global power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "3V3_0_1"
+				(polyline
+					(pts
+						(xy -0.762 1.27)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 2.54)
+						(xy 0.762 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy 0 0)
+						(xy 0 2.54)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "3V3_1_1"
+				(pin power_in line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(paper "A3")
+	(title_block
+		(title "SmartBench Pro | Precision")
+		(rev "D")
+		(date "2026-11-29")
+		(comment 1 "Routed engineering candidate — native verification pending")
+	)
+	(text "SMARTBENCH PRO  /  PRECISION"
+		(at 15.24 10.16 0)
+		(effects
+			(font
+				(size 2.8 2.8)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "6c381b40-b33e-4857-acb5-5b41f8bbbfd8")
+	)
+	(text "5 V / 350 mA   |   REV D   |   INA228 U3 measures shunt current. Combine with U5 voltage in DUT mode, U3 VBUS in TEST mode."
+		(at 15.24 19.05 0)
+		(effects
+			(font
+				(size 1.05 1.05)
+			)
+			(justify left top)
+		)
+		(uuid "ffcd1de4-297f-4ca4-8352-7a3c0c9ab5c6")
+	)
+	(text "01  PRECISION CURRENT"
+		(at 15.24 29.21 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "4ba89487-8dbb-4b2f-aa67-1f468e836588")
+	)
+	(symbol
+		(lib_id "SmartBench:Sensor_Energy__INA228")
+		(at 66.04 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "0ac83ee6-5117-52c4-9c02-ac9669566f4c")
+		(property "Reference" "U3"
+			(at 66.04 66.04 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Value" "INA228AIDGSR"
+			(at 66.04 68.58 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "SmartBench:TSSOP-10_3x3mm_P0.5mm"
+			(at 54.61 63.5 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "INA228AIDGSR"
+			(at 54.61 63.5 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2887910"
+			(at 54.61 63.5 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "02633562-75c8-517a-b267-25033c563d32")
+		)
+		(pin "2"
+			(uuid "4a33433d-9d94-5ddc-9f7a-a4644505582c")
+		)
+		(pin "3"
+			(uuid "e8a244a2-0bf1-5d45-9f1a-f28c3befbbe7")
+		)
+		(pin "4"
+			(uuid "f398b1ac-ef8b-53d0-a985-fddc2b5abd17")
+		)
+		(pin "5"
+			(uuid "cb695be6-2a85-5690-9b5e-be045b7b9da0")
+		)
+		(pin "6"
+			(uuid "f1bc2a7d-9178-5d39-b7c1-78599aa21065")
+		)
+		(pin "7"
+			(uuid "c4654ee2-c2ac-56e7-9f11-9e6fd663744d")
+		)
+		(pin "8"
+			(uuid "5b78c811-eda2-52cb-a2db-8a6b8590f413")
+		)
+		(pin "9"
+			(uuid "4b8e9ee1-654a-5dea-9312-a0ea48850e82")
+		)
+		(pin "10"
+			(uuid "9813f4d7-ed57-5049-b4a6-0f71695c5189")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "U3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:Device__C")
+		(at 109.22 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7f72ac8d-9e00-53c3-a058-736f0e1175e7")
+		(property "Reference" "C1"
+			(at 113.03 48.26 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 113.03 50.8 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SmartBench:C_0603_1608Metric"
+			(at 148.59 63.5 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 148.59 63.5 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 148.59 63.5 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "0bad7f94-8e73-57ee-be95-5c8bce948816")
+		)
+		(pin "2"
+			(uuid "e3c1efd9-5381-510f-9a84-f1eb433ac578")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "C1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "02  INPUT VOLTAGE"
+		(at 148.59 29.21 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "ffbce980-fa59-4265-b836-8db0241d26f6")
+	)
+	(symbol
+		(lib_id "SmartBench:Sensor_Energy__INA228")
+		(at 196.85 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "927fd8b9-f32f-5aeb-9df4-9d26d01dc850")
+		(property "Reference" "U4"
+			(at 196.85 66.04 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Value" "INA228AIDGSR"
+			(at 196.85 68.58 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "SmartBench:TSSOP-10_3x3mm_P0.5mm"
+			(at 54.61 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "INA228AIDGSR"
+			(at 54.61 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2887910"
+			(at 54.61 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "799f08be-12d8-583a-9ed6-68efdf5dd477")
+		)
+		(pin "2"
+			(uuid "15dabe66-979c-50ab-aca3-95fdc3c813e2")
+		)
+		(pin "3"
+			(uuid "e580b89e-3ce2-5dba-9360-a50fca9540d4")
+		)
+		(pin "4"
+			(uuid "e648327c-5dd8-5687-aa05-5ab4c4584b7b")
+		)
+		(pin "5"
+			(uuid "5f35ea55-3f16-54d7-9426-aa8c9437af1e")
+		)
+		(pin "6"
+			(uuid "7ebf4371-e903-5535-aec2-518541066c6f")
+		)
+		(pin "7"
+			(uuid "207fe0a6-e32b-53c8-ae7f-a0f0e1cd9c6b")
+		)
+		(pin "8"
+			(uuid "8309f3b2-665d-5f6c-9e46-54c68de263b5")
+		)
+		(pin "9"
+			(uuid "32c45d9e-59f4-549e-8551-04885f57e653")
+		)
+		(pin "10"
+			(uuid "7ddbde1b-cccc-5697-b881-8fe5b4e95913")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:Device__C")
+		(at 241.3 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "b3b70942-9823-54b3-b890-ad26d28accf5")
+		(property "Reference" "C2"
+			(at 245.11 48.26 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 245.11 50.8 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SmartBench:C_0603_1608Metric"
+			(at 148.59 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 148.59 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 148.59 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "569f870f-8a5f-54f2-9db5-9c40f2c0c9db")
+		)
+		(pin "2"
+			(uuid "0f42d160-4355-58d4-b84c-8cebfb1b3855")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "C2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "03  DUT VOLTAGE"
+		(at 279.4 29.21 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "6f9d4f64-7ede-41a0-b905-9205e71a2865")
+	)
+	(symbol
+		(lib_id "SmartBench:Sensor_Energy__INA228")
+		(at 327.66 80.01 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "78644415-8869-5ab1-8e6e-0bc65360fdd0")
+		(property "Reference" "U5"
+			(at 327.66 66.04 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Value" "INA228AIDGSR"
+			(at 327.66 68.58 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "SmartBench:TSSOP-10_3x3mm_P0.5mm"
+			(at 242.57 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "INA228AIDGSR"
+			(at 242.57 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C2887910"
+			(at 242.57 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a3135b1a-f70c-5a94-b051-fbc62cd392d0")
+		)
+		(pin "2"
+			(uuid "bd1074f2-fb2d-5a4d-a1ee-636ab4dc5851")
+		)
+		(pin "3"
+			(uuid "74cad191-2800-5696-9a1b-7f396fe6d8c0")
+		)
+		(pin "4"
+			(uuid "240d5a40-eeea-5166-a4bc-d3de46f32ded")
+		)
+		(pin "5"
+			(uuid "3bed7aca-0e38-55ec-84b5-e8721723b9aa")
+		)
+		(pin "6"
+			(uuid "e883b7f4-c876-542e-b9bf-299473014daf")
+		)
+		(pin "7"
+			(uuid "d2a29df1-7365-576e-973b-7d100925a663")
+		)
+		(pin "8"
+			(uuid "c6a83026-98e9-5823-82b0-7aa63b1ee83f")
+		)
+		(pin "9"
+			(uuid "ea89e32e-a583-5c64-a325-25888d216fa5")
+		)
+		(pin "10"
+			(uuid "fed9da7f-b25d-56b0-bd10-026dc1107c0b")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "U5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:Device__C")
+		(at 372.11 49.53 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f6c9a271-e10a-5385-8c82-85c1f497e29d")
+		(property "Reference" "C3"
+			(at 375.92 48.26 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 375.92 50.8 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SmartBench:C_0603_1608Metric"
+			(at 336.55 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 336.55 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 336.55 138.43 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "877c789f-c623-557d-afae-8268514d7318")
+		)
+		(pin "2"
+			(uuid "805dd8ae-e7e0-5051-a07b-fdc2fcfe2b42")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "04  I2C PULL-UPS"
+		(at 15.24 147.32 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "00e8ef69-650d-4329-8dd8-3e1729feeff8")
+	)
+	(symbol
+		(lib_id "SmartBench:Device__R")
+		(at 40.64 198.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "9845179d-4b8e-5b01-96eb-cf78e623b585")
+		(property "Reference" "R1"
+			(at 44.45 196.85 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 44.45 199.39 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SmartBench:R_0603_1608Metric"
+			(at 54.61 213.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 54.61 213.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 54.61 213.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "686afe75-43cf-5c85-b73a-7e8da752edfc")
+		)
+		(pin "2"
+			(uuid "39e5c42a-0294-5dfe-a651-da9fa67225fc")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "R1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:Device__R")
+		(at 76.2 198.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "efaba9cc-29fc-5df7-8ccc-e77200ac939e")
+		(property "Reference" "R2"
+			(at 80.01 196.85 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 80.01 199.39 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SmartBench:R_0603_1608Metric"
+			(at 148.59 213.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 148.59 213.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 148.59 213.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "3ce186b8-f6ea-5885-ad2b-8dee8ae835c3")
+		)
+		(pin "2"
+			(uuid "d1aca69d-9fc0-505c-9b25-555cdfabad53")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "R2")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:Device__R")
+		(at 107.95 198.12 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "7da89540-368f-5dcf-8750-47b3e3e68e2e")
+		(property "Reference" "R3"
+			(at 111.76 196.85 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 111.76 199.39 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SmartBench:R_0603_1608Metric"
+			(at 242.57 213.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "0603WAF4701T5E"
+			(at 242.57 213.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 242.57 213.36 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "02d1985d-3566-55c8-a7d8-7b151758a313")
+		)
+		(pin "2"
+			(uuid "55de6cd5-3d06-59ff-9f6c-8dabb44e9fc6")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "R3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "05  PCB TEMPERATURE"
+		(at 143.51 147.32 0)
+		(effects
+			(font
+				(size 1.6 1.6)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "2d97114f-86b0-401d-ae40-fa57d43e0770")
+	)
+	(symbol
+		(lib_id "SmartBench:Sensor_Temperature__TMP117xxDRV")
+		(at 190.5 199.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "e72912f7-14b4-5ed4-b442-105abb8b328e")
+		(property "Reference" "U13"
+			(at 190.5 187.96 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Value" "TMP117AIDRVR"
+			(at 190.5 190.5 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "SmartBench:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+			(at 54.61 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TMP117AIDRVR"
+			(at 54.61 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C699536"
+			(at 54.61 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "cce53b0a-7486-5a73-bcd2-a3a6751b4d6d")
+		)
+		(pin "2"
+			(uuid "03717ee7-6f24-5797-9e9c-b1d4155457ba")
+		)
+		(pin "3"
+			(uuid "f3bdde8e-fac3-5566-9dee-5147d8ad85a3")
+		)
+		(pin "4"
+			(uuid "fba5953b-d4d7-523f-bf58-571170368981")
+		)
+		(pin "5"
+			(uuid "888ffc02-386b-593f-8639-589e48fb32f8")
+		)
+		(pin "6"
+			(uuid "dabcc217-0e17-5d7a-beca-8d30de70bbe4")
+		)
+		(pin "7"
+			(uuid "8ba973c7-ca91-5cb7-a995-3ff90653b6cf")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "U13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:Device__C")
+		(at 234.95 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "aac57bf0-62cd-51ed-918d-a1e1ceeb41a4")
+		(property "Reference" "C8"
+			(at 238.76 180.34 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 238.76 182.88 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SmartBench:C_0603_1608Metric"
+			(at 148.59 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 148.59 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 148.59 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "33281326-148f-5e80-bba4-fa0cd820910a")
+		)
+		(pin "2"
+			(uuid "c4e7783a-d9dc-5389-a626-e5cb5f890535")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "C8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:Sensor_Temperature__TMP117xxDRV")
+		(at 314.96 199.39 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "d63b8cfd-9dfd-5e6f-89a2-2137e92c2043")
+		(property "Reference" "U14"
+			(at 314.96 187.96 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Value" "TMP117AIDRVR"
+			(at 314.96 190.5 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+			)
+		)
+		(property "Footprint" "SmartBench:WSON-6-1EP_2x2mm_P0.65mm_EP1x1.6mm"
+			(at 242.57 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "TMP117AIDRVR"
+			(at 242.57 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C699536"
+			(at 242.57 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a811a2c3-7d4c-53a4-a996-dba9d1a0108f")
+		)
+		(pin "2"
+			(uuid "05fd4f7e-fba3-5667-be89-e1b0b94b6999")
+		)
+		(pin "3"
+			(uuid "baa3b746-a9e1-5300-87bb-ca67b9cacee7")
+		)
+		(pin "4"
+			(uuid "8ec4f43c-b7ff-5f84-a54f-e1438a831dc1")
+		)
+		(pin "5"
+			(uuid "701a9aa3-bbb8-5132-9e45-6fef09440f4e")
+		)
+		(pin "6"
+			(uuid "e10496d7-7f39-58d8-b8d9-07a41c597d78")
+		)
+		(pin "7"
+			(uuid "24b02dca-2a8d-5394-a175-83bbfb828ad2")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "U14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:Device__C")
+		(at 361.95 181.61 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "f086a5d5-1fe2-5fb1-96d7-305676dbc64a")
+		(property "Reference" "C9"
+			(at 365.76 180.34 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100nF"
+			(at 365.76 182.88 0)
+			(effects
+				(font
+					(size 1.05 1.05)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "SmartBench:C_0603_1608Metric"
+			(at 336.55 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "MPN" "CC0603KRX7R9BB104"
+			(at 336.55 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(property "LCSC" "C14663"
+			(at 336.55 288.29 0)
+			(effects
+				(font
+					(size 1 1)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "a3cfcddf-83d7-5c16-859a-29aaa368a4b6")
+		)
+		(pin "2"
+			(uuid "83e82f92-ea13-5c01-a43c-a84351230135")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "C9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 76.2 72.39)
+			(xy 78.74 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ac20eb10-fa70-4bc6-b9f0-83f91899b1d1")
+	)
+	(wire
+		(pts
+			(xy 76.2 74.93)
+			(xy 78.74 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "763b2c77-c750-4961-ac78-f72b1515da7d")
+	)
+	(wire
+		(pts
+			(xy 76.2 87.63)
+			(xy 78.74 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5b20cd77-a02e-491f-9828-d61ff0bf0c7c")
+	)
+	(wire
+		(pts
+			(xy 76.2 80.01)
+			(xy 78.74 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "39b7450f-60f3-473b-b3cd-86c9c20ac82c")
+	)
+	(wire
+		(pts
+			(xy 76.2 82.55)
+			(xy 78.74 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "abb29b27-a476-4bcf-9f67-f9e5adb0ce4a")
+	)
+	(wire
+		(pts
+			(xy 66.04 67.31)
+			(xy 66.04 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c5371f62-d497-4e74-8e4e-54395250caae")
+	)
+	(wire
+		(pts
+			(xy 66.04 92.71)
+			(xy 66.04 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "deca6f7b-32cf-48aa-98d4-14aff862f04c")
+	)
+	(wire
+		(pts
+			(xy 55.88 72.39)
+			(xy 53.34 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6ed6abdc-72b3-4620-8e9b-7d34c8b0c927")
+	)
+	(wire
+		(pts
+			(xy 55.88 85.09)
+			(xy 53.34 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9808318-70c9-4474-9cae-bf6ca6fb36ec")
+	)
+	(wire
+		(pts
+			(xy 55.88 82.55)
+			(xy 53.34 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "80835e89-d898-4e80-9096-85f82f22f28c")
+	)
+	(wire
+		(pts
+			(xy 109.22 45.72)
+			(xy 109.22 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1ac97df9-66ae-4cec-adcc-83db30731789")
+	)
+	(wire
+		(pts
+			(xy 109.22 53.34)
+			(xy 109.22 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b806a105-3fe7-4527-87dd-59869297ce14")
+	)
+	(wire
+		(pts
+			(xy 207.01 72.39)
+			(xy 209.55 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5c3851f0-c54d-46e7-95c8-560fbd4a48f1")
+	)
+	(wire
+		(pts
+			(xy 207.01 74.93)
+			(xy 209.55 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4e5f643b-f428-41b0-b2c7-4459ff776362")
+	)
+	(wire
+		(pts
+			(xy 207.01 87.63)
+			(xy 209.55 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "888dfaa7-794f-47e3-b435-ad374b5b07a0")
+	)
+	(wire
+		(pts
+			(xy 207.01 80.01)
+			(xy 209.55 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "720edc6e-377c-4a5c-a6ac-28041a5fe3e6")
+	)
+	(wire
+		(pts
+			(xy 207.01 82.55)
+			(xy 209.55 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a02febfe-736e-463f-82ec-83adb741313d")
+	)
+	(wire
+		(pts
+			(xy 196.85 67.31)
+			(xy 196.85 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "08bae2f4-1868-4ea1-b6f7-6091e2d5b139")
+	)
+	(wire
+		(pts
+			(xy 196.85 92.71)
+			(xy 196.85 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "750be5ef-db6f-4823-980d-7fc12d5a7c5c")
+	)
+	(wire
+		(pts
+			(xy 186.69 72.39)
+			(xy 184.15 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fa828a09-e3f6-4ac1-b0e2-518c8d72bfcd")
+	)
+	(wire
+		(pts
+			(xy 186.69 85.09)
+			(xy 184.15 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "51c998a7-aecf-41c6-838d-620c9b444bcf")
+	)
+	(wire
+		(pts
+			(xy 186.69 82.55)
+			(xy 184.15 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d5329a84-d803-4726-8da3-f86ac66fb1cc")
+	)
+	(wire
+		(pts
+			(xy 241.3 45.72)
+			(xy 241.3 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a21481ad-0522-45d9-8aa0-fd2e25a31328")
+	)
+	(wire
+		(pts
+			(xy 241.3 53.34)
+			(xy 241.3 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4de889fe-ca22-480e-94b9-77e8b31bad84")
+	)
+	(wire
+		(pts
+			(xy 337.82 72.39)
+			(xy 340.36 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ced304c9-2cda-43b8-95f7-c82193176d56")
+	)
+	(wire
+		(pts
+			(xy 337.82 74.93)
+			(xy 340.36 74.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b448a85-ffdc-41d8-b5a4-a7bae4bb6406")
+	)
+	(wire
+		(pts
+			(xy 337.82 87.63)
+			(xy 340.36 87.63)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f24b9c96-f4da-4e47-802f-77f41354be63")
+	)
+	(wire
+		(pts
+			(xy 337.82 80.01)
+			(xy 340.36 80.01)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf7d39b7-c0cf-4179-aa9c-b129bf50f8ec")
+	)
+	(wire
+		(pts
+			(xy 337.82 82.55)
+			(xy 340.36 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "253902a9-ea10-48e1-8c9d-707eb2590fa5")
+	)
+	(wire
+		(pts
+			(xy 327.66 67.31)
+			(xy 327.66 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a601b50a-8362-4d11-b96c-987451ed84d4")
+	)
+	(wire
+		(pts
+			(xy 327.66 92.71)
+			(xy 327.66 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b82afe1-3ee4-4a34-810a-8c9bdb4950cb")
+	)
+	(wire
+		(pts
+			(xy 317.5 72.39)
+			(xy 314.96 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4d4c3489-3b5a-48ea-836d-176d3feec42f")
+	)
+	(wire
+		(pts
+			(xy 317.5 85.09)
+			(xy 314.96 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "679a4ddd-2ed3-4576-bb06-288a4810189e")
+	)
+	(wire
+		(pts
+			(xy 317.5 82.55)
+			(xy 314.96 82.55)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "209ade8e-9dea-4594-9cd4-a856ea824c94")
+	)
+	(wire
+		(pts
+			(xy 372.11 45.72)
+			(xy 372.11 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e07ec48a-d191-4a7d-91c1-e968458944cd")
+	)
+	(wire
+		(pts
+			(xy 372.11 53.34)
+			(xy 372.11 55.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2f059a61-d130-4dab-b393-9c73064c034c")
+	)
+	(wire
+		(pts
+			(xy 40.64 194.31)
+			(xy 40.64 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "75ae18d0-213d-4927-b93d-de13f68bbe9f")
+	)
+	(wire
+		(pts
+			(xy 40.64 201.93)
+			(xy 40.64 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4405ffcc-b391-4e18-a561-8369acd2747e")
+	)
+	(wire
+		(pts
+			(xy 76.2 194.31)
+			(xy 76.2 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8795f0cf-6240-4098-b3cc-6d5290c78217")
+	)
+	(wire
+		(pts
+			(xy 76.2 201.93)
+			(xy 76.2 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7791ba4e-8b18-4687-bc2e-53d23916476a")
+	)
+	(wire
+		(pts
+			(xy 107.95 194.31)
+			(xy 107.95 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3970de73-5df7-41b1-8eaa-73c3662e75fb")
+	)
+	(wire
+		(pts
+			(xy 107.95 201.93)
+			(xy 107.95 204.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "242ed6bf-710b-4630-8796-1859d153036f")
+	)
+	(wire
+		(pts
+			(xy 180.34 196.85)
+			(xy 177.8 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ca099954-26a4-4869-946a-d395a8b520e5")
+	)
+	(wire
+		(pts
+			(xy 190.5 209.55)
+			(xy 190.5 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e66fca8-650c-4a85-adb6-0b61c4570dd2")
+	)
+	(no_connect
+		(at 200.66 194.31)
+		(uuid "ce2e4983-4f7b-4710-bd57-fe08dd2a5631")
+	)
+	(wire
+		(pts
+			(xy 180.34 201.93)
+			(xy 177.8 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c029b11-20f9-4310-9048-24d44ef2e5a1")
+	)
+	(wire
+		(pts
+			(xy 190.5 189.23)
+			(xy 190.5 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31a3bee1-4ad8-4437-8160-cbcaf1453aff")
+	)
+	(wire
+		(pts
+			(xy 180.34 194.31)
+			(xy 177.8 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42481995-8e0a-43d3-8f56-87ccdd2cdcb2")
+	)
+	(wire
+		(pts
+			(xy 195.58 209.55)
+			(xy 195.58 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9ed3ab68-63d4-4da4-bb6b-3dc02c3a54f9")
+	)
+	(wire
+		(pts
+			(xy 234.95 177.8)
+			(xy 234.95 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97a4adfe-1b86-46e2-a96a-cf71cef6628c")
+	)
+	(wire
+		(pts
+			(xy 234.95 185.42)
+			(xy 234.95 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e0bf203f-3eb0-4846-8e24-840e82512445")
+	)
+	(wire
+		(pts
+			(xy 304.8 196.85)
+			(xy 302.26 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e6929f17-557c-4587-a3f9-822e42ce7f9d")
+	)
+	(wire
+		(pts
+			(xy 314.96 209.55)
+			(xy 314.96 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "698a79ca-215d-460e-a483-d531649245aa")
+	)
+	(no_connect
+		(at 325.12 194.31)
+		(uuid "89df52d5-2142-4eb1-9b3e-083187942352")
+	)
+	(wire
+		(pts
+			(xy 304.8 201.93)
+			(xy 302.26 201.93)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6b5cd144-7d73-43ef-9df6-644dc797121e")
+	)
+	(wire
+		(pts
+			(xy 314.96 189.23)
+			(xy 314.96 186.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f6524f74-8979-491d-9499-96c2ccb854a0")
+	)
+	(wire
+		(pts
+			(xy 304.8 194.31)
+			(xy 302.26 194.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bf5f0ba0-03da-4454-ae9e-5f2c4db727ea")
+	)
+	(wire
+		(pts
+			(xy 320.04 209.55)
+			(xy 320.04 212.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fab7b7d2-0a45-46f5-bc28-65f691cc2ab2")
+	)
+	(wire
+		(pts
+			(xy 361.95 177.8)
+			(xy 361.95 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6737d3b3-b770-453e-addc-9f570f3d1eb6")
+	)
+	(wire
+		(pts
+			(xy 361.95 185.42)
+			(xy 361.95 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d1a73ee-3ad0-4469-bc7f-9542ecc540f2")
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 78.74 72.39 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "6e5455f6-c776-41d8-a111-29185d93f0b2")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.74 72.39 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 78.74 74.93 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "fb8ff7e1-68b8-40fe-b7cb-d501f94689b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.74 74.93 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "PRECISION_ALERT_N"
+		(shape passive)
+		(at 78.74 87.63 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "68a72138-ab8e-4f66-bcc6-2aad5f8c4b73")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.74 87.63 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape passive)
+		(at 78.74 80.01 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "c9d7ee1d-bb86-448e-9e80-13ea6bb37c0d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.74 80.01 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape passive)
+		(at 78.74 82.55 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "6b177b18-9278-43bb-822f-7352c7a4e420")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 78.74 82.55 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 66.04 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "e3531936-46ff-4741-990e-627be2b31df0")
+		(property "Reference" "#PWR0067"
+			(at 66.04 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 66.04 60.96 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4a77d485-7d2d-4e9c-9351-7cbb40de7081")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0067")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 66.04 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1e6f20cd-3f9b-41f1-8c8d-4adb923c5fc6")
+		(property "Reference" "#PWR0068"
+			(at 66.04 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 66.04 99.06 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ab5e5cb7-2615-4bdc-b9b7-9b568e6be59f")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0068")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "REF_BUS"
+		(shape passive)
+		(at 53.34 72.39 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "1fbfb03a-cf95-4455-8759-1947d3abec76")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.34 72.39 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SHUNT_N"
+		(shape passive)
+		(at 53.34 85.09 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "5e91f3b2-c0a5-43f0-b99b-ab133578920b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.34 85.09 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "SHUNT_P"
+		(shape passive)
+		(at 53.34 82.55 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "1d5a3dc2-72c9-4878-8952-3911ffec6b89")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 53.34 82.55 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 109.22 43.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "6853704d-eadd-448e-9ee4-9c1f0fdcb85d")
+		(property "Reference" "#PWR0069"
+			(at 109.22 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 109.22 39.37 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9a829787-7c08-4798-b74f-49bb2dde5185")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0069")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 109.22 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "f3cfe836-6f61-40aa-b0ff-75bbf6901b11")
+		(property "Reference" "#PWR0070"
+			(at 109.22 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 109.22 59.69 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b8f89f2e-0c72-4b23-964d-1fb54af54d41")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0070")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 209.55 72.39 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "5fc2b3d6-492c-45e6-8b95-004f21a53b1d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.55 72.39 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape passive)
+		(at 209.55 74.93 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "d3659ee2-aaa4-4513-8987-03290523d640")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.55 74.93 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "PRECISION_ALERT_N"
+		(shape passive)
+		(at 209.55 87.63 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "60297636-204c-49b8-9527-1cc89052d60f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.55 87.63 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape passive)
+		(at 209.55 80.01 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "779d8059-bd98-4c1e-a7e4-6e7306a1b2e7")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.55 80.01 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape passive)
+		(at 209.55 82.55 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "8d6163d0-22f5-4326-8f42-5e9cecca52db")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 209.55 82.55 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 196.85 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "495c2478-6659-4329-9d57-1288d67aa501")
+		(property "Reference" "#PWR0071"
+			(at 196.85 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 196.85 60.96 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb71277a-f953-4ade-a3fd-25d5c0ed2e1c")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0071")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 196.85 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1936776b-fd21-4f05-afad-6f692d4c27a6")
+		(property "Reference" "#PWR0072"
+			(at 196.85 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 196.85 99.06 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d525fdf9-50fe-44ac-b0af-7098f9f23cde")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0072")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "VIN_PROT"
+		(shape passive)
+		(at 184.15 72.39 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "55108dfe-8749-4348-a54d-9b8cd2ec9670")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 184.15 72.39 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 184.15 85.09 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "4e012973-974b-4513-b0cc-1cbb51fbdd46")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 184.15 85.09 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 184.15 82.55 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "8f0779d4-318f-4af5-8967-94dd85f6c143")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 184.15 82.55 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 241.3 43.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "49de782d-8d66-4292-b8db-db800ecb4974")
+		(property "Reference" "#PWR0073"
+			(at 241.3 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 241.3 39.37 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ced0874-25ef-42a0-ae61-2f7fc72b4213")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0073")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 241.3 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "7a3254cb-2c28-4501-af43-3a361aebfe4a")
+		(property "Reference" "#PWR0074"
+			(at 241.3 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 241.3 59.69 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4f40c7b6-7572-4412-bcb5-39c55d3fdd4b")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0074")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape passive)
+		(at 340.36 72.39 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "afe65e66-45b9-4c43-868e-0711cf1dd161")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 340.36 72.39 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 340.36 74.93 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "100159ed-32ab-492f-856f-054a722ac667")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 340.36 74.93 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "PRECISION_ALERT_N"
+		(shape passive)
+		(at 340.36 87.63 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "40e626c5-ff78-4e98-a9e4-c750abe15ae4")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 340.36 87.63 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape passive)
+		(at 340.36 80.01 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "c1fcd954-201b-4ade-9b5a-b1dc889ea37f")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 340.36 80.01 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape passive)
+		(at 340.36 82.55 0)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify left)
+		)
+		(uuid "d81fcc99-71a3-4d4e-baa1-da66234506ef")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 340.36 82.55 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 327.66 64.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "b151e6ea-60bd-4151-b87f-b68ca67a5d4e")
+		(property "Reference" "#PWR0075"
+			(at 327.66 64.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 327.66 60.96 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6f312f48-cae4-42db-b432-772987d581a4")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0075")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 327.66 95.25 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "16214262-ee4c-4827-8322-ee08889e991e")
+		(property "Reference" "#PWR0076"
+			(at 327.66 95.25 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 327.66 99.06 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b97f911e-a6e5-490f-95be-1b74fded7c05")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0076")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "DUT_OUT"
+		(shape passive)
+		(at 314.96 72.39 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "8d512ca5-fa77-4c52-8163-6b731e930c73")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 314.96 72.39 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 314.96 85.09 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "0b8673a4-623c-4849-b73e-e5367e09d7b3")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 314.96 85.09 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 314.96 82.55 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "7b13400f-ecd7-41e5-a466-651e76586777")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 314.96 82.55 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 372.11 43.18 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "a66cd208-cc87-4e4f-a220-aa3e8a606d57")
+		(property "Reference" "#PWR0077"
+			(at 372.11 43.18 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 372.11 39.37 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c94b0efb-286f-4eda-a521-f62be4e63ae3")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0077")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 372.11 55.88 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "1b4928cd-e393-4b22-99a6-d2d513021841")
+		(property "Reference" "#PWR0078"
+			(at 372.11 55.88 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 372.11 59.69 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6766464a-3900-4a66-8327-37daf39f8b5f")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0078")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 40.64 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "042e866e-3522-4977-a8a0-ed850ad177d6")
+		(property "Reference" "#PWR0079"
+			(at 40.64 191.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 40.64 187.96 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5172d56c-7941-4e1b-bb93-2c80612186d0")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0079")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape passive)
+		(at 40.64 204.47 270)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "2e8467bd-eda6-43a1-80c7-2920111a068a")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 40.64 204.47 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 76.2 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "859030ac-c484-4b00-a4b1-721266f9803e")
+		(property "Reference" "#PWR0080"
+			(at 76.2 191.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 76.2 187.96 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "16ef60b8-2f05-4446-a7bf-711310942f67")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0080")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape passive)
+		(at 76.2 204.47 270)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "5345602c-7b7b-4bc5-84c9-bf181ef53385")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 76.2 204.47 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 107.95 191.77 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "3d571093-a1bc-45c8-9ba7-89436865633f")
+		(property "Reference" "#PWR0081"
+			(at 107.95 191.77 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 107.95 187.96 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "db5c0911-d751-4b43-9217-2abce8d67777")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0081")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "PRECISION_ALERT_N"
+		(shape passive)
+		(at 107.95 204.47 270)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "ccc76de2-fb8f-48e1-9dc4-a49a452c2d30")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 107.95 204.47 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape passive)
+		(at 177.8 196.85 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "fd337b7d-91e7-47a5-8c5d-86445a893184")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8 196.85 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 190.5 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "563da1ef-30fb-431a-ab4f-07c9223b32d7")
+		(property "Reference" "#PWR0082"
+			(at 190.5 212.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 190.5 215.9 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "64250bad-48ea-4be2-acd7-7108cad42ad2")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0082")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "GND"
+		(shape passive)
+		(at 177.8 201.93 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "21203ed4-3c7b-4863-bac2-94387afd8558")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8 201.93 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 190.5 186.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "059491de-a6f1-43cf-9ac5-46ce24edfc44")
+		(property "Reference" "#PWR0083"
+			(at 190.5 186.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 190.5 182.88 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "20d9a9ae-c42e-442b-bb4d-395c8d45a862")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0083")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape passive)
+		(at 177.8 194.31 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "8dbd5958-4bd4-4f04-add5-77c9a3a756a0")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 177.8 194.31 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 195.58 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d231af81-623c-4606-abf7-3b2d06e799a0")
+		(property "Reference" "#PWR0084"
+			(at 195.58 212.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 195.58 215.9 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5dd310b6-2527-4313-a1f2-49bdb5180d1e")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0084")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 234.95 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "d5fcfe85-46f2-4296-9474-4d3c56bdd113")
+		(property "Reference" "#PWR0085"
+			(at 234.95 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 234.95 171.45 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1aa13133-dbcb-46be-ad07-73eefe8cc6c6")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0085")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 234.95 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "da1c8741-adde-4954-ab2a-99e946c2a076")
+		(property "Reference" "#PWR0086"
+			(at 234.95 187.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 234.95 191.77 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7143fcb-72b8-43fb-a0e2-79ab2e261703")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0086")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "I2C_SCL"
+		(shape passive)
+		(at 302.26 196.85 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "c1577ab4-d933-4051-8538-95eee0fe865d")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 302.26 196.85 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 314.96 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "67302555-6e04-40c6-b1d8-4185d30fa9ce")
+		(property "Reference" "#PWR0087"
+			(at 314.96 212.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 314.96 215.9 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f7833d93-0e4d-4090-b2cf-fd1c14ca1d95")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0087")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "3V3"
+		(shape passive)
+		(at 302.26 201.93 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "a378a0e5-856b-4b03-b987-1b1a95a2b1cc")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 302.26 201.93 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 314.96 186.69 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "35a03e32-ca28-40c6-b7b5-61e06a928b15")
+		(property "Reference" "#PWR0088"
+			(at 314.96 186.69 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 314.96 182.88 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fbd63d9f-f348-4cf9-b194-a7552fb7a3a0")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0088")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(global_label "I2C_SDA"
+		(shape passive)
+		(at 302.26 194.31 180)
+		(effects
+			(font
+				(size .9 .9)
+			)
+			(justify right)
+		)
+		(uuid "822c0a32-b344-4240-80b7-bf466c035488")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 302.26 194.31 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+				(hide yes)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 320.04 212.09 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "4cff85b9-2190-49bc-8527-a60f96774f68")
+		(property "Reference" "#PWR0089"
+			(at 320.04 212.09 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 320.04 215.9 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41521426-4e78-407c-98e5-cfc06cdd6da3")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0089")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:3V3")
+		(at 361.95 175.26 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "74b8d2ae-e92b-4d16-b7e2-46ed9dd24055")
+		(property "Reference" "#PWR0090"
+			(at 361.95 175.26 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "3V3"
+			(at 361.95 171.45 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "83ac1bdd-d859-4a5b-a284-c96eb8c08b34")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0090")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "SmartBench:GND")
+		(at 361.95 187.96 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board no)
+		(dnp no)
+		(uuid "fd5b27f5-9a77-4340-acc0-5f85ae9c94b3")
+		(property "Reference" "#PWR0091"
+			(at 361.95 187.96 0)
+			(hide yes)
+			(effects
+				(font
+					(size 1 1)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 361.95 191.77 0)
+			(effects
+				(font
+					(size .9 .9)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "dfdc1f02-cda4-4060-bc0f-368c2b6b779d")
+		)
+		(instances
+			(project "smartbench-pro-rev-b"
+				(path "/0127a924-6d41-5b98-9db7-1f48eb443f4b/2781b699-e5bf-51eb-938e-67d546992ce4"
+					(reference "#PWR0091")
+					(unit 1)
+				)
+			)
+		)
+	)
+)

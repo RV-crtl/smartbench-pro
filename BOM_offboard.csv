@@ -1,0 +1,8 @@
+Ref,Qty,MPN or requirement,Purpose,Procurement status,Source
+SW1,1,C&K 7203MDZQE candidate,DPDT ON-OFF-ON; verify nonshorting and low-level sense contact compatibility,Indexed Mouser AU 3 only; inadequate production evidence; qualify alternate,https://au.mouser.com/en/ProductDetail/CK/7203MDZQE
+SW2,1,C&K 7101MDZQE candidate,"Maintained SPDT; use common and one throw, isolate unused throw",Listing exists; verify stock and low-level contact suitability,https://www.digikey.com.au/en/products/detail/c-k/7101MDZQE/31911
+X1,1,JST XHP-6,J3 mating housing,Stock unverified,https://www.jst-mfg.com/product/index.php?lang=2&series=277
+X2,1,JST XHP-2,J4 mating housing,Stock unverified,https://www.jst-mfg.com/product/index.php?lang=2&series=277
+CRIMP,8,JST SXH-001T-P0.6,22 AWG crimp contacts; use suitable tooling,Stock unverified,https://www.jst-mfg.com/product/index.php?lang=2&series=277
+WIRE,as needed,22 AWG insulated stranded wire,"External selector harness, verify strain relief",Specify qualified local supplier,
+STANDOFF,4,M3 standoff and hardware,Mechanical assembly,Select height after enclosure/thermal review,

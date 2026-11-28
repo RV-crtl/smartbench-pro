@@ -1,0 +1,6 @@
+(version 1)
+# Rev D: 0.15 mm minimum trace/spacing, 0.55/0.30 mm through vias.
+# Power paths use widened traces where geometry permits; review every neck-down.
+(rule "Power routing preference"
+ (constraint track_width (min 0.15mm) (opt 0.8mm))
+ (condition "A.NetClass == 'PWR'"))

@@ -1,0 +1,10 @@
+sheet,title,content_y_mm,symbols,wires,labels
+power,01 | Protected power path,342,23,54,54
+safety,02 | Window and mode interlocks,300,17,51,49
+latch,03 | Watchdog and safety latch,300,18,61,61
+precision,04 | Precision metrology,342,13,58,58
+fast,05 | Fast current and analogue supply,246,16,38,38
+voltage,06 | Fast voltage acquisition,300,17,50,47
+loads,07 | Reference loads and hardware gating,247,14,38,36
+mcu,08 | Controller and status,251,7,38,38
+probes,09 | Diagnostic probe access,246,15,15,15

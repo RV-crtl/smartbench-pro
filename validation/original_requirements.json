@@ -1,0 +1,331 @@
+{
+  "schema": "heypcb.requirements.v1",
+  "goal": "SmartBench Pro \u2014 Rev B: protected, self-verifying 5 V PCB characterisation and transient capture instrument",
+  "power": "Independent USB control power and external regulated current-limited 4.9\u20135.1 V DUT supply, 350 mA continuous, shared GND with no galvanic isolation; never connect DUT VIN to USB VBUS or VSYS",
+  "mcu": "Raspberry Pi Pico 2 non-wireless (RP2350), USB, ADC FIFO and DMA",
+  "interfaces": [
+    "External 5 V input and unpowered DUT output",
+    "Native Pico 2 USB for host reporting",
+    "Physical ARM and DPDT DUT/OFF/TEST controls",
+    "Three fast ADC channels and keyed optional I2C expansion"
+  ],
+  "actuators": [],
+  "sensors": [
+    "INA240A3 fast current sense plus two fast voltage channels",
+    "Three INA228 precision monitors",
+    "Two TMP117 temperature sensors",
+    "temperature sensor"
+  ],
+  "envelopeMm": {
+    "width": 100.0,
+    "height": 75.0,
+    "fit": "about"
+  },
+  "boardShape": null,
+  "shapeNamed": null,
+  "droneClass": "external_esc",
+  "rotorsNamed": null,
+  "shapeSaid": null,
+  "envelopeSource": "the user wrote \"| pcb dimensions | target 100 \u00d7 75 mm\"",
+  "sizeGoal": null,
+  "containmentMm": null,
+  "mountingPatternMm": null,
+  "layers": 4,
+  "fab": null,
+  "hdi": null,
+  "fabPresetState": null,
+  "boardType": null,
+  "flex": null,
+  "budgetUsd": null,
+  "quantity": null,
+  "parts": null,
+  "notes": "Hardware safety takes precedence: fuse, reverse PMOS, TPS2553DBVR-1, independent watchdog and asynchronous latch with explicit fresh SET; preserve Pico GPIO assignments. Four-layer 1.6 mm FR4 target. Stop at Gate 2 for engineering review before layout or routing, regardless of automatic finish.",
+  "notesParts": [
+    {
+      "by": "3dcb3590-4fe4-493c-b933-ee36d19cde04",
+      "text": "Hardware safety takes precedence: fuse, reverse PMOS, TPS2553DBVR-1, independent watchdog and asynchronous latch with explicit fresh SET; preserve Pico GPIO assignments. Four-layer 1.6 mm FR4 target. Stop at Gate 2 for engineering review before layout or routing, regardless of automatic finish."
+    }
+  ],
+  "confirmed": true,
+  "layoutRequested": true,
+  "pourRequested": true,
+  "pourRefused": false,
+  "copperDiscardApproved": false,
+  "boardKind": "electronics",
+  "artworkReference": null,
+  "referenceProduct": null,
+  "referenceParts": null,
+  "referenceDesign": null,
+  "derivedFields": {
+    "layers": "the user wrote \"4-layer\"",
+    "statedCurrents": "the user wrote \"At 350 mA\"; \"At 500 mA\"",
+    "droneClass": "the person wrote \"power distribution\""
+  },
+  "pictureLayout": null,
+  "pictureProduct": null,
+  "look": {
+    "source": "look",
+    "version": 1,
+    "product": "PCB characterisation instrument",
+    "why": "Separate 5 V input and DUT output terminals, physical ARM and DUT/OFF/TEST controls, and five status indicators make this recognisable as a protected bench instrument for bringing up unpowered boards.",
+    "by": "inky",
+    "outline": {
+      "shape": "rect",
+      "wMm": 100.0,
+      "hMm": 75.0
+    },
+    "elements": [
+      {
+        "name": "Regulated 5 V input terminal",
+        "what": "terminal",
+        "count": 1,
+        "arrange": "single",
+        "side": "top",
+        "at": 0.2
+      },
+      {
+        "name": "DUT output terminal",
+        "what": "terminal",
+        "count": 1,
+        "arrange": "single",
+        "side": "top",
+        "at": 0.5
+      },
+      {
+        "name": "Pico 2 Micro-USB host and control power",
+        "what": "usb",
+        "count": 1,
+        "arrange": "single",
+        "side": "bottom",
+        "at": 0.79
+      },
+      {
+        "name": "ARM switch",
+        "what": "switch",
+        "count": 1,
+        "arrange": "single",
+        "x": 0.17,
+        "y": 0.51
+      },
+      {
+        "name": "DUT/OFF/TEST centre-off selector",
+        "what": "switch",
+        "count": 1,
+        "arrange": "single",
+        "x": 0.39,
+        "y": 0.51
+      },
+      {
+        "name": "Acknowledgement button",
+        "what": "button",
+        "count": 1,
+        "arrange": "single",
+        "x": 0.61,
+        "y": 0.51
+      },
+      {
+        "name": "Controller status, armed, DUT power, sel",
+        "what": "led",
+        "count": 5,
+        "arrange": "row",
+        "x": 0.41,
+        "y": 0.74,
+        "pitchMm": 13.0
+      },
+      {
+        "name": "Optional keyed I2C display or interface",
+        "what": "header",
+        "count": 1,
+        "arrange": "single",
+        "x": 0.91,
+        "y": 0.71,
+        "orientation": "portrait"
+      },
+      {
+        "name": "Four corner M3 mounting holes",
+        "what": "mounting_hole",
+        "count": 4,
+        "arrange": "grid",
+        "x": 0.5,
+        "y": 0.5,
+        "rows": 2,
+        "cols": 2
+      }
+    ],
+    "marks": [
+      {
+        "text": "SMARTBENCH PRO",
+        "x": 0.32,
+        "y": 0.3
+      },
+      {
+        "text": "REV B",
+        "x": 0.58,
+        "y": 0.3
+      },
+      {
+        "text": "VIN",
+        "x": 0.17,
+        "y": 0.12
+      },
+      {
+        "text": "GND",
+        "x": 0.23,
+        "y": 0.12
+      },
+      {
+        "text": "5 V ONLY",
+        "x": 0.2,
+        "y": 0.16
+      },
+      {
+        "text": "DUT",
+        "x": 0.47,
+        "y": 0.12
+      }
+    ]
+  },
+  "lookBasis": {
+    "schema": 1,
+    "fields": {
+      "goal": "smartbench pro \u2014 rev b: protected, self-verifying 5 v pcb characterisation and transient capture instrument",
+      "power": "independent usb control power and external regulated current-limited 4.9\u20135.1 v dut supply, 350 ma continuous, shared gnd with no galvanic isolation; never connect dut vin to usb vbus or vsys",
+      "boardShape": null,
+      "shapeNamed": null,
+      "envelopeMm": {
+        "fit": "about",
+        "height": 75,
+        "width": 100
+      },
+      "rotorsNamed": null,
+      "droneClass": "external_esc",
+      "interfaces": [
+        "external 5 v input and unpowered dut output",
+        "native pico 2 usb for host reporting",
+        "physical arm and dpdt dut/off/test controls",
+        "three fast adc channels and keyed optional i2c expansion"
+      ],
+      "sensors": [
+        "ina240a3 fast current sense plus two fast voltage channels",
+        "temperature sensor",
+        "three ina228 precision monitors",
+        "two tmp117 temperature sensors"
+      ],
+      "actuators": []
+    }
+  },
+  "lookRetired": null,
+  "lookArtRefused": null,
+  "listEntryRemovals": {},
+  "sourceParts": null,
+  "briefChecklist": {
+    "items": [
+      {
+        "kind": "power_switch",
+        "count": 1,
+        "onBoard": true,
+        "label": "Protected DUT power switch",
+        "said": "Protected and controlled DUT power-up.",
+        "parts": []
+      },
+      {
+        "kind": "current_sense",
+        "count": 1,
+        "onBoard": true,
+        "label": "Precision transient current sensing",
+        "said": "Precision voltage and current measurements.",
+        "parts": []
+      },
+      {
+        "kind": "power_stage",
+        "count": 1,
+        "onBoard": true,
+        "label": "Dynamic electronic load",
+        "said": "Dynamic load-step testing.",
+        "parts": []
+      },
+      {
+        "kind": "temperature_sensor",
+        "count": 1,
+        "onBoard": true,
+        "label": "Thermal monitoring sensor",
+        "said": "Thermal monitoring.",
+        "parts": []
+      },
+      {
+        "kind": "timer",
+        "count": 1,
+        "onBoard": true,
+        "label": "Independent hardware watchdog",
+        "said": "Independent hardware watchdog protection.",
+        "parts": []
+      },
+      {
+        "kind": "usb_connector",
+        "count": 1,
+        "onBoard": true,
+        "label": "USB host communication connector",
+        "said": "USB communication and automated host-side reporting.",
+        "parts": []
+      },
+      {
+        "kind": "mcu",
+        "count": 1,
+        "onBoard": true,
+        "label": "Pico 2 microcontroller board",
+        "said": "Pico 2",
+        "parts": [
+          "Pico 2"
+        ]
+      },
+      {
+        "kind": "terminal_block",
+        "count": 1,
+        "onBoard": true,
+        "label": "Terminal blocks",
+        "said": "terminal blocks",
+        "parts": []
+      },
+      {
+        "kind": "mounting_holes",
+        "count": 1,
+        "onBoard": true,
+        "label": "Mounting holes",
+        "said": "Suitable mounting-hole and enclosure clearances.",
+        "parts": []
+      }
+    ],
+    "read": [
+      "088a0a929681fc62",
+      "0d6b00dadba729a1",
+      "ef157700edb556e4",
+      "8099521cea51c8ac"
+    ],
+    "offBoard": [
+      {
+        "part": "WSK2512R0250DTA",
+        "why": "replaced"
+      }
+    ],
+    "at": "2026-11-28T10:21:05.130Z"
+  },
+  "statedCurrents": [
+    {
+      "amps": 0.35,
+      "kind": null,
+      "applies": "load",
+      "quote": "At 350 mA"
+    },
+    {
+      "amps": 0.5,
+      "kind": null,
+      "applies": "load",
+      "quote": "At 500 mA"
+    }
+  ],
+  "inputVoltage": null,
+  "askedFields": [],
+  "declinedFields": [],
+  "questionCount": 0,
+  "updatedAt": "2026-11-28T10:21:05.467437+00:00"
+}

@@ -1,0 +1,41 @@
+terminal,old_net,new_net,reason
+U9.5,VIN_PROT,3V3,Voltage window remains active when DUT input is removed
+C7.1,VIN_PROT,3V3,U9 local supply bypass
+R45.2,UNCONNECTED,ENABLE_FEEDBACK,Series-isolated actual EN feedback
+U1.20,UNCONNECTED,ENABLE_FEEDBACK,GP15 input only
+U13.7,UNCONNECTED,GND,Soldered thermal pad for local PCB temperature; TI permits GND
+U14.7,UNCONNECTED,GND,Soldered thermal pad for local PCB temperature; TI permits GND
+R40.1,UNCONNECTED,REF_BUS,New component
+R40.2,UNCONNECTED,LOAD_A_DRAIN,New component
+Q2.3,UNCONNECTED,LOAD_A_DRAIN,Complete 100 ohm reference branch
+C33.1,UNCONNECTED,3V3_A,New component
+C33.2,UNCONNECTED,GND,New component
+R48.1,UNCONNECTED,DUT_ENABLE,New component
+R48.2,UNCONNECTED,EN_LED_A,New component
+R49.1,UNCONNECTED,STATUS_LED,New component
+R49.2,UNCONNECTED,STATUS_LED_A,New component
+R50.1,UNCONNECTED,FAULT_LED,New component
+R50.2,UNCONNECTED,FAULT_LED_A,New component
+D1.1,UNCONNECTED,GND,LED cathode
+D1.2,UNCONNECTED,EN_LED_A,LED anode
+D2.1,UNCONNECTED,GND,LED cathode
+D2.2,UNCONNECTED,STATUS_LED_A,LED anode
+D3.1,UNCONNECTED,GND,LED cathode
+D3.2,UNCONNECTED,FAULT_LED_A,LED anode
+U1.24,UNCONNECTED,STATUS_LED,GP18 status output
+U1.25,UNCONNECTED,FAULT_LED,GP19 fault output
+TP1.1,UNCONNECTED,GND,Accessible diagnostic test pad
+TP2.1,UNCONNECTED,VIN_PROT,Accessible diagnostic test pad
+TP3.1,UNCONNECTED,SW_OUT,Accessible diagnostic test pad
+TP4.1,UNCONNECTED,MON_OUT,Accessible diagnostic test pad
+TP5.1,UNCONNECTED,DUT_OUT,Accessible diagnostic test pad
+TP6.1,UNCONNECTED,REF_BUS,Accessible diagnostic test pad
+TP7.1,UNCONNECTED,3V3_A,Accessible diagnostic test pad
+TP8.1,UNCONNECTED,DUT_ENABLE,Accessible diagnostic test pad
+TP9.1,UNCONNECTED,SWITCH_FAULT_N,Accessible diagnostic test pad
+TP10.1,UNCONNECTED,LATCH_CLEAR_N,Accessible diagnostic test pad
+TP11.1,UNCONNECTED,FAST_I,Accessible diagnostic test pad
+TP12.1,UNCONNECTED,FAST_VIN,Accessible diagnostic test pad
+TP13.1,UNCONNECTED,FAST_VLOAD,Accessible diagnostic test pad
+TP14.1,UNCONNECTED,I2C_SDA,Accessible diagnostic test pad
+TP15.1,UNCONNECTED,I2C_SCL,Accessible diagnostic test pad
