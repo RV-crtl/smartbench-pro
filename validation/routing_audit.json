@@ -9,7 +9,7 @@
   ],
   "bounding_area_reduction_percent": 32.15,
   "raw_tracks": 2865,
-  "tracks": 1274,
+  "tracks": 1269,
   "vias": 305,
   "length_mm": 2779.21,
   "open_nets": {},

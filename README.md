@@ -1,3 +1,7 @@
+# Rev J — fabrication hold
+
+Rev J centers seven via junctions flagged in Rev I, removes six duplicate/zero-length segments, and preserves the previous clearance constraints. Rev I native ERC: 0; DRC: 15 warnings (14 via centering, one Pico library mismatch), 0 errors, 0 unconnected, 0 parity findings. Rev J native recheck required. No physical or procurement qualification.
+
 # Rev H: native-check corrective candidate
 
 **Fabrication HOLD.** See [Rev H corrections](docs/REV_H_CORRECTIONS.md). Rev G native ERC passed, DRC did not. Target firmware compilation passed on GitHub. Rev H recheck required.
