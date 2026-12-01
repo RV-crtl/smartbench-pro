@@ -19,6 +19,8 @@ jobs:
           g++ -std=c++17 -Wall -Wextra -Werror firmware/test_safety.cpp -o /tmp/test_safety
           /tmp/test_safety
           python3 submission/pcbway/reference_model.py
+      - name: Preserve checked-in source PCB
+        run: cp smartbench-pro-rev-b.kicad_pcb /tmp/checked-in.kicad_pcb
       - name: Native review and renders
         run: docker run --rm --user "$(id -u):$(id -g)" -e HOME=/tmp -v "$PWD:/work" -w /work --entrypoint /bin/sh kicad/kicad:10.0.8 -c 'sh tools/verify_native.sh'
       - name: Prepare design-review ZIP
@@ -26,7 +28,9 @@ jobs:
           mkdir -p package/SmartBench_Pro
           cp -a smartbench-pro-rev-b.kicad_* fp-lib-table sym-lib-table sheets libraries models firmware host mechanical tools BOM*.csv README.md REPOSITORY_STATUS.md RELEASE_CHECKLIST.md hardware_interface.md package/SmartBench_Pro/
           mkdir -p package/SmartBench_Pro/validation package/SmartBench_Pro/submission
-          cp validation/native-* validation/native.net validation/analytical_checks.md validation/static_verification.txt package/SmartBench_Pro/validation/
+          cp -a validation/. package/SmartBench_Pro/validation/
+          cp /tmp/checked-in.kicad_pcb package/SmartBench_Pro/validation/checked-in-source.kicad_pcb
+          cp -a assembly-preview.png assembly-map.png copper-preview.png rear-preview.png package/SmartBench_Pro/
           cp submission/pcbway/* package/SmartBench_Pro/submission/
           cp -a docs package/SmartBench_Pro/
           git rev-parse HEAD > package/SmartBench_Pro/submission/SOURCE_COMMIT.txt
